@@ -1,5 +1,5 @@
 ---
-title: "Why Thai Ads Make You Cry, Japanese Ads Get Weird, and American Ads Yell"
+title: "Why Thai Ads Make You Cry and Japanese Ads Get Weird"
 date: 2026-12-17T10:40:00+08:00
 lastmod: 2026-12-17T10:40:00+08:00
 draft: false

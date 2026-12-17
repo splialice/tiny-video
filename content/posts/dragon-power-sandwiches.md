@@ -1,5 +1,5 @@
 ---
-title: "Why an Old Hermit Demanded a Sandwich Instead of Panties in 1988 America"
+title: "Why 1988 America Turned Dragon Ball Wishes Into Sandwiches"
 date: 2026-12-14T10:00:00+08:00
 draft: false
 author: "TinyBacklot"

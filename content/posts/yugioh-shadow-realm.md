@@ -1,5 +1,5 @@
 ---
-title: "How an Early-2000s Dub Invented the “Shadow Realm” to Hide Saw Blades and Death"
+title: "How Yu-Gi-Oh! Dubs Invented the Shadow Realm to Cut Death"
 date: 2026-12-16T10:00:00+08:00
 draft: false
 author: "TinyBacklot"

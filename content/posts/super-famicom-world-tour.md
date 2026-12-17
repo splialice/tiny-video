@@ -1,5 +1,5 @@
 ---
-title: "One Console, Four Lives: How the Super Famicom Mutated Across Japan, the US, Korea, and China"
+title: "How the Super Famicom Changed in Japan, US, Korea, China"
 date: 2026-12-17T09:30:00+08:00
 lastmod: 2026-12-17T10:00:00+08:00
 draft: false

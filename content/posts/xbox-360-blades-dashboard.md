@@ -1,5 +1,5 @@
 ---
-title: "Why Everyone Still Misses the Xbox 360 Blades Dashboard (and Why Microsoft Killed It)"
+title: "Why Microsoft Killed the Xbox 360 Blades Dashboard"
 date: 2026-12-17T16:05:00+08:00
 lastmod: 2026-12-17T16:05:00+08:00
 draft: false

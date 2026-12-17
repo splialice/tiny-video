@@ -1,5 +1,5 @@
 ---
-title: "When Germany Banned Shooting Humans, Half-Life Replaced Soldiers with Robots"
+title: "Why Germany Turned Half-Life’s Soldiers Into Robots"
 date: 2026-12-15T10:00:00+08:00
 draft: false
 author: "TinyBacklot"
