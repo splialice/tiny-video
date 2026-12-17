@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#FAF9F5"/>
+  <!-- Three storyboard frames -->
+  <g stroke="#151717" stroke-width="3">
+    <!-- Left frame: Thailand (Rainy Tearjerker) -->
+    <rect x="60" y="75" width="330" height="490" rx="8" fill="#1C2229"/>
+    <!-- Center frame: Japan (Surreal Sizzle) -->
+    <rect x="435" y="75" width="330" height="490" rx="8" fill="#AD3217"/>
+    <!-- Right frame: USA (Direct Pitch) -->
+    <rect x="810" y="75" width="330" height="490" rx="8" fill="#F2EDE2"/>
+  </g>
+
+  <!-- Panel 1: Thailand -->
+  <g>
+    <!-- Rain streaks -->
+    <g stroke="#6E8294" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <line x1="105" y1="120" x2="92" y2="165"/>
+      <line x1="165" y1="105" x2="152" y2="150"/>
+      <line x1="255" y1="130" x2="242" y2="175"/>
+      <line x1="330" y1="110" x2="317" y2="155"/>
+      <line x1="130" y1="210" x2="117" y2="255"/>
+      <line x1="310" y1="220" x2="297" y2="265"/>
+    </g>
+    <!-- Warm streetlamp glow -->
+    <circle cx="225" cy="235" r="78" fill="#F4C15D" opacity="0.22"/>
+    <circle cx="225" cy="235" r="42" fill="#F4C15D" opacity="0.88"/>
+    <!-- Simple bowl / gesture silhouette -->
+    <path d="M165 385 Q225 435 285 385 Z" fill="#FAF9F5"/>
+    <rect x="195" y="340" width="60" height="36" rx="4" fill="#AD3217"/>
+    <!-- Film timecode bar -->
+    <rect x="85" y="505" width="280" height="36" rx="4" fill="#111519"/>
+    <text x="225" y="529" font-family="Georgia, serif" font-size="18" fill="#FAF9F5" text-anchor="middle" letter-spacing="2">02:45 · BANGKOK</text>
+  </g>
+
+  <!-- Panel 2: Japan -->
+  <g>
+    <!-- Starburst / manga rays -->
+    <polygon points="600,115 625,195 705,175 650,240 725,290 640,305 665,385 600,335 535,385 560,305 475,290 550,240 495,175 575,195" fill="#F4C15D" stroke="#151717" stroke-width="3"/>
+    <!-- Cute mascot / character circle -->
+    <circle cx="600" cy="255" r="48" fill="#FAF9F5" stroke="#151717" stroke-width="3"/>
+    <circle cx="584" cy="248" r="5" fill="#151717"/>
+    <circle cx="616" cy="248" r="5" fill="#151717"/>
+    <path d="M585 268 Q600 282 615 268" fill="none" stroke="#151717" stroke-width="3" stroke-linecap="round"/>
+    <!-- Giant telop banner -->
+    <rect x="462" y="395" width="276" height="58" rx="6" fill="#FAF9F5" stroke="#151717" stroke-width="3" transform="rotate(-3 600 424)"/>
+    <text x="600" y="432" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#AD3217" text-anchor="middle" transform="rotate(-3 600 424)">SIZZLE!</text>
+    <rect x="460" y="505" width="280" height="36" rx="4" fill="#151717"/>
+    <text x="600" y="529" font-family="Georgia, serif" font-size="18" fill="#FAF9F5" text-anchor="middle" letter-spacing="2">00:15 · TOKYO</text>
+  </g>
+
+  <!-- Panel 3: USA -->
+  <g>
+    <!-- Split comparison badge -->
+    <rect x="845" y="130" width="260" height="54" rx="4" fill="#AD3217" stroke="#151717" stroke-width="3"/>
+    <text x="975" y="165" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FAF9F5" text-anchor="middle">2X FASTER!</text>
+    <!-- Megaphone -->
+    <g transform="translate(885, 235)" stroke="#151717" stroke-width="3" fill="#FAF9F5">
+      <polygon points="20,65 135,15 135,135 20,85" fill="#F4C15D"/>
+      <rect x="0" y="58" width="28" height="34" rx="4" fill="#151717"/>
+      <rect x="30" y="88" width="18" height="42" rx="3" fill="#AD3217"/>
+    </g>
+    <!-- Sound waves -->
+    <g stroke="#AD3217" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M1045 270 Q1068 310 1045 350"/>
+      <path d="M1070 250 Q1102 310 1070 370"/>
+    </g>
+    <text x="975" y="438" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#151717" text-anchor="middle">BUY TODAY</text>
+    <rect x="835" y="505" width="280" height="36" rx="4" fill="#151717"/>
+    <text x="975" y="529" font-family="Georgia, serif" font-size="18" fill="#FAF9F5" text-anchor="middle" letter-spacing="2">00:30 · NEW YORK</text>
+  </g>
+
+  <!-- Bottom caption strip -->
+  <text x="600" y="625" font-family="Georgia, serif" font-size="20" fill="#55524C" text-anchor="middle">One product, three 60-second worlds: empathy, mood, and the direct pitch.</text>
+</svg>

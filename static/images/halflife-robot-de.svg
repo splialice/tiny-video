@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1f21"/>
+  <!-- Concrete corridor (identical alignment) -->
+  <polygon points="0,0 260,120 260,560 0,720" fill="#292e31"/>
+  <polygon points="1280,0 1020,120 1020,560 1280,720" fill="#24282b"/>
+  <rect x="260" y="120" width="760" height="440" fill="#15181a"/>
+  <polygon points="0,720 260,560 1020,560 1280,720" fill="#32373a"/>
+  <!-- Hazard stripe -->
+  <rect x="260" y="510" width="760" height="24" fill="#d29922" opacity="0.75"/>
+  <!-- German Boxy Metallic Robot Trooper -->
+  <g transform="translate(640, 385)">
+    <!-- Mechanical legs -->
+    <rect x="-54" y="45" width="40" height="125" rx="4" fill="#6d767e" stroke="#363c42" stroke-width="4"/>
+    <rect x="14" y="45" width="40" height="125" rx="4" fill="#5a6269" stroke="#363c42" stroke-width="4"/>
+    <!-- Steel chassis -->
+    <rect x="-72" y="-98" width="144" height="150" rx="6" fill="#7d868e" stroke="#3a4046" stroke-width="5"/>
+    <rect x="-48" y="-68" width="96" height="82" fill="#525960"/>
+    <!-- Mechanical arms + rifle -->
+    <rect x="-102" y="-82" width="32" height="106" rx="4" fill="#636b73"/>
+    <rect x="70" y="-82" width="32" height="106" rx="4" fill="#636b73"/>
+    <rect x="-95" y="-12" width="195" height="24" rx="5" fill="#1f2326"/>
+    <!-- Boxy robot head + glowing orange visor -->
+    <rect x="-44" y="-182" width="88" height="74" rx="8" fill="#89929a" stroke="#3a4046" stroke-width="5"/>
+    <rect x="-30" y="-154" width="60" height="18" rx="4" fill="#ff7b29"/>
+  </g>
+  <!-- Scattered bolts, gears & springs instead of blood -->
+  <g fill="#d1a04a" stroke="#7d5b20" stroke-width="3">
+    <circle cx="455" cy="596" r="18"/>
+    <circle cx="455" cy="596" r="7" fill="#32373a"/>
+    <rect x="492" y="605" width="36" height="12" rx="3" transform="rotate(-14 510 611)"/>
+    <path d="M405,622 Q415,604 425,622 Q435,604 445,622" fill="none" stroke="#d1a04a" stroke-width="5"/>
+  </g>
+</svg>

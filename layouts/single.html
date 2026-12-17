@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{- $hasToc := strings.Contains .TableOfContents "<li" -}}
+<div class="article-shell{{ if $hasToc }} has-toc{{ end }}">
+<article class="piece">
+{{ with .Params.categories }}<a class="pill" href="/categories/{{ index . 0 | urlize }}/">{{ index . 0 }}</a>{{ end }}
+<h1>{{ .Title }}</h1>
+{{ if eq .Section "posts" }}
+<p class="deck">{{ .Description }}</p>
+<small>By {{ .Params.author | default "TinyBacklot" }} · {{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read{{ if .Draft }} · Fictional layout demo{{ end }}</small>
+<figure><img fetchpriority="high" width="1280" height="720" src="{{ .Params.image }}" alt="{{ .Params.alt }}">{{ with .Params.credit }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+{{ end }}
+{{- if $hasToc }}
+<details class="toc-inline">
+  <summary>On this page</summary>
+  <nav aria-label="Table of contents">{{ .TableOfContents }}</nav>
+</details>
+{{- end }}
+{{ .Content }}
+{{ if eq .Section "posts" }}{{ partial "share-and-author.html" . }}{{ end }}
+{{ with .NextInSection }}<a class="next" href="{{ .RelPermalink }}">Read next → {{ .Title }}</a>{{ else }}<a class="next" href="/">← All stories</a>{{ end }}
+</article>
+{{- if $hasToc }}
+<aside class="toc-rail" aria-label="Table of contents">
+  <div class="toc-box">
+    <p class="toc-title">On this page</p>
+    {{ .TableOfContents }}
+  </div>
+</aside>
+{{- end }}
+</div>
+{{ end }}

@@ -1,0 +1,16 @@
+baseURL = "https://tinybacklot.com/"
+title = "TinyBacklot"
+theme = "PaperMod"
+locale = "en-us"
+enableRobotsTXT = true
+[taxonomies]
+category = "categories"
+[pagination]
+pagerSize = 10
+[params]
+defaultTheme = "auto"
+description = "The people and decisions behind what reaches your screen."
+topics = ["Games","Anime","Video","Products"]
+email = "hello@tinybacklot.com"
+[markup.highlight]
+codeFences = false

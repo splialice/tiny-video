@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1f21"/>
+  <!-- Concrete corridor -->
+  <polygon points="0,0 260,120 260,560 0,720" fill="#292e31"/>
+  <polygon points="1280,0 1020,120 1020,560 1280,720" fill="#24282b"/>
+  <rect x="260" y="120" width="760" height="440" fill="#15181a"/>
+  <polygon points="0,720 260,560 1020,560 1280,720" fill="#32373a"/>
+  <!-- Hazard stripe -->
+  <rect x="260" y="510" width="760" height="24" fill="#d29922" opacity="0.75"/>
+  <!-- Human HECU Marine silhouette -->
+  <g transform="translate(640, 385)">
+    <!-- Legs -->
+    <rect x="-56" y="45" width="44" height="125" rx="8" fill="#46523c"/>
+    <rect x="12" y="45" width="44" height="125" rx="8" fill="#3a4531"/>
+    <!-- Torso / tactical vest -->
+    <rect x="-68" y="-95" width="136" height="148" rx="14" fill="#515f45" stroke="#2c3525" stroke-width="4"/>
+    <rect x="-52" y="-70" width="104" height="90" rx="8" fill="#323a2c"/>
+    <!-- Arms + rifle -->
+    <rect x="-98" y="-82" width="34" height="105" rx="10" fill="#46523c"/>
+    <rect x="64" y="-82" width="34" height="105" rx="10" fill="#46523c"/>
+    <rect x="-95" y="-12" width="195" height="24" rx="5" fill="#1f2326"/>
+    <!-- Helmet + gas mask -->
+    <ellipse cx="0" cy="-140" rx="48" ry="44" fill="#4c5840"/>
+    <ellipse cx="-18" cy="-136" rx="13" ry="10" fill="#17191a"/>
+    <ellipse cx="18" cy="-136" rx="13" ry="10" fill="#17191a"/>
+    <circle cx="0" cy="-112" r="18" fill="#232729"/>
+  </g>
+  <!-- Red impact splash (original) -->
+  <g fill="#b8251e" opacity="0.9">
+    <circle cx="460" cy="595" r="24"/>
+    <ellipse cx="495" cy="612" rx="38" ry="14"/>
+    <circle cx="430" cy="618" r="11"/>
+  </g>
+</svg>

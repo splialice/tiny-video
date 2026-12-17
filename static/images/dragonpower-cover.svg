@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" shape-rendering="crispEdges">
+  <rect width="1280" height="720" fill="#2c6eb8"/>
+  <!-- Sunset bands -->
+  <rect x="0" y="340" width="1280" height="100" fill="#468bd4"/>
+  <rect x="0" y="440" width="1280" height="90" fill="#f3a85c"/>
+  <!-- Pixel cloud -->
+  <g fill="#fff8e8">
+    <rect x="180" y="130" width="240" height="45"/>
+    <rect x="135" y="160" width="330" height="45"/>
+    <rect x="210" y="100" width="140" height="40"/>
+  </g>
+  <!-- Ocean & sandy beach -->
+  <rect x="0" y="530" width="1280" height="60" fill="#1e4c8a"/>
+  <rect x="0" y="590" width="1280" height="130" fill="#e6c486"/>
+  <!-- Center glowing pixel sandwich pedestal -->
+  <rect x="520" y="540" width="240" height="60" fill="#3a2f2a"/>
+  <rect x="500" y="520" width="280" height="24" fill="#5b4a42"/>
+  <!-- Pixel Triangle Sandwich (16x16 upscaled 20px) -->
+  <g transform="translate(480, 210)">
+    <!-- Back bread slice -->
+    <rect x="40" y="200" width="240" height="24" fill="#9c5a25"/>
+    <rect x="60" y="176" width="200" height="24" fill="#c97d3b"/>
+    <rect x="80" y="152" width="160" height="24" fill="#e8b878"/>
+    <rect x="100" y="128" width="120" height="24" fill="#f5d5a7"/>
+    <rect x="120" y="104" width="80" height="24" fill="#f5d5a7"/>
+    <rect x="140" y="80" width="40" height="24" fill="#f5d5a7"/>
+    <!-- Lettuce & ham pixel layer -->
+    <rect x="40" y="224" width="240" height="20" fill="#48a842"/>
+    <rect x="40" y="244" width="240" height="20" fill="#e85c78"/>
+    <!-- Bottom crust -->
+    <rect x="40" y="264" width="240" height="28" fill="#8f4c1a"/>
+    <rect x="40" y="264" width="24" height="28" fill="#6b3610"/>
+    <rect x="256" y="264" width="24" height="28" fill="#6b3610"/>
+  </g>
+</svg>

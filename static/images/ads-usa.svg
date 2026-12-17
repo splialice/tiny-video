@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#F2EDE2"/>
+  <rect x="40" y="40" width="880" height="460" rx="12" fill="#FAF9F5" stroke="#151717" stroke-width="4"/>
+  <!-- Problem vs Solution split -->
+  <rect x="80" y="95" width="360" height="290" rx="8" fill="#E6E0D4" stroke="#151717" stroke-width="2.5"/>
+  <rect x="520" y="95" width="360" height="290" rx="8" fill="#AD3217" stroke="#151717" stroke-width="2.5"/>
+  <text x="260" y="148" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#55524C" text-anchor="middle">THE PROBLEM</text>
+  <line x1="210" y1="205" x2="310" y2="305" stroke="#151717" stroke-width="10" stroke-linecap="round"/>
+  <line x1="310" y1="205" x2="210" y2="305" stroke="#151717" stroke-width="10" stroke-linecap="round"/>
+  <text x="700" y="148" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#FAF9F5" text-anchor="middle">THE FIX</text>
+  <polyline points="645,260 685,300 760,210" fill="none" stroke="#F4C15D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Arrow -->
+  <polygon points="455,225 495,225 495,205 530,240 495,275 495,255 455,255" fill="#151717"/>
+  <!-- Bottom punchy banner -->
+  <rect x="220" y="415" width="520" height="52" rx="6" fill="#151717"/>
+  <text x="480" y="448" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#FAF9F5" text-anchor="middle" letter-spacing="1">FAST. LOUD. CLEAR BENEFIT IN 30 SECONDS.</text>
+</svg>

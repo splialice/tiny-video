@@ -1,0 +1,57 @@
+<footer class="bar"><strong>© {{ now.Year }} TinyBacklot</strong><nav aria-label="Footer"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/changelog/">Changelog</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/index.xml">RSS</a></nav></footer>
+<script>
+const root=document.documentElement,mode=document.querySelector('#mode');
+mode.hidden=false;
+mode.onclick=()=>{
+ const dark=root.dataset.theme==='dark'||(root.dataset.theme==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);
+ root.dataset.theme=dark?'light':'dark';
+ try{localStorage.setItem('pref-theme',root.dataset.theme)}catch{}
+};
+document.querySelectorAll('.pair').forEach(pair=>{
+ const btn=pair.querySelector('button'),range=pair.querySelector('input');
+ btn.hidden=false;
+ btn.onclick=()=>{
+ const active=pair.classList.toggle('wipe');
+ btn.setAttribute('aria-pressed',active);
+ range.hidden=!active;
+ if(active) range.focus();
+ };
+ range.oninput=()=>pair.style.setProperty('--split',range.value+'%');
+});
+const tocLinks=[...document.querySelectorAll('.toc-rail nav a')];
+if(tocLinks.length){
+ const map=new Map();
+ tocLinks.forEach(a=>{
+  const id=decodeURIComponent(a.getAttribute('href').slice(1));
+  const el=document.getElementById(id);
+  if(el) map.set(el,a);
+ });
+ const setActive=(id)=>{
+  tocLinks.forEach(a=>{
+   const match=decodeURIComponent(a.getAttribute('href').slice(1))===id;
+   a.classList.toggle('active',match);
+   if(match) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+  });
+ };
+ const obs=new IntersectionObserver(entries=>{
+  const vis=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top);
+  if(vis.length) setActive(vis[0].target.id);
+ },{rootMargin:'-10% 0px -75% 0px',threshold:[0,1]});
+ map.forEach((_,el)=>obs.observe(el));
+ window.addEventListener('scroll',()=>{
+  let cur='';
+  map.forEach((_,el)=>{if(el.getBoundingClientRect().top<=140) cur=el.id;});
+  if(cur) setActive(cur);
+ },{passive:true});
+}
+document.querySelectorAll('.copy-link-btn').forEach(btn=>{
+ btn.onclick=async()=>{
+  const url=btn.dataset.copyUrl||location.href;
+  const status=btn.querySelector('.copy-status');
+  try{await navigator.clipboard.writeText(url);}catch{}
+  btn.classList.add('copied');
+  if(status) status.textContent='Copied';
+  setTimeout(()=>{btn.classList.remove('copied');if(status) status.textContent='';},1800);
+ };
+});
+</script>

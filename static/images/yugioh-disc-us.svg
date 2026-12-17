@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#191b22"/>
+      <stop offset="1" stop-color="#0d0e12"/>
+    </linearGradient>
+    <radialGradient id="discGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe6ff"/>
+      <stop offset="0.35" stop-color="#d65bff"/>
+      <stop offset="0.72" stop-color="#7c1fff"/>
+      <stop offset="1" stop-color="#7c1fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <!-- Floor track (identical alignment) -->
+  <polygon points="0,480 1280,480 1280,720 0,720" fill="#23262f"/>
+  <rect x="0" y="535" width="1280" height="36" fill="#101217"/>
+  <line x1="0" y1="535" x2="1280" y2="535" stroke="#474d5c" stroke-width="4"/>
+  <!-- Duelist boot silhouette on right -->
+  <path d="M950,240 L1040,240 L1060,515 L930,515 Z" fill="#14161c"/>
+  <path d="M920,510 L1085,510 L1100,560 L895,560 Q895,525 920,510 Z" fill="#2d2328" stroke="#493a40" stroke-width="3"/>
+  <rect x="935" y="485" width="130" height="22" rx="4" fill="#636b78"/>
+  <!-- 4Kids Dark Energy Disc -->
+  <g transform="translate(510, 520)">
+    <circle cx="0" cy="0" r="275" fill="url(#discGlow)" opacity="0.85"/>
+    <circle cx="0" cy="0" r="205" fill="#9a2eff" stroke="#f5b8ff" stroke-width="10"/>
+    <circle cx="0" cy="0" r="158" fill="#5b12a8" stroke="#e48bff" stroke-width="6" stroke-dasharray="22 14"/>
+    <circle cx="0" cy="0" r="88" fill="#b84dff" opacity="0.7"/>
+    <circle cx="0" cy="0" r="42" fill="#fff0ff"/>
+    <path d="M-270,-40 L-360,-40 M-250,25 L-340,25" stroke="#e48bff" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

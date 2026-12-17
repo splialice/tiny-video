@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#FAF9F5"/>
+  <!-- Bold Japanese pop frame -->
+  <rect x="40" y="40" width="880" height="460" rx="12" fill="#AD3217" stroke="#151717" stroke-width="4"/>
+  <!-- Diagonal rays -->
+  <polygon points="480,270 140,40 280,40" fill="#C4462A"/>
+  <polygon points="480,270 680,40 820,40" fill="#C4462A"/>
+  <polygon points="480,270 920,160 920,280" fill="#C4462A"/>
+  <polygon points="480,270 40,220 40,340" fill="#C4462A"/>
+  <!-- Center TV/stage circle -->
+  <circle cx="480" cy="245" r="115" fill="#F4C15D" stroke="#151717" stroke-width="4"/>
+  <!-- Mascot face -->
+  <circle cx="480" cy="245" r="72" fill="#FAF9F5" stroke="#151717" stroke-width="3.5"/>
+  <circle cx="456" cy="235" r="7" fill="#151717"/>
+  <circle cx="504" cy="235" r="7" fill="#151717"/>
+  <path d="M456 266 Q480 288 504 266" fill="none" stroke="#151717" stroke-width="4" stroke-linecap="round"/>
+  <!-- Telop floating banners -->
+  <rect x="95" y="90" width="240" height="54" rx="6" fill="#FAF9F5" stroke="#151717" stroke-width="3" transform="rotate(-5 215 117)"/>
+  <text x="215" y="125" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#151717" text-anchor="middle" transform="rotate(-5 215 117)">VIBE FIRST!</text>
+  <rect x="615" y="340" width="260" height="58" rx="6" fill="#151717" stroke="#FAF9F5" stroke-width="3" transform="rotate(4 745 369)"/>
+  <text x="745" y="377" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F4C15D" text-anchor="middle" transform="rotate(4 745 369)">NO EXPLANATION</text>
+  <text x="480" y="455" font-family="Georgia, serif" font-size="18" fill="#FAF9F5" text-anchor="middle" letter-spacing="1">15 seconds of mood, jingles, and an unforgettable face</text>
+</svg>

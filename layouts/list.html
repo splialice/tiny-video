@@ -1,0 +1,19 @@
+{{ define "main" }}
+<nav class="topics" aria-label="Sections">
+<a href="/" {{ if .IsHome }}aria-current="page"{{ end }}>All stories</a>
+{{ range site.Params.topics }}{{ with site.GetPage (printf "/categories/%s" (. | urlize)) }}
+<a href="{{ .RelPermalink }}" {{ if eq $.RelPermalink .RelPermalink }}aria-current="page"{{ end }}>{{ .Title }}</a>
+{{ end }}{{ end }}</nav>
+{{ $stories := (where .RegularPagesRecursive "Section" "posts").ByDate.Reverse }}
+{{ $featured := first 1 (where $stories "Params.featured" true) }}
+{{ $ordered := $featured | append (complement $featured $stories) }}
+{{ $pager := .Paginate $ordered }}
+{{ $items := $pager.Pages }}
+{{ if and $.IsHome (eq $pager.PageNumber 1) $items }}
+{{ partial "card.html" (dict "page" (index $items 0) "lead" true) }}
+{{ $items = after 1 $items }}
+{{ end }}
+{{ if $items }}<div class="rule">{{ if .IsHome }}Latest stories{{ else }}{{ .Title }}{{ end }}</div>
+<div class="cards">{{ range $items }}{{ partial "card.html" (dict "page" .) }}{{ end }}</div>{{ else if not $stories }}<h1>Stories coming soon</h1>{{ end }}
+<nav class="pages">{{ with $pager.Prev }}<a href="{{ .URL }}">← Newer</a>{{ end }}{{ with $pager.Next }}<a href="{{ .URL }}">Older →</a>{{ end }}</nav>
+{{ end }}
