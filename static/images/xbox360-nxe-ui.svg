@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="nxebg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5ECEF"/>
+      <stop offset="55%" stop-color="#C6D4DC"/>
+      <stop offset="100%" stop-color="#8FA4B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#nxebg)"/>
+  <!-- Curved horizon floor -->
+  <path d="M0 375 Q480 330 960 375 L960 540 L0 540 Z" fill="#9BB0BC"/>
+
+  <!-- Left Avatar silhouette -->
+  <circle cx="135" cy="240" r="32" fill="#2B3640"/>
+  <rect x="103" y="278" width="64" height="92" rx="18" fill="#77C824" stroke="#151717" stroke-width="2.5"/>
+  <text x="135" y="405" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#151717" text-anchor="middle">AVATAR</text>
+
+  <!-- Stacked vertical category header -->
+  <text x="275" y="95" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#151717">Spotlight · 2008 NXE</text>
+
+  <!-- 3D cover-flow tile cards -->
+  <rect x="275" y="135" width="245" height="190" rx="10" fill="#181D21" stroke="#77C824" stroke-width="4"/>
+  <text x="397" y="218" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#FAF9F5" text-anchor="middle">NEW!</text>
+  <text x="397" y="248" font-family="Georgia, serif" font-size="16" fill="#9BE33B" text-anchor="middle">Netflix &amp; Deals</text>
+
+  <rect x="545" y="148" width="185" height="165" rx="8" fill="#AD3217" opacity="0.9"/>
+  <text x="637" y="236" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#FAF9F5" text-anchor="middle">Game Store</text>
+
+  <rect x="752" y="158" width="155" height="145" rx="8" fill="#3B82B8" opacity="0.82"/>
+  <text x="829" y="236" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FAF9F5" text-anchor="middle">Add-Ons</text>
+
+  <!-- Second vertical row below -->
+  <rect x="275" y="365" width="630" height="82" rx="8" fill="#FAF9F5" opacity="0.85"/>
+  <text x="300" y="413" font-family="Georgia, serif" font-size="18" fill="#2A3035">My Xbox · Friends · Video Marketplace · Inside Xbox</text>
+</svg>
