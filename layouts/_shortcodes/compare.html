@@ -1,7 +1,7 @@
 <figure class="pair">
 <div class="frames">
-<img loading="lazy" src="{{ .Get "left" }}" alt="{{ .Get "leftAlt" }}">
-<img loading="lazy" src="{{ .Get "right" }}" alt="{{ .Get "rightAlt" }}">
+<img decoding="async" src="{{ .Get "left" }}" alt="{{ .Get "leftAlt" }}">
+<img decoding="async" src="{{ .Get "right" }}" alt="{{ .Get "rightAlt" }}">
 </div>
 <div class="labels"><b>{{ .Get "before" | default "Original" }}</b><b>{{ .Get "after" | default "Local cut" }}</b></div>
 <input hidden type="range" min="0" max="100" value="50" aria-label="Percentage of original visible">

@@ -1,6 +1,6 @@
 {{ $p := .page }}
 <a class="story {{ if .lead }}lead{{ end }}" href="{{ $p.RelPermalink }}">
-<img width="1280" height="720" alt="{{ $p.Params.alt }}" src="{{ $p.Params.image }}" {{ if .lead }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}>
+<img width="1280" height="720" alt="{{ $p.Params.alt }}" src="{{ $p.Params.image }}" decoding="async" {{ if .lead }}fetchpriority="high"{{ end }}>
 <div><span class="pill">{{ index $p.Params.categories 0 }}</span>
 {{ if .lead }}<h1>{{ $p.Title }}</h1><p>{{ $p.Description }}</p>{{ else }}<h2>{{ $p.Title }}</h2>{{ end }}
 <small>{{ $p.Date.Format "Jan 2, 2006" }} · {{ $p.ReadingTime }} min read{{ if $p.Draft }} · Demo{{ end }}</small></div></a>
