@@ -18,3 +18,11 @@
 {{- if $img -}}{{- $ld = merge $ld (dict "image" (slice $img)) -}}{{- end -}}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- end -}}
+{{- if not hugo.IsServer -}}
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M6X5FLQZ"></script>
+{{- end -}}
