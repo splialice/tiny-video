@@ -6,9 +6,9 @@ draft: false
 author: "TinyBacklot"
 categories: ["Games"]
 description: "How Nintendo’s 1991 fallout with Sony led to a bizarre 1994 Philips CD-i puzzle game—and why Hotel Mario’s stiff cutscenes became YouTube Poop folklore."
-image: "/images/hotel-mario-cover.svg"
-alt: "Retro marquee illustration for Hotel Mario on the Philips CD-i showing hotel doors and a toaster."
-credit: "Editorial illustrations for TinyBacklot."
+image: "/images/hotel-mario-cdi-cover.jpg"
+alt: "Philips CD-i 910 multimedia console and remote controller that ran Hotel Mario in 1994."
+credit: "Cover photo by Evan-Amos (CC BY-SA 3.0). Box art and gameplay screenshot © Philips Interactive Media / Nintendo (editorial fair use)."
 ---
 
 Most people know **Hotel Mario** from five-second YouTube clips: stiff, wobbly animation, Mario squinting at a piece of toast, and a voice line that makes no logical sense whatsoever.
@@ -23,11 +23,13 @@ Sony took its spurned prototype and went on to build the original PlayStation. M
 
 That strange corporate footnote gave us three infamous CD-i *Zelda* games—and, in **1994**, a Mario game developed by **Fantasy Factory** called *Hotel Mario*.
 
+![Official 1994 North American Philips CD-i box art for Hotel Mario.](/images/hotel-mario-box.jpg)
+
 ## What the actual game is: closing doors for hours
 
 If you have only seen the cutscenes, it is easy to assume *Hotel Mario* is a broken platformer. In reality, it is a single-screen arcade puzzle game about **shutting doors**.
 
-![Diagram showing Hotel Mario’s elevator and door-closing puzzle gameplay across multiple hotel floors.](/images/hotel-mario-gameplay.svg)
+![In-game screenshot of Hotel Mario showing Mario on a multi-floor hotel stage with doors and elevators.](/images/hotel-mario-stage.png)
 
 Bowser has turned the Mushroom Kingdom into seven themed hotels. Each stage drops Mario (or Luigi) onto a multi-floor building packed with open doors and wandering enemies.
 
