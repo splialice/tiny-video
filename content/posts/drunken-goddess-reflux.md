@@ -1,11 +1,11 @@
 ---
-title: "Why Drunken Goddess Reflux Sold 2.5 Million in One Week"
+title: "Why Drunken Goddess Reflux Sold 2 Million in Five Days"
 date: 2026-12-18T14:40:00+08:00
-lastmod: 2026-12-18T14:40:00+08:00
+lastmod: 2026-12-18T14:55:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
-description: "Inside the 2026 Steam phenomenon Drunken Goddess Reflux: why its director built it like a shot glass, pulled the public demo to dodge AI clones, and sold 2.5 million copies in seven days."
+description: "Inside the 2026 Steam phenomenon Drunken Goddess Reflux: why its director built it like a shot glass, pulled the public demo to dodge AI clones, and passed 2 million copies in five days."
 image: "/images/drunken-goddess-cover.jpg"
 alt: "Official Steam artwork for Drunken Goddess Reflux featuring Femme Soule."
 credit: "Official Steam store artwork and screenshots © WHO YOU / Alliance Arts."
@@ -19,7 +19,7 @@ That is the entire pitch of **Drunken Goddess Reflux**—known in Japan under th
 
 On the surface, it looks like a late-night joke game built for Twitch clips. You drink random cocktails, your vision wobbles, and instead of fighting fair, you play rule-breaking trick cards that actually get nastier the drunker you get. If you survive the table, there are 3D bar exploration segments and more than eleven ways for the night to go horribly wrong.
 
-Okay, pause the drinking contest for a second—how did a five-hour indie bar game clear **2.5 million copies** and **120,000 concurrent Steam players** within seven days of launching on December 8, 2026?
+Okay, pause the drinking contest for a second—how did a five-hour indie bar game pass **2 million copies** in five days and hit a launch-day peak of **109,934 concurrent Steam players** right after launching on December 8, 2026?
 
 ## Built like a shot glass, not a 100-hour RPG
 
