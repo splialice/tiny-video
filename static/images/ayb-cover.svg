@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E121B"/>
+      <stop offset="100%" stop-color="#1A2234"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#space)"/>
+  <!-- Subtle CRT scanlines / star dots -->
+  <g fill="#FAF9F5" opacity="0.45">
+    <circle cx="130" cy="95" r="2"/>
+    <circle cx="290" cy="65" r="1.5"/>
+    <circle cx="910" cy="85" r="2"/>
+    <circle cx="1070" cy="145" r="1.5"/>
+    <circle cx="180" cy="240" r="1.5"/>
+    <circle cx="1010" cy="270" r="2"/>
+  </g>
+
+  <!-- Spaceship bridge viewport frame -->
+  <rect x="110" y="55" width="980" height="395" rx="14" fill="#121824" stroke="#53687E" stroke-width="6"/>
+  <!-- Red alert side pillars -->
+  <rect x="128" y="75" width="16" height="355" rx="4" fill="#AD3217"/>
+  <rect x="1056" y="75" width="16" height="355" rx="4" fill="#AD3217"/>
+
+  <!-- Center transmission monitor -->
+  <rect x="330" y="92" width="540" height="320" rx="8" fill="#090D14" stroke="#7AD96B" stroke-width="3"/>
+  <!-- Radar grid lines -->
+  <g stroke="#21422A" stroke-width="1.5">
+    <line x1="330" y1="172" x2="870" y2="172"/>
+    <line x1="330" y1="252" x2="870" y2="252"/>
+    <line x1="330" y1="332" x2="870" y2="332"/>
+    <line x1="465" y1="92" x2="465" y2="412"/>
+    <line x1="600" y1="92" x2="600" y2="412"/>
+    <line x1="735" y1="92" x2="735" y2="412"/>
+  </g>
+
+  <!-- Stylized cyborg commander silhouette -->
+  <g fill="#C6CED6" stroke="#151717" stroke-width="3">
+    <path d="M510 390 L535 280 Q600 250 665 280 L690 390 Z" fill="#2A3544"/>
+    <circle cx="600" cy="215" r="56" fill="#B8C2CC"/>
+    <!-- Cybernetic visor eye -->
+    <rect x="562" y="198" width="76" height="22" rx="4" fill="#AD3217"/>
+    <circle cx="618" cy="209" r="5" fill="#F4C15D"/>
+  </g>
+
+  <!-- Classic 16-bit dialogue box at bottom -->
+  <rect x="110" y="478" width="980" height="142" rx="10" fill="#0D1117" stroke="#FAF9F5" stroke-width="4"/>
+  <text x="150" y="532" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#7AD96B">CATS:</text>
+  <text x="150" y="578" font-family="Courier New, monospace" font-size="31" font-weight="bold" fill="#FAF9F5">ALL YOUR BASE ARE BELONG TO US.</text>
+</svg>
