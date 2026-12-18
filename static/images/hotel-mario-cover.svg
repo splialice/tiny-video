@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#1C1820"/>
+  <!-- Warm retro hotel backdrop -->
+  <rect x="140" y="75" width="920" height="525" rx="14" fill="#2A212B" stroke="#F4C15D" stroke-width="5"/>
+  <!-- Marquee sign -->
+  <rect x="290" y="38" width="620" height="84" rx="10" fill="#AD3217" stroke="#F4C15D" stroke-width="4"/>
+  <text x="600" y="93" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#FAF9F5" text-anchor="middle" letter-spacing="3">HOTEL MARIO</text>
+
+  <!-- Three hotel floors with doors -->
+  <g stroke="#151717" stroke-width="3">
+    <!-- Floor 1 -->
+    <rect x="210" y="165" width="780" height="14" fill="#534252"/>
+    <rect x="245" y="185" width="78" height="118" rx="4" fill="#C47A3C"/>
+    <rect x="425" y="185" width="78" height="118" rx="4" fill="#120E14"/>
+    <rect x="605" y="185" width="78" height="118" rx="4" fill="#C47A3C"/>
+    <rect x="785" y="185" width="78" height="118" rx="4" fill="#C47A3C"/>
+
+    <!-- Floor 2 -->
+    <rect x="210" y="325" width="780" height="14" fill="#534252"/>
+    <rect x="245" y="345" width="78" height="118" rx="4" fill="#120E14"/>
+    <rect x="425" y="345" width="78" height="118" rx="4" fill="#C47A3C"/>
+    <rect x="605" y="345" width="78" height="118" rx="4" fill="#120E14"/>
+    <rect x="785" y="345" width="78" height="118" rx="4" fill="#C47A3C"/>
+  </g>
+
+  <!-- Door knobs -->
+  <g fill="#F4C15D">
+    <circle cx="308" cy="245" r="5"/>
+    <circle cx="668" cy="245" r="5"/>
+    <circle cx="848" cy="245" r="5"/>
+    <circle cx="488" cy="405" r="5"/>
+    <circle cx="848" cy="405" r="5"/>
+  </g>
+
+  <!-- Toaster badge on right -->
+  <g transform="translate(915, 385)">
+    <rect x="0" y="20" width="74" height="52" rx="8" fill="#DCE1E5" stroke="#151717" stroke-width="3"/>
+    <rect x="14" y="0" width="18" height="22" rx="2" fill="#E3A72F" stroke="#151717" stroke-width="2"/>
+    <rect x="42" y="0" width="18" height="22" rx="2" fill="#E3A72F" stroke="#151717" stroke-width="2"/>
+  </g>
+
+  <!-- Bottom strip -->
+  <rect x="210" y="505" width="780" height="56" rx="8" fill="#120E14"/>
+  <text x="600" y="540" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#F4C15D" text-anchor="middle">PHILIPS CD-i · 1994 · CLOSE EVERY DOOR</text>
+</svg>

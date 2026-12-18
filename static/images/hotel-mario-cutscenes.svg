@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#F2EDE2"/>
+  <rect x="65" y="55" width="830" height="430" rx="18" fill="#151717" stroke="#55524C" stroke-width="5"/>
+  <!-- Retro CRT screen -->
+  <rect x="105" y="90" width="750" height="305" rx="12" fill="#232B38" stroke="#F4C15D" stroke-width="3"/>
+  <text x="480" y="142" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#FFAB8D" text-anchor="middle">1994 FMV CUTSCENES → 2000s YOUTUBE POOP</text>
+
+  <!-- Quote card 1 -->
+  <rect x="145" y="175" width="670" height="78" rx="8" fill="#10141A" stroke="#7AD96B" stroke-width="2"/>
+  <text x="480" y="222" font-family="Courier New, monospace" font-size="23" font-weight="bold" fill="#FAF9F5" text-anchor="middle">"You know what they say: All toasters toast toast!"</text>
+
+  <!-- Quote card 2 -->
+  <rect x="145" y="278" width="670" height="78" rx="8" fill="#10141A" stroke="#AD3217" stroke-width="2"/>
+  <text x="480" y="325" font-family="Courier New, monospace" font-size="21" font-weight="bold" fill="#F4C15D" text-anchor="middle">Stiff MS-Paint-era animation + campy voice lines = meme gold</text>
+
+  <text x="480" y="446" font-family="Georgia, serif" font-size="18" fill="#B8C2CC" text-anchor="middle">An obscure 1994 flop became early YouTube’s favorite remix material.</text>
+</svg>
