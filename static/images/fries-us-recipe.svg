@@ -1,33 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
   <rect width="960" height="540" fill="#FAF9F5"/>
   <rect x="45" y="45" width="870" height="450" rx="12" fill="#FFFDF8" stroke="#151717" stroke-width="4"/>
-  <!-- Red header strip -->
   <rect x="45" y="45" width="870" height="72" rx="10" fill="#AD3217"/>
-  <text x="85" y="90" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#FAF9F5">US RECIPE · ~10–14 INGREDIENTS</text>
+  <text x="85" y="90" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FAF9F5">US · BEEF FLAVORING IN PAR-FRYING OIL</text>
 
-  <!-- Ingredient chips -->
   <g font-family="Georgia, serif" font-size="18" fill="#151717">
-    <rect x="85" y="148" width="175" height="44" rx="22" fill="#F2EDE2" stroke="#151717" stroke-width="2"/>
-    <text x="172" y="176" text-anchor="middle">Potatoes</text>
+    <rect x="85" y="150" width="180" height="46" rx="23" fill="#F2EDE2" stroke="#151717" stroke-width="2"/>
+    <text x="175" y="179" text-anchor="middle">Potatoes</text>
 
-    <rect x="280" y="148" width="285" height="44" rx="22" fill="#F2EDE2" stroke="#151717" stroke-width="2"/>
-    <text x="422" y="176" text-anchor="middle">4-Oil Blend (Canola / Corn / Soy)</text>
+    <rect x="285" y="150" width="325" height="46" rx="23" fill="#F2EDE2" stroke="#151717" stroke-width="2"/>
+    <text x="447" y="179" text-anchor="middle">Vegetable Oil (4-oil blend listed)</text>
 
-    <rect x="585" y="148" width="290" height="44" rx="22" fill="#AD3217" stroke="#151717" stroke-width="2"/>
-    <text x="730" y="176" font-weight="bold" fill="#FAF9F5" text-anchor="middle">Natural Beef Flavor*</text>
+    <rect x="630" y="150" width="245" height="46" rx="23" fill="#AD3217" stroke="#151717" stroke-width="2"/>
+    <text x="752" y="179" font-weight="bold" fill="#FAF9F5" text-anchor="middle">Natural Beef Flavor</text>
 
-    <rect x="85" y="216" width="245" height="44" rx="22" fill="#F4C15D" stroke="#151717" stroke-width="2"/>
-    <text x="207" y="244" text-anchor="middle">Wheat &amp; Milk Derivatives</text>
+    <rect x="85" y="220" width="365" height="46" rx="23" fill="#F4C15D" stroke="#151717" stroke-width="2"/>
+    <text x="267" y="249" text-anchor="middle">Hydrolyzed Wheat &amp; Milk Derivatives</text>
 
-    <rect x="350" y="216" width="275" height="44" rx="22" fill="#F2EDE2" stroke="#151717" stroke-width="2"/>
-    <text x="487" y="244" text-anchor="middle">Sodium Acid Pyrophosphate</text>
-
-    <rect x="645" y="216" width="230" height="44" rx="22" fill="#F2EDE2" stroke="#151717" stroke-width="2"/>
-    <text x="760" y="244" text-anchor="middle">Citric Acid &amp; Dextrose</text>
+    <rect x="470" y="220" width="405" height="46" rx="23" fill="#F2EDE2" stroke="#151717" stroke-width="2"/>
+    <text x="672" y="249" text-anchor="middle">Dextrose · Sodium Acid Pyrophosphate · Salt</text>
   </g>
 
   <rect x="85" y="305" width="790" height="145" rx="8" fill="#F2EDE2"/>
-  <text x="115" y="352" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#AD3217">*Not vegetarian or vegan in the United States.</text>
-  <text x="115" y="394" font-family="Georgia, serif" font-size="18" fill="#3C3935">Added in 1990 after switching away from 93% beef tallow</text>
-  <text x="115" y="422" font-family="Georgia, serif" font-size="18" fill="#3C3935">so US fries would still taste like the old beef-fat recipe.</text>
+  <text x="115" y="352" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#AD3217">Source: McDonald’s US Basket of Fries product label</text>
+  <text x="115" y="392" font-family="Georgia, serif" font-size="18" fill="#3C3935">Flavoring is added during supplier par-frying before restaurants</text>
+  <text x="115" y="422" font-family="Georgia, serif" font-size="18" fill="#3C3935">cook the fries. Starting ingredients include wheat and milk.</text>
 </svg>

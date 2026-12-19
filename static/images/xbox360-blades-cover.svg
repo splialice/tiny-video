@@ -10,50 +10,39 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="675" fill="url(#bg)"/>
-  <!-- Subtle ambient radial light -->
-  <circle cx="230" cy="337" r="240" fill="#77C824" opacity="0.12"/>
+  <circle cx="215" cy="337" r="230" fill="#77C824" opacity="0.12"/>
 
-  <!-- Five overlapping curved Blades -->
+  <!-- Four overlapping curved launch blades (2005) -->
   <g stroke="#0D1012" stroke-width="3">
-    <!-- Blade 1: Marketplace (Orange) -->
-    <path d="M120 95 Q165 337 120 580 L235 580 Q275 337 235 95 Z" fill="#D96B27"/>
-    <!-- Blade 2: Xbox Live (Warm Gold) -->
-    <path d="M210 85 Q255 337 210 590 L330 590 Q370 337 330 85 Z" fill="#E3A72F"/>
-    <!-- Blade 3: Games (Xbox Green - active) -->
-    <path d="M305 70 Q355 337 305 605 L825 605 Q865 337 825 70 Z" fill="#ECEFE9"/>
-    <!-- Blade 4: Media (Cool Blue) -->
-    <path d="M805 85 Q845 337 805 590 L945 590 Q985 337 945 85 Z" fill="#3B82B8"/>
-    <!-- Blade 5: System (Slate Purple) -->
-    <path d="M925 95 Q965 337 925 580 L1075 580 Q1115 337 1075 95 Z" fill="#6F5B9E"/>
+    <path d="M165 85 Q210 337 165 590 L300 590 Q340 337 300 85 Z" fill="#E3A72F"/>
+    <path d="M275 70 Q325 337 275 605 L815 605 Q855 337 815 70 Z" fill="#ECEFE9"/>
+    <path d="M795 85 Q835 337 795 590 L940 590 Q980 337 940 85 Z" fill="#3B82B8"/>
+    <path d="M920 95 Q960 337 920 580 L1070 580 Q1110 337 1070 95 Z" fill="#6F5B9E"/>
   </g>
 
-  <!-- Active Blade Header Strip -->
-  <path d="M318 98 L814 98 L822 156 L312 156 Z" fill="url(#glow)"/>
-  <text x="355" y="137" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#101417">Games</text>
-  <text x="785" y="135" font-family="Georgia, serif" font-size="18" fill="#101417" text-anchor="end">2005</text>
+  <path d="M288 98 L804 98 L812 156 L282 156 Z" fill="url(#glow)"/>
+  <text x="328" y="137" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#101417">Games</text>
+  <text x="775" y="135" font-family="Georgia, serif" font-size="17" fill="#101417" text-anchor="end">2005 Launch · 4 Tabs</text>
 
-  <!-- Menu Rows inside active Blade -->
   <g>
-    <rect x="360" y="195" width="420" height="58" rx="8" fill="#77C824" stroke="#151717" stroke-width="2.5"/>
-    <text x="388" y="232" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#101417">Play Game</text>
+    <rect x="330" y="198" width="435" height="58" rx="8" fill="#77C824" stroke="#151717" stroke-width="2.5"/>
+    <text x="358" y="235" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#101417">Play Game</text>
 
-    <rect x="360" y="272" width="420" height="52" rx="8" fill="#DCE1D8"/>
-    <text x="388" y="305" font-family="Georgia, serif" font-size="20" fill="#2A3035">Achievements</text>
+    <rect x="330" y="274" width="435" height="52" rx="8" fill="#DCE1D8"/>
+    <text x="358" y="307" font-family="Georgia, serif" font-size="20" fill="#2A3035">Achievements</text>
 
-    <rect x="360" y="340" width="420" height="52" rx="8" fill="#DCE1D8"/>
-    <text x="388" y="373" font-family="Georgia, serif" font-size="20" fill="#2A3035">Xbox Live Arcade</text>
+    <rect x="330" y="342" width="435" height="52" rx="8" fill="#DCE1D8"/>
+    <text x="358" y="375" font-family="Georgia, serif" font-size="20" fill="#2A3035">Xbox Live Arcade</text>
 
-    <rect x="360" y="408" width="420" height="52" rx="8" fill="#DCE1D8"/>
-    <text x="388" y="441" font-family="Georgia, serif" font-size="20" fill="#2A3035">Demos &amp; Trailers</text>
+    <rect x="330" y="410" width="435" height="52" rx="8" fill="#DCE1D8"/>
+    <text x="358" y="443" font-family="Georgia, serif" font-size="20" fill="#2A3035">Demos &amp; Trailers</text>
   </g>
 
-  <!-- Left Xbox Guide Sphere -->
-  <circle cx="158" cy="337" r="46" fill="#F2F4F0" stroke="#101412" stroke-width="4"/>
-  <path d="M132 313 Q158 337 184 313 M132 361 Q158 337 184 361" fill="none" stroke="#66B81D" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="152" cy="337" r="46" fill="#F2F4F0" stroke="#101412" stroke-width="4"/>
+  <path d="M126 313 Q152 337 178 313 M126 361 Q152 337 178 361" fill="none" stroke="#66B81D" stroke-width="9" stroke-linecap="round"/>
 
-  <!-- Subtle vertical labels on side blades -->
-  <text x="172" y="545" font-family="Georgia, serif" font-size="14" fill="#FAF9F5" text-anchor="middle">STORE</text>
-  <text x="268" y="545" font-family="Georgia, serif" font-size="14" fill="#151717" text-anchor="middle">LIVE</text>
-  <text x="885" y="545" font-family="Georgia, serif" font-size="14" fill="#FAF9F5" text-anchor="middle">MEDIA</text>
-  <text x="1008" y="545" font-family="Georgia, serif" font-size="14" fill="#FAF9F5" text-anchor="middle">SYSTEM</text>
+  <text x="236" y="545" font-family="Georgia, serif" font-size="14" fill="#151717" text-anchor="middle">LIVE</text>
+  <text x="876" y="545" font-family="Georgia, serif" font-size="14" fill="#FAF9F5" text-anchor="middle">MEDIA</text>
+  <text x="1002" y="545" font-family="Georgia, serif" font-size="14" fill="#FAF9F5" text-anchor="middle">SYSTEM</text>
+  <text x="545" y="642" font-family="Georgia, serif" font-size="15" fill="#B8C2CC" text-anchor="middle">Illustration · Marketplace became a 5th standalone blade in Spring 2007.</text>
 </svg>

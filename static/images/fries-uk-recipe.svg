@@ -1,26 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
   <rect width="960" height="540" fill="#FAF9F5"/>
   <rect x="45" y="45" width="870" height="450" rx="12" fill="#FFFDF8" stroke="#151717" stroke-width="4"/>
-  <!-- Green/charcoal header strip -->
   <rect x="45" y="45" width="870" height="72" rx="10" fill="#2A5B46"/>
-  <text x="85" y="90" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#FAF9F5">UK &amp; EUROPE RECIPE · 4 INGREDIENTS</text>
+  <text x="85" y="90" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FAF9F5">UK · DEDICATED PLANT-OIL FRYERS</text>
 
-  <g font-family="Georgia, serif" font-size="20" fill="#151717">
-    <rect x="85" y="155" width="180" height="52" rx="26" fill="#E9EFEA" stroke="#2A5B46" stroke-width="2.5"/>
-    <text x="175" y="188" text-anchor="middle">1. Potatoes</text>
+  <g font-family="Georgia, serif" font-size="19" fill="#151717">
+    <rect x="85" y="155" width="185" height="52" rx="26" fill="#E9EFEA" stroke="#2A5B46" stroke-width="2.5"/>
+    <text x="177" y="188" text-anchor="middle">Potatoes</text>
 
-    <rect x="285" y="155" width="335" height="52" rx="26" fill="#E9EFEA" stroke="#2A5B46" stroke-width="2.5"/>
-    <text x="452" y="188" text-anchor="middle">2. Rapeseed &amp; Sunflower Oil</text>
+    <rect x="290" y="155" width="350" height="52" rx="26" fill="#E9EFEA" stroke="#2A5B46" stroke-width="2.5"/>
+    <text x="465" y="188" text-anchor="middle">Sunflower &amp; Rapeseed Oil</text>
 
-    <rect x="640" y="155" width="235" height="52" rx="26" fill="#E9EFEA" stroke="#2A5B46" stroke-width="2.5"/>
-    <text x="757" y="188" text-anchor="middle">3. Dextrose</text>
-
-    <rect x="85" y="228" width="180" height="52" rx="26" fill="#E9EFEA" stroke="#2A5B46" stroke-width="2.5"/>
-    <text x="175" y="261" text-anchor="middle">4. Salt</text>
+    <rect x="660" y="155" width="215" height="52" rx="26" fill="#E9EFEA" stroke="#2A5B46" stroke-width="2.5"/>
+    <text x="767" y="188" text-anchor="middle">Dextrose (seasonal)</text>
   </g>
 
-  <rect x="85" y="305" width="790" height="145" rx="8" fill="#E9EFEA"/>
-  <text x="115" y="352" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2A5B46">Certified vegetarian &amp; vegan in the UK.</text>
-  <text x="115" y="394" font-family="Georgia, serif" font-size="18" fill="#2B3831">No beef flavoring, no wheat, no dairy derivatives.</text>
-  <text x="115" y="422" font-family="Georgia, serif" font-size="18" fill="#2B3831">Built for European allergen laws and local rapeseed crops.</text>
+  <rect x="85" y="295" width="790" height="155" rx="8" fill="#E9EFEA"/>
+  <text x="115" y="344" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2A5B46">McDonald’s UK describes its fries as suitable for vegans.</text>
+  <text x="115" y="384" font-family="Georgia, serif" font-size="18" fill="#2B3831">Cooked in dedicated fryers with non-hydrogenated oil blend.</text>
+  <text x="115" y="416" font-family="Georgia, serif" font-size="17" fill="#2B3831">Dextrose may be added early in the potato season (UK FAQ).</text>
 </svg>

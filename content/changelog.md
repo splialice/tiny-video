@@ -5,6 +5,16 @@ description: Site updates, layout improvements, and new features on TinyBacklot.
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.3.0 — 2026-12-19
+- **Social Meta & Schema Fixes**: Added `og:image`, `og:image:alt`, and `twitter:image` tags for all articles using `.Params.image`, removed duplicate `BlogPosting` markup on posts, and switched the HTML [Sitemap](/sitemap/) page from a blank article schema to `CollectionPage`.
+- **HTML Sitemap & Video Section**: Renamed `TV` to `Video`, added a browsable HTML [Sitemap](/sitemap/) page linked from the footer, and expanded the catalog to 11 stories across `Games`, `Anime`, `Video`, and `Products`.
+- **Image Optimization**: Compressed oversized JPEG covers and inline art (including reducing `hotel-mario-box.jpg` from 216 KB to 30 KB) and switched card/compare images to eager async decoding.
+- **Wave 1 Fact-Check Corrections**:
+  - [McDonald’s Fries](/posts/why-mcdonalds-fries-taste-different-abroad/): Corrected Japan’s frying-oil listing to beef tallow and palm oil per McDonald’s Japan’s FAQ, and aligned US/UK comparisons to their official source denominators.
+  - [Xbox 360 Blades](/posts/xbox-360-blades-dashboard/): Updated launch Blades illustrations and copy to reflect 4 tabs in November 2005 and the standalone 5th `Marketplace` blade added in Spring 2007.
+  - [All Your Base Are Belong to Us](/posts/all-your-base-are-belong-to-us/): Corrected the European Mega Drive release year to 1992, fixed Mechanic/Captain speaker labels inside the comparison SVG, and cited Bad-CRC’s February 16, 2001 Newgrounds upload.
+  - [Dragon Power](/posts/dragon-power-sandwiches/): Corrected the Swift Cloud vs. sandwich scene order from the transcript, cited the official US NES manual, and labeled comparison sprites as illustrations.
+
 ## v0.2.0 — 2026-12-16
 - **Sticky Table of Contents**: Added an automated scroll-tracking "On this page" outline on desktop articles and a collapsible outline on mobile.
 - **Trust & Policy Pages**: Added [Privacy Policy](/privacy/), [Terms of Use](/terms/), and [Editorial Policy](/editorial-policy/) alongside [About](/about/) and [Contact](/contact/).

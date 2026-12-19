@@ -1,51 +1,43 @@
 ---
-title: "How “All Your Base Are Belong to Us” Happened in 1991"
+title: "All Your Base Are Belong to Us: Where It Came From"
 date: 2026-12-18T09:30:00+08:00
-lastmod: 2026-12-18T09:30:00+08:00
+lastmod: 2026-12-19T17:42:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
-description: "How a rushed 1991 European Sega Mega Drive translation of Toaplan’s Zero Wing turned ordinary sci-fi villain dialogue into one of the internet’s first viral memes."
+description: "Follow CATS from Zero Wing’s 1992 European Mega Drive intro to a 2001 Newgrounds Flash upload, with the Japanese threat and English wording side by side."
 image: "/images/ayb-cover.svg"
-alt: "Retro 16-bit spaceship bridge illustration showing cyborg villain CATS and the dialogue line ALL YOUR BASE ARE BELONG TO US."
-credit: "Editorial illustrations for TinyBacklot."
+alt: "Illustrated 16-bit spaceship bridge scene featuring cyborg villain CATS and the dialogue line ALL YOUR BASE ARE BELONG TO US."
+credit: "Editorial illustrations for TinyBacklot. Timeline verified against Toaplan history, Shmuplations, and Newgrounds archive."
 ---
 
-Before social media algorithms existed, one mangled sentence from a forgotten 16-bit space shooter took over the entire English-speaking internet.
+The threat fits cleanly on a spaceship monitor. A decade later, it fit just as neatly on a doctored fast-food sign.
 
-**"All your base are belong to us."**
+**"All your base are belong to us."** Before video feeds took over the web, this slightly broken sentence from a 16-bit shoot-’em-up became one of the early internet’s most recognizable inside jokes. Tracking how it got there takes three stops: a 1989 arcade cabinet, a 1992 European console cartridge, and a February 2001 Flash upload.
 
-If you were online in the early 2000s, you saw it everywhere—pasted over fast-food signs, shouted in forum threads, and set to pulsing techno music. Yet the line didn’t start as a joke. It began in 1991 as a completely serious sci-fi cutscene in a Japanese arcade port.
+## Which version of Zero Wing had the line?
 
-## 1989–1991: A normal space shooter gets a rushed console intro
+**Zero Wing** began life in **1989** as a Japanese arcade shoot-’em-up listed in [Toaplan’s company history](https://toaplan.co.jp/history/). Toaplan ported it to the Japanese **Mega Drive** in **1991**, and the English-language **European Mega Drive** release arrived in **1992** with an added opening cutscene featuring the villain **CATS**.
 
-The game was **Zero Wing**, a scrolling shoot-’em-up originally released in Japanese arcades in **1989** by **Toaplan**. Like most arcade shooters of the era, it barely had a plot—just spaceships, lasers, and boss fights.
+Asked years later who actually wrote that English script, Toaplan co-founder Masahiro Yuge offered a cautious guess in a [2012 interview translated by Shmuplations](https://shmuplations.com/toaplan-yuge/): *"It may have been"* a colleague who handled overseas business. There is no confirmed credit on the box—only the cutscene itself.
 
-When Toaplan ported *Zero Wing* to the **Sega Mega Drive** for Europe in **1991**, the home console version got a brand-new animated opening cutscene to set the stakes. A cyborg villain named **CATS** hijacks a federation ship’s main screen and announces that resistance is pointless.
+## What did CATS say in Japanese?
 
-In Japanese, the scene reads like standard, dramatic space-opera dialogue. When it came time to put that script into English for Europe, however, the job was handled internally by staff dealing with overseas business rather than a professional native English translator.
+The opening exchange wasn’t just a single slip of the keyboard. Across the full bridge scene, several characters speak in stiff, literal English that bends standard grammar out of shape.
 
-## Original Japanese vs. the 1991 European Mega Drive cut
+{{< compare left="/images/ayb-jp-original.svg" right="/images/ayb-eu-translation.svg" leftAlt="Illustrated excerpt of the Japanese Zero Wing dialogue in romanization and its English sense." rightAlt="Illustrated excerpt of the 1992 European Mega Drive intro with corrected Mechanic, CATS, and Captain lines." before="Original · Japan (1991)" after="Europe Mega Drive (1992)" caption="Illustrated excerpts comparing the Japanese dialogue sense against the 1992 European Mega Drive script." >}}
 
-The result wasn’t one typo—it was an entire two-minute opening crawl where almost every sentence bent English grammar in half.
+Cross-checked against the [Japanese and English *Zero Wing* transcript](https://zawatto.com/meme/all-your-base-are-belong-to-us/), here is who actually says what in the bridge scene:
 
-{{< compare left="/images/ayb-jp-original.svg" right="/images/ayb-eu-translation.svg" leftAlt="Original 1991 Japanese Zero Wing script meaning All of your bases have been taken over by CATS." rightAlt="1991 European Mega Drive translation reading Someone set up us the bomb and All your base are belong to us." before="Original · Japan" after="Local Cut · Europe" caption="Normal sci-fi threat in Japanese versus the infamous 1991 European Mega Drive script." >}}
+* **Mechanic:** *"Somebody set up us the bomb."* — Reporting that an explosive device has been planted on board.
+* **CATS:** *"All your base are belong to us."* — From the Japanese *"Kimitachi no kichi wa subete CATS ga itadaita"*, meaning *"All of your bases have been taken over by CATS."* (In the Japanese line right before it, CATS notes that even the Federation Forces helped.)
+* **CATS:** *"You have no chance to survive make your time."* — A garbled threat along the lines of *"You have no chance to survive—make the most of your remaining time."*
+* **Captain:** *"For great justice."* — Delivered as he orders every ZIG fighter launched.
 
-Here is what those famous lines were actually supposed to convey:
+## Who made the 2001 Flash remix?
 
-* **"Someone set up us the bomb."** — A crew member reporting that explosives have been planted on the ship.
-* **"All your base are belong to us."** — From the Japanese *"Kimitachi no kichi wa subete CATS ga itadaita"*—meaning *"All of your bases have been taken over by CATS."*
-* **"You have no chance to survive make your time."** — Essentially *"You have no chance to survive, make your peace / say your prayers."*
-* **"For great justice."** — The captain’s rallying cry as he launches every fighter to stop CATS.
+For years, the cutscene lived mostly in retro-gaming memory. Then gaming forums began passing around screenshots and GIFs of the bridge dialogue—and doctoring the sentence onto real-world road signs, billboards, and product boxes.
 
-At the time, *Zero Wing* came and went quietly in Europe. Most players chuckled at the weird English for five seconds and moved on to shooting aliens.
+On **February 16, 2001**, [Bad-CRC uploaded a Flash animation to Newgrounds](https://www.newgrounds.com/portal/view/11940) that compiled those forum images and cutscene frames to driving electronic music by **The Laziest Men on Mars** (*"Invasion of the Gabber Robots"*). The upload timestamp doesn’t mark the very first joke on the web, but it helped launch the phrase well beyond Mega Drive fans.
 
-## 2001: How a Flash video turned a 1991 typo into internet history
-
-For nearly a decade, the cutscene sat buried on old 16-bit cartridges.
-
-Then, around **2000–2001**, screenshots and GIFs of the *Zero Wing* intro started circulating on gaming forums. Everything changed in early **2001**, when a Newgrounds Flash animation paired screenshots of the cutscene—and dozens of Photoshopped real-world signs—with a pulsing techno track called **"Invasion of the Gabber Robots"** by the electronic group **The Laziest Men on Mars**.
-
-> "A rushed 1991 office translation sat unnoticed for ten years—until early-2000s Flash culture turned it into the internet’s favorite inside joke."
-
-Almost overnight, *"All your base are belong to us"* jumped out of retro gaming circles and became one of the very first truly viral internet memes—proof that in localization, the tiniest human shortcut can outlive the game itself.
+A single tentative export translation had already outlived its arcade cabinet by twelve years—and it hasn’t stopped circulating since.

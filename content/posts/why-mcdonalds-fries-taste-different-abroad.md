@@ -1,41 +1,44 @@
 ---
-title: "Why McDonald’s Fries Have 14 Ingredients in US, 4 in UK"
+title: "McDonald’s Fries in the US, UK and Japan Compared"
 date: 2026-12-19T11:00:00+08:00
-lastmod: 2026-12-19T11:00:00+08:00
+lastmod: 2026-12-19T17:42:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
-description: "Why American McDonald’s fries still carry wheat-and-milk beef flavoring while UK fries use four vegan ingredients—plus how Skittles and Mountain Dew change recipes at the border."
+description: "Where does beef enter the recipe? Compare US supplier flavoring, UK dedicated plant-oil fryers, and the beef tallow listed by McDonald’s Japan."
 image: "/images/mcdonalds-fries-cover.jpg"
 alt: "Close-up photo of a red box of golden McDonald's French fries."
-credit: "Cover photo via Wikimedia Commons (CC BY-SA 4.0). Ingredient comparisons for TinyBacklot."
+credit: "Cover photo via Wikimedia Commons (CC BY-SA 4.0). Recipe comparisons compiled from official McDonald's US, UK, and Japan FAQ/product pages."
 ---
 
-Order a large fry at a McDonald’s in London, Tokyo, or New York, and the red paper sleeve looks identical. Bite into them side by side, though, and your tongue notices something is slightly off.
+In the United States, start with the supplier’s fryer. In Japan, ask what goes into the restaurant fryer. In the UK, ask whether the vat touches anything else.
 
-In the UK, the fries taste lighter, cleaner, and strictly like potato and oil. In the United States, they carry a rich, lingering savoriness that vegetarians cannot touch. Same golden arches, same potatoes—so why do the ingredient labels look like two different products?
+Those three questions turn up three very different answers about the exact same red sleeve of golden fries.
 
-## 1990: The ghost of beef tallow in American fries
+## Where does the US beef flavor come from?
 
-Up until **1990**, American McDonald’s fries owed their famous flavor to a frying blend that was **93% beef tallow**. When public pressure over cholesterol and saturated fat forced McDonald’s to switch to 100% vegetable oil, customers immediately noticed the fries tasted flat.
+According to [McDonald’s US supplier FAQ](https://www.mcdonalds.com/us/en-us/faq/do-you-add-any-type-of-flavor-when-preparing-your-fries.html), fries are partially fried by suppliers before they reach restaurants—and that par-frying oil includes **natural beef flavor**. On the [US Basket of Fries ingredient label](https://www.mcdonalds.com/us/es-us/product/basket-of-fries.html), the starting ingredients listed for that natural beef flavor include **hydrolyzed wheat and hydrolyzed milk**.
 
-To bring back the old richness without going back to beef fat, McDonald’s US quietly built a workaround: **"natural beef flavor"**—made using **wheat and milk derivatives**—alongside a four-oil corn, canola, and soy blend and stabilizers that push the US label to roughly **10 to 14 ingredients**.
+That means American McDonald’s fries are not vegetarian or vegan, even though the restaurant fryers use vegetable oil.
 
-{{< compare left="/images/fries-us-recipe.svg" right="/images/fries-uk-recipe.svg" leftAlt="US McDonald's French fries ingredient card listing 10 to 14 items including natural beef flavor from wheat and milk." rightAlt="UK McDonald's French fries ingredient card listing 4 vegan ingredients: potatoes, rapeseed and sunflower oil, dextrose, and salt." before="US · 14 Ingredients" after="UK · 4 Ingredients" caption="American fries kept the 1990s beef-flavor workaround; British fries stripped down to four ingredients." >}}
+{{< compare left="/images/fries-us-recipe.svg" right="/images/fries-uk-recipe.svg" leftAlt="Illustration summarizing McDonald's US Basket of Fries supplier par-frying oil with natural beef flavor." rightAlt="Illustration summarizing McDonald's UK dedicated fryers with sunflower and rapeseed oil." before="US · Supplier Par-Frying" after="UK · Dedicated Plant Oil" caption="Illustration summarizing official McDonald’s US product labeling and McDonald’s UK FAQ guidance." >}}
 
-Across the Atlantic, McDonald’s UK skipped the beef-flavor chemistry altogether. Under stricter European allergen rules and stronger demand for plant-based menus, British fries settled on just **four ingredients**: potatoes, non-hydrogenated **rapeseed and sunflower oil**, dextrose, and salt. That makes UK McDonald’s fries certified vegan, while US fries still aren’t even vegetarian.
+## What oil does McDonald’s UK use?
 
-Meanwhile, Japan goes its own way again—relying on its own regional palm-and-vegetable oil blends tuned for local crispness standards and supply chains.
+Cross over to the United Kingdom and the FAQ reads much more simply. [McDonald’s UK states](https://www.mcdonalds.com/gb/en-gb/help/faq/are-your-fries-suitable-for-vegans.html) that its fries are cooked in **dedicated fryers** using a non-hydrogenated blend of **sunflower and rapeseed oil**, and describes them as **suitable for vegans**.
 
-## Skittles and Mountain Dew: Same shelf, different chemistry
+In a separate [UK sugar FAQ](https://www.mcdonalds.com/gb/en-gb/help/faq/do-your-fries-contain-sugar.html), McDonald’s notes that a small amount of **dextrose** may be added early in the potato season to keep the color consistent.
 
-Once you start reading overseas nutrition labels, McDonald’s fries aren’t even the weirdest case. Everyday snacks and sodas routinely swap out entire chemical formulas the moment they cross an ocean.
+## Does McDonald’s Japan use beef tallow?
 
-![Comparison card showing how Skittles (Titanium Dioxide) and Mountain Dew (BVO) changed formulas across the EU, Japan, and the US.](/images/skittles-bvo-rules.svg)
+Yes—and it says so directly on its own customer-service page. Under the question about frying oil on [McDonald’s Japan’s potato FAQ](https://www.mcdonalds.co.jp/cservice/list.potato/), the company lists a blend of **beef tallow and palm oil** (*牛脂とパーム油*).
 
-* **Skittles and the whitening-agent split:** In **2022**, the European Union banned **titanium dioxide (E171)**—the bright white pigment used in candy shells—over food-safety concerns, and restricts synthetic dyes like Yellow 5 and Yellow 6. European Skittles turned to plant-based colorings like turmeric and spirulina. Japan’s health ministry, by contrast, reconfirmed E171’s safety in **2023** and kept it legal. In the US, consumer lawsuits and global supply alignment pushed Mars to quietly remove titanium dioxide from American Skittles by late 2024 and early 2025.
-* **Mountain Dew’s floating citrus oil:** For decades, American citrus sodas used **brominated vegetable oil (BVO)**—a chemically modified oil containing bromine—to keep citrus flavoring from separating and floating to the top of the bottle. The EU and UK banned BVO decades ago, yet it stayed on American shelves until the **US FDA finally revoked BVO on July 3, 2024**, giving bottlers until **August 2, 2025** to clear it out completely.
+That is why travelers with dietary restrictions should never guess based on taste or packaging. In the US, beef flavor enters at the supplier stage. In Japan, beef tallow is right there in the frying-oil blend. In the UK, the fryers stay strictly plant-based.
 
-> "You don’t need a passport stamp to see where one country’s rules end and another’s begin—just flip over a bag of Skittles or a box of fries."
+## Why viral ingredient counts disagree
 
-So if your favorite fast-food side or corner-store soda tastes subtly different on vacation, you aren’t imagining it. Half the time, the recipe literally had to obey a different set of laws just to get off the boat.
+Social posts love comparing "14 US ingredients vs. 4 UK ingredients," but those two numbers rarely share the same denominator. Count only top-level groups on the US label (potatoes, vegetable oil, dextrose, sodium acid pyrophosphate, salt) and you get five; expand every sub-oil and flavoring starter and the number climbs fast. The UK FAQ, meanwhile, answers dietary questions rather than printing a full statutory sub-ingredient tree.
+
+The same caution applies to packaged-food rules abroad. When regulators update additive approvals—such as the EU’s **2022/63** regulation phasing out **titanium dioxide (E171)** or the **US FDA’s July 3, 2024 revocation of brominated vegetable oil (BVO)** (effective August 2, 2024, with a compliance window running to **August 2, 2025**)—each product and market follows its own timeline.
+
+If you want to know what is actually in the basket, skip the viral count and check the country’s own label first.

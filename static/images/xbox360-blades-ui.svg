@@ -1,23 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
   <rect width="960" height="540" fill="#181D21"/>
-  <!-- 5 crisp horizontal-swipe blades -->
-  <path d="M70 70 Q105 270 70 470 L170 470 Q205 270 170 70 Z" fill="#D96B27" stroke="#101417" stroke-width="2.5"/>
-  <path d="M155 62 Q190 270 155 478 L255 478 Q290 270 255 62 Z" fill="#E3A72F" stroke="#101417" stroke-width="2.5"/>
-  <path d="M240 54 Q280 270 240 486 L690 486 Q725 270 690 54 Z" fill="#EEF1EC" stroke="#101417" stroke-width="2.5"/>
-  <path d="M675 62 Q710 270 675 478 L785 478 Q820 270 785 62 Z" fill="#3B82B8" stroke="#101417" stroke-width="2.5"/>
-  <path d="M770 70 Q805 270 770 470 L885 470 Q920 270 885 70 Z" fill="#6F5B9E" stroke="#101417" stroke-width="2.5"/>
+  <!-- 4 launch blades (2005) -->
+  <path d="M90 66 Q125 270 90 474 L210 474 Q245 270 210 66 Z" fill="#E3A72F" stroke="#101417" stroke-width="2.5"/>
+  <path d="M195 54 Q235 270 195 486 L675 486 Q710 270 675 54 Z" fill="#EEF1EC" stroke="#101417" stroke-width="2.5"/>
+  <path d="M660 62 Q695 270 660 478 L775 478 Q810 270 775 62 Z" fill="#3B82B8" stroke="#101417" stroke-width="2.5"/>
+  <path d="M760 70 Q795 270 760 470 L875 470 Q910 270 875 70 Z" fill="#6F5B9E" stroke="#101417" stroke-width="2.5"/>
 
-  <rect x="285" y="92" width="375" height="44" rx="6" fill="#77C824"/>
-  <text x="305" y="121" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#101417">Games · 2005 Blades</text>
+  <rect x="250" y="92" width="390" height="44" rx="6" fill="#77C824"/>
+  <text x="270" y="121" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#101417">Games · 2005 Launch (4 Tabs)</text>
 
-  <rect x="295" y="165" width="345" height="46" rx="6" fill="#77C824" stroke="#151717" stroke-width="2"/>
-  <text x="315" y="195" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#101417">1. Play Disc</text>
-  <rect x="295" y="225" width="345" height="44" rx="6" fill="#D8DDD4"/>
-  <text x="315" y="254" font-family="Georgia, serif" font-size="18" fill="#2A3035">2. Achievements</text>
-  <rect x="295" y="283" width="345" height="44" rx="6" fill="#D8DDD4"/>
-  <text x="315" y="312" font-family="Georgia, serif" font-size="18" fill="#2A3035">3. Arcade</text>
-  <rect x="295" y="341" width="345" height="44" rx="6" fill="#D8DDD4"/>
-  <text x="315" y="370" font-family="Georgia, serif" font-size="18" fill="#2A3035">4. Zero Store Banners</text>
+  <rect x="260" y="168" width="365" height="46" rx="6" fill="#77C824" stroke="#151717" stroke-width="2"/>
+  <text x="280" y="198" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#101417">Xbox Live</text>
+  <rect x="260" y="228" width="365" height="44" rx="6" fill="#D8DDD4"/>
+  <text x="280" y="257" font-family="Georgia, serif" font-size="18" fill="#2A3035">Games</text>
+  <rect x="260" y="286" width="365" height="44" rx="6" fill="#D8DDD4"/>
+  <text x="280" y="315" font-family="Georgia, serif" font-size="18" fill="#2A3035">Media</text>
+  <rect x="260" y="344" width="365" height="44" rx="6" fill="#D8DDD4"/>
+  <text x="280" y="373" font-family="Georgia, serif" font-size="18" fill="#2A3035">System</text>
 
-  <text x="468" y="435" font-family="Georgia, serif" font-size="16" fill="#464D53" text-anchor="middle">Left / Right bumper: instant swooshing snap</text>
+  <text x="442" y="438" font-family="Georgia, serif" font-size="15" fill="#464D53" text-anchor="middle">Illustration · 5th Marketplace blade arrived Spring 2007</text>
 </svg>

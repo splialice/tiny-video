@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
   <rect width="960" height="540" fill="#131922"/>
   <rect x="60" y="60" width="840" height="420" rx="10" fill="#0B0F16" stroke="#53687E" stroke-width="4"/>
-  <text x="100" y="120" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#7AD96B">ORIGINAL JAPANESE SCRIPT (1991)</text>
+  <text x="100" y="120" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#7AD96B">JAPANESE DIALOGUE · EXCERPT IN ROMANIZATION</text>
   <rect x="100" y="160" width="760" height="135" rx="8" fill="#18212E" stroke="#53687E" stroke-width="2"/>
   <text x="130" y="212" font-family="Courier New, monospace" font-size="22" fill="#FAF9F5">"Kimitachi no kichi wa subete</text>
   <text x="130" y="252" font-family="Courier New, monospace" font-size="22" fill="#FAF9F5">CATS ga itadaita."</text>
-  <text x="100" y="345" font-family="Georgia, serif" font-size="21" fill="#B8C2CC">Idiomatic English meaning:</text>
-  <text x="100" y="392" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F4C15D">"All of your bases have been taken over by CATS."</text>
-  <text x="100" y="445" font-family="Georgia, serif" font-size="17" fill="#7B8A99">Normal, dramatic sci-fi villain dialogue.</text>
+  <text x="100" y="345" font-family="Georgia, serif" font-size="21" fill="#B8C2CC">English sense:</text>
+  <text x="100" y="392" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#F4C15D">"All of your bases have been taken over by CATS."</text>
+  <text x="100" y="440" font-family="Georgia, serif" font-size="16" fill="#7B8A99">Illustrated excerpt following Federation Forces line in 1991 JP version.</text>
 </svg>

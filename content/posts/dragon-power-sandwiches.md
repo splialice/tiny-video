@@ -1,51 +1,43 @@
 ---
-title: "Why 1988 America Turned Dragon Ball Wishes Into Sandwiches"
+title: "Dragon Power on NES: Why the Sandwich Stands Out"
 date: 2026-12-14T10:00:00+08:00
+lastmod: 2026-12-19T17:42:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
-description: "To dodge Nintendo of America’s strict censorship rules, Bandai stripped Dragon Ball out of its 1988 NES cartridge—and flipped a pair of panties upside down into a sandwich."
+description: "A sandwich gets Goku moving in the US NES game Dragon Power. The official manual explains the speed boost, while a second sandwich turns up in dialogue."
 image: "/images/dragonpower-cover.svg"
-alt: "8-bit retro pixel art of a triangle sandwich glowing on a sunny island beach pedestal."
-credit: "8-bit editorial illustration for TinyBacklot."
+alt: "8-bit style editorial illustration of a triangle sandwich on a sunny island beach pedestal."
+credit: "Editorial illustrations for TinyBacklot. Verified against the Dragon Power US NES manual and GameFAQs script transcript."
 ---
 
-In 1988, an American kid sliding a cartridge called *Dragon Power* into an NES could be forgiven for thinking the game’s writer was starving.
+The American **Dragon Power** manual gives a sandwich a point value. Pick one up and **Goku** gets **500 points** and a brief burst of speed.
 
-You played as a boy with a stick, traveling alongside a blue-haired girl named **Nora**. When the pair tracked down an old **Hermit** by the ocean to borrow a flying cloud, the old man crossed his arms and made a strange demand:
+Read that sentence twice. Even though Bandai renamed the 1986 Famicom game *Dragon Ball: Shenron no Nazo* to *Dragon Power* for North America in **1988**, the [official US NES instruction manual](https://www.digitpress.com/library/manuals/nes/Dragon%20Power.pdf#page=6) still calls the hero **Goku** right inside the bonus-items section.
 
-*Bring me a sandwich from that young lady.*
+## Is Dragon Power a Dragon Ball game?
 
-Nora blushed, hesitated, and handed over a sandwich. Satisfied, the Hermit handed over the cloud. Stranger still, whenever your hero picked up a floating **triangle-cut sandwich** on the overworld map, he suddenly sprinted at superhuman speed.
+Yes. *Dragon Power* is Bandai’s **1988** North American release of the **1986** Famicom action game ***Dragon Ball: Shenron no Nazo***. Because *Dragon Ball* wasn’t yet the household name in North America it would become a decade later, the box title changed and several character names shifted too—Bulma became **Nora**, and Master Roshi became the **Hermit**.
 
-American kids assumed Japanese developers just loved lunch food. They had no idea what that sandwich looked like before someone turned it upside down.
+Even so, the license wasn’t erased completely from every page of paper in the box. Turn to the manual’s item list, and Goku is still there by name.
 
-## Stripping out Dragon Ball
+## What the sandwich does on NES
 
-*Dragon Power* wasn’t an original game. It was Bandai’s 1988 North American localization of the 1986 Famicom release ***Dragon Ball: Shenron no Nazo***.
+There are actually **two** sandwiches to keep track of in *Dragon Power*:
 
-The boy with the staff was Son Goku. Nora was Bulma. The Hermit on the beach was Master Roshi.
+1. **On the ground (item pick-up):** Grabbing a sandwich power-up awards **500 points** and makes Goku run faster for a short time, according to the US NES manual.
+2. **In the dialogue (the Hermit scene):** A second sandwich turns up as a bizarre beachside request from the old Hermit.
 
-In 1988, *Dragon Ball* was practically unknown in the United States, so Bandai scraped the entire license off the box and rebranded it as generic martial-arts fantasy. Renaming characters was easy. Dealing with Akira Toriyama’s early manga humor was not.
+{{< compare left="/images/dragonpower-jp.svg" right="/images/dragonpower-us.svg" leftAlt="Illustrated comparison representing the Japanese item concept." rightAlt="Illustrated comparison representing the US Dragon Power sandwich icon." before="Illustrated · Japan" after="Illustrated · USA" caption="Illustrated comparison only—not extracted ROM sprite dumps. Exact pixel-by-pixel reuse has not been verified from original frame captures." >}}
 
-In the original 1986 Japanese cartridge, Master Roshi didn’t want a picnic snack in exchange for the Flying Nimbus—he demanded to see **Bulma’s panties**. And the speed-boost power-up scattered across the map wasn’t a ham sandwich; it was literally a pair of white panties.
+## What changed in the Hermit scene?
 
-## Flip the pixels 180 degrees
+According to the [GameFAQs *Dragon Power* text transcript](https://gamefaqs.gamespot.com/nes/587245-dragon-power/faqs/11150), the exact sequence of events plays out slightly differently from the way fans often retell it from memory:
 
-That was an instant deal-breaker for **Nintendo of America**. In the late 1980s, Nintendo’s strict content guidelines banned blood, religious crosses, alcohol, and certainly an old man asking a teenage girl for a peek at her underwear.
+1. First, the Hermit thanks the boy for saving his turtle and summons the **Swift Cloud**.
+2. Next, **Nora** speaks up, and the Hermit asks her for a **sandwich**.
+3. Later in the exchange, Nora asks for the **Crystal Ball**.
 
-Rebuilding the levels or coding a brand-new item system would have cost money and precious cartridge space. So the localization team picked the cheapest, weirdest fix imaginable: **keep the pixels, change the story.**
+The cloud wasn’t traded *for* the sandwich—it came first as a reward for rescuing the turtle.
 
-{{< compare left="/images/dragonpower-jp.svg" right="/images/dragonpower-us.svg" leftAlt="Original 8-bit Japanese pixel icon of white panties" rightAlt="US Dragon Power 8-bit pixel icon flipped upside down into a triangle sandwich" before="Original · Japan" after="Local Cut · USA" caption="Instead of drawing a new power-up from scratch, the US sprite simply flipped the triangle silhouette upside down and added crust lines." >}}
-
-By flipping the white triangle sprite upside down and drawing brown crust lines across the bottom, a pair of panties magically became a triangle-cut sandwich.
-
-> “Keep the pixels, flip them 180 degrees, and suddenly an entire RPG cast is obsessed with lunch.”
-
-Once the icon changed, the script followed along like a fever dream. Bulma’s mortified sacrifice became a reluctant snack delivery, and one of anime’s most notorious pervert gags turned into a wholesome story about sharing carbs on the beach.
-
-## The charm of 8-bit improvisation
-
-Modern publishers handle regional standards by quietly cutting entire scenes or holding a game back from overseas release.
-
-In 1988, strapped for cartridge memory and racing against deadlines, localization crews didn’t have that luxury. They had to improvise inside a 16×16 pixel grid—leaving behind a generation of American players who genuinely thought Son Goku spent his childhood fighting monsters for a good sandwich.
+In the broader lore of *Dragon Ball*, the joke behind Master Roshi’s original request is notoriously cheeky, and it is easy to see why a late-1980s North American console release steered straight into lunch food instead. Without an official Nintendo censorship memo or pixel-level ROM diff showing a literal 180° sprite flip, though, the documented facts stay simpler—and honestly just as charming: the box says *Dragon Power*, the dialogue asks for a sandwich, and the manual inside still calls him Goku.

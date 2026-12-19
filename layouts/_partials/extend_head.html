@@ -18,6 +18,14 @@
 {{- if $img -}}{{- $ld = merge $ld (dict "image" (slice $img)) -}}{{- end -}}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- end -}}
+{{- with .Params.image -}}
+{{- $ogImg := . | absURL -}}
+<meta property="og:image" content="{{ $ogImg }}">
+{{- with $.Params.alt }}
+<meta property="og:image:alt" content="{{ . }}">
+{{- end }}
+<meta name="twitter:image" content="{{ $ogImg }}">
+{{- end -}}
 {{- if not hugo.IsServer -}}
 <script>
   window.dataLayer = window.dataLayer || [];
