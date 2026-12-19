@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#F2EDE2"/>
+  <rect x="45" y="45" width="870" height="450" rx="12" fill="#FAF9F5" stroke="#151717" stroke-width="4"/>
+  <text x="480" y="102" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#151717" text-anchor="middle">SAME BRAND, DIFFERENT CHEMISTRY ON THE SHELF</text>
+
+  <!-- Left card: Skittles -->
+  <rect x="85" y="138" width="375" height="315" rx="10" fill="#FFFDF8" stroke="#AD3217" stroke-width="3"/>
+  <circle cx="145" cy="192" r="20" fill="#AD3217"/>
+  <circle cx="195" cy="192" r="20" fill="#F4C15D"/>
+  <circle cx="245" cy="192" r="20" fill="#2A5B46"/>
+  <circle cx="295" cy="192" r="20" fill="#6F5B9E"/>
+  <text x="125" y="250" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#151717">Skittles · Titanium Dioxide</text>
+  <text x="125" y="288" font-family="Georgia, serif" font-size="17" fill="#46433E">EU banned E171 in 2022.</text>
+  <text x="125" y="318" font-family="Georgia, serif" font-size="17" fill="#46433E">Japan reconfirmed safety in 2023.</text>
+  <text x="125" y="348" font-family="Georgia, serif" font-size="17" fill="#AD3217" font-weight="bold">Mars quietly dropped it in the US</text>
+  <text x="125" y="374" font-family="Georgia, serif" font-size="17" fill="#AD3217" font-weight="bold">by late 2024 / early 2025.</text>
+
+  <!-- Right card: Mountain Dew -->
+  <rect x="500" y="138" width="375" height="315" rx="10" fill="#FFFDF8" stroke="#2A5B46" stroke-width="3"/>
+  <rect x="540" y="168" width="46" height="58" rx="6" fill="#77C824" stroke="#151717" stroke-width="2.5"/>
+  <text x="540" y="250" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#151717">Mountain Dew · BVO</text>
+  <text x="540" y="288" font-family="Georgia, serif" font-size="17" fill="#46433E">Brominated vegetable oil kept</text>
+  <text x="540" y="316" font-family="Georgia, serif" font-size="17" fill="#46433E">citrus flavor from separating.</text>
+  <text x="540" y="348" font-family="Georgia, serif" font-size="17" fill="#2A5B46" font-weight="bold">Banned in the EU for decades;</text>
+  <text x="540" y="374" font-family="Georgia, serif" font-size="17" fill="#2A5B46" font-weight="bold">US FDA revoked it in 2024–2025.</text>
+</svg>
