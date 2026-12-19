@@ -38,6 +38,6 @@ Cross-checked against the [Japanese and English *Zero Wing* transcript](https://
 
 For years, the cutscene lived mostly in retro-gaming memory. Then gaming forums began passing around screenshots and GIFs of the bridge dialogue—and doctoring the sentence onto real-world road signs, billboards, and product boxes.
 
-On **February 16, 2001**, [Bad-CRC uploaded a Flash animation to Newgrounds](https://www.newgrounds.com/portal/view/11940) that compiled those forum images and cutscene frames to driving electronic music by **The Laziest Men on Mars** (*"Invasion of the Gabber Robots"*). The upload timestamp doesn’t mark the very first joke on the web, but it helped launch the phrase well beyond Mega Drive fans.
+On **February 16, 2001**, [Bad-CRC uploaded a Flash animation to Newgrounds](https://www.newgrounds.com/portal/view/11940) that compiled those forum images and cutscene frames to driving electronic music by **The Laziest Men on Mars** (*"Invasion of the Gabber Robots"*). The upload timestamp doesn’t mark the very first joke on the web, but it helped launch the phrase well beyond Mega Drive fans—much like the remix culture that later latched onto [Mario’s toaster cutscene in *Hotel Mario*](/posts/hotel-mario/).
 
 A single tentative export translation had already outlived its arcade cabinet by twelve years—and it hasn’t stopped circulating since.

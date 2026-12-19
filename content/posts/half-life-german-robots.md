@@ -38,7 +38,7 @@ Instead of cutting *Half-Life*’s combat encounters, the German release kept th
 - **Gore became hardware**: Red blood decals and gibs were swapped for mechanical springs, nuts, bolts, and gears.
 - **Immortal NPCs**: Because friendly scientists and guards remained human, killing them was off-limits—leading to the surreal animation where shot scientists calmly sat down and shook their heads at Gordon Freeman.
 
-*Half-Life* wasn’t alone. Five years later, EA’s *Command & Conquer: Generals* ran into the same wall in Germany, turning human infantry into cyborgs and renaming real-world “terrorists” into generic “saboteurs” that crumbled into scrap metal.
+*Half-Life* wasn’t alone. Five years later, EA’s *Command & Conquer: Generals* ran into the same wall in Germany, turning human infantry into cyborgs and renaming real-world “terrorists” into generic “saboteurs” that crumbled into scrap metal—the same object-swap instinct that later turned [steel saw blades into purple “energy discs” in *Yu-Gi-Oh!*](/posts/yugioh-shadow-realm/).
 
 > “Shoot a scientist in the German cut, and he didn’t die—he just sat on the floor and shook his head at you.”
 

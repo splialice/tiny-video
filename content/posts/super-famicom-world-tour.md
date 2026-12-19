@@ -1,5 +1,5 @@
 ---
-title: "How the Super Famicom Changed in Japan, US, Korea, China"
+title: "Super Famicom vs SNES and Korea’s Super Comboy"
 date: 2026-12-17T09:30:00+08:00
 lastmod: 2026-12-17T10:00:00+08:00
 draft: false
@@ -56,7 +56,7 @@ Out of that price gap came one of hardware history’s weirdest DIY workarounds,
 
 Instead of buying expensive plastic cartridges, players and neighborhood game-room owners plugged a bulky peripheral box directly into the top of the Super Famicom’s cartridge slot. Equipped with a **3.5-inch computer floppy disk drive** and internal RAM, the copier loaded ROM files off cheap floppy disks and tricked the console into running them.
 
-In living rooms and rental shops across Hong Kong, Taiwan, and mainland China, a Super Famicom rarely sat alone—it stood two stories tall, crowned by a humming floppy-disk backup box.
+In living rooms and rental shops across Hong Kong, Taiwan, and mainland China, a Super Famicom rarely sat alone—it stood two stories tall, crowned by a humming floppy-disk backup box. (A decade later, spotting regional console revisions shifted from plastic shells to software menus—like [counting tabs on the Xbox 360 Blades dashboard](/posts/xbox-360-blades-dashboard/).)
 
 ![Illustration of a 1990s Super Famicom topped with a 3.5-inch floppy-disk copier tower, floppy disks, and cartridges](/images/snes-cn.jpg)
 

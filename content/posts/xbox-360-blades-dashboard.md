@@ -50,4 +50,4 @@ Three years later, in [December 2011](https://news.xbox.com/en-us/2011/11/22/xbo
 
 A photo of the dashboard can date the *software* more closely than the white case can. Four curved tabs mean pre–Spring 2007 firmware; five tabs with Marketplace on the end mean Spring 2007 through late 2008; stacked tiles and an Avatar mean NXE or later.
 
-Just don’t forget the classic collector trap: if a 2005 console ever connected and accepted the 2007 or 2008 update, the software moved forward permanently—even though the hardware badge still reads 2005.
+Just don’t forget the classic collector trap: if a 2005 console ever connected and accepted the 2007 or 2008 update, the software moved forward permanently—even though the hardware badge still reads 2005. (Compare that with 1990s consoles, where spotting the difference between a Japanese Super Famicom, a US SNES, and [Korea’s Hyundai Super Comboy](/posts/super-famicom-world-tour/) started right on the plastic shell.)

@@ -29,7 +29,7 @@ In a [December 21, 2023 interview with Johto Times](https://johtotimes.com/posts
 
 That one sentence explains late-1990s kids’ anime localization better than a hundred essays. Haigney wasn’t trying to trick children or erase Japan—back in 1998, before convenience stores in suburban America stocked onigiri and before sushi went fully mainstream, 4Kids operated on a simple rule: if an eight-year-old wouldn’t recognize a prop, swap the word in the booth and keep the episode moving.
 
-Unlike 4Kids’ later digital paint-overs—like [turning steel saw blades into purple "Dark Energy Discs" in *Yu-Gi-Oh!*](/posts/yugioh-shadow-realm/)—here nobody erased the rice ball. They just trusted the dialogue to carry the scene past breakfast.
+Unlike 4Kids’ later digital paint-overs—like [turning steel saw blades into purple "Dark Energy Discs" in *Yu-Gi-Oh!*](/posts/yugioh-shadow-realm/)—here nobody erased the rice ball. They just trusted the dialogue to carry the scene past breakfast. (The NES had already pulled its own food swap years earlier with [the sandwiches in *Dragon Power*](/posts/dragon-power-sandwiches/).)
 
 ## Why the joke outlived the era
 

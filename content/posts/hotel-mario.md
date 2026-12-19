@@ -11,13 +11,13 @@ alt: "Philips CD-i 910 multimedia console and remote controller that ran Hotel M
 credit: "Cover photo by Evan-Amos (CC BY-SA 3.0). Box art and gameplay screenshot © Philips Interactive Media / Nintendo (editorial fair use)."
 ---
 
-Most people know **Hotel Mario** from five-second YouTube clips: stiff, wobbly animation, Mario squinting at a piece of toast, and a voice line that makes no logical sense whatsoever.
+Mario pulls a piece of toast out of a toaster and delivers a line that makes no logical sense whatsoever. If that five-second YouTube clip is the only part of **Hotel Mario** you remember, try naming the thing you actually spend the game closing.
 
-Far fewer people know what the actual game is—or the bizarre corporate breakup that forced Nintendo to let an electronics giant in the Netherlands make an official Mario game in the first place.
+Behind those stiff, wobbly animations sits an official 1994 Mario game that exists only because of a messy corporate breakup between Nintendo and Sony.
 
 ## How a Sony breakup accidentally created Hotel Mario
 
-In the early 1990s, Nintendo teamed up with Sony to build a CD-ROM add-on for the Super Nintendo. Then, at the **1991 Consumer Electronics Show (CES)**, Nintendo stunned Sony by publicly walking away from the partnership and announcing a new deal with **Philips** instead.
+In the early 1990s, Nintendo teamed up with Sony to build a CD-ROM add-on for the [Super Nintendo](/posts/super-famicom-world-tour/). Then, at the **1991 Consumer Electronics Show (CES)**, Nintendo stunned Sony by publicly walking away from the partnership and announcing a new deal with **Philips** instead.
 
 Sony took its spurned prototype and went on to build the original PlayStation. Meanwhile, as part of the licensing deal with Philips, Nintendo granted Philips the right to use Mario and Zelda characters on its own struggling multimedia box: the **Philips CD-i**.
 
@@ -27,7 +27,7 @@ That strange corporate footnote gave us three infamous CD-i *Zelda* games—and,
 
 ## What the actual game is: closing doors for hours
 
-If you have only seen the cutscenes, it is easy to assume *Hotel Mario* is a broken platformer. In reality, it is a single-screen arcade puzzle game about **shutting doors**.
+If you have only seen the cutscenes, it is easy to assume *Hotel Mario* is a broken platformer. Instead, it is a single-screen arcade puzzle game about **shutting doors**.
 
 ![In-game screenshot of Hotel Mario showing Mario on a multi-floor hotel stage with doors and elevators.](/images/hotel-mario-stage.png)
 
