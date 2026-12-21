@@ -126,4 +126,39 @@ small,figcaption,.labels{display:block;font:14px/1.55 Arial;margin-top:12px}
 .author-links a{color:var(--accent);text-decoration:none}
 .author-links a:hover{text-decoration:underline}
 @media(max-width:520px){.author-card{padding:14px 16px;gap:12px}}
+/* Editorial tables */
+.piece table{
+ width:100%;
+ margin:1.8em 0;
+ border-collapse:separate;
+ border-spacing:0;
+ font:15px/1.55 Arial,sans-serif;
+ overflow-wrap:normal;
+ word-break:normal;
+ border:1px solid var(--edge);
+ border-radius:8px;
+ background:var(--paper);
+ overflow:hidden;
+}
+.piece thead{background:var(--box)}
+.piece th,.piece td{
+ padding:12px 14px;
+ text-align:left;
+ vertical-align:top;
+ border-bottom:1px solid var(--edge);
+}
+.piece th{
+ font:700 12px/1.3 Arial,sans-serif;
+ text-transform:uppercase;
+ letter-spacing:.06em;
+ color:var(--quiet);
+ white-space:nowrap;
+}
+.piece td{color:var(--ink)}
+.piece tbody tr:last-child td{border-bottom:none}
+.piece tbody tr:hover{background:var(--box)}
+@media(max-width:640px){
+ .piece table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .piece td{min-width:120px}
+}
 
