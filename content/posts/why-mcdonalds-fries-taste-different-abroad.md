@@ -41,4 +41,4 @@ Social posts love comparing "14 US ingredients vs. 4 UK ingredients," but those 
 
 The same caution applies to packaged-food rules abroad. When regulators update additive approvals—such as the EU’s **2022/63** regulation phasing out **titanium dioxide (E171)** or the **US FDA’s July 3, 2024 revocation of brominated vegetable oil (BVO)** (effective August 2, 2024, with a compliance window running to **August 2, 2025**)—each product and market follows its own timeline.
 
-If you want to know what is actually in the basket, skip the viral count and check the country’s own label first—the same way [global commercials reshape the pitch by country](/posts/why-commercials-change-by-country/).
+If you want to know what is actually in the basket, skip the viral count and check the country’s own label first—the same way [global commercials reshape the pitch by country](/posts/why-commercials-change-by-country/). And sometimes the border puzzle isn’t a recipe swap at all, but two separate factories sharing one name, like [Smarties vs Rockets in the US and Canada](/posts/smarties-vs-rockets/).

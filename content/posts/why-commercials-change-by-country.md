@@ -56,4 +56,4 @@ That is why American **KitKat** ads aren’t about passing university entrance e
 
 > "In Bangkok, an ad earns your trust by making you feel. In Tokyo, by making you smile. In New York, by telling you why it wins in thirty seconds flat."
 
-Same burger. Same wafer bar. Same bottle of soda. Three completely different short films—each one tuned to the exact frequency of the living room it lands in. (And the recipes change at the border too—just look at [McDonald’s fries in the US, UK, and Japan](/posts/why-mcdonalds-fries-taste-different-abroad/).)
+Same burger. Same wafer bar. Same bottle of soda. Three completely different short films—each one tuned to the exact frequency of the living room it lands in. Even within the same brand, a sequel can flip its own punchline once the market and decade move—as IKEA Canada proved in its [2018 Lamp commercial sequel](/posts/ikea-lamp-commercial/). (And the recipes change at the border too—just look at [McDonald’s fries in the US, UK, and Japan](/posts/why-mcdonalds-fries-taste-different-abroad/).)
