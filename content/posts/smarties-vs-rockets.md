@@ -1,7 +1,7 @@
 ---
 title: "Smarties vs Rockets: A 1940 Trademark Clue"
 date: 2026-12-21T09:38:00+08:00
-lastmod: 2026-12-21T10:02:00+08:00
+lastmod: 2026-12-21T17:40:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
@@ -14,6 +14,8 @@ credit: "Cover photo: Glutamodo via Wikimedia Commons (Public Domain)."
 Picture two kids trading Halloween candy somewhere near the US–Canada border. The American kid fishes out a twist-wrapped roll of chalky pastel tablets and offers it up: *“Here—Smarties.”* The Canadian kid stares at the wrapper like it’s a prank. *“Those are Rockets. Did you eat the chocolate first?”*
 
 They are talking about two completely different snacks wearing the exact same name. And the quickest way to settle the argument isn’t in a candy aisle—it’s in a 1940 Canadian trademark file whose goods column uses just three words: *“A chocolate confection.”* Try finding chocolate inside an American roll.
+
+![Three-panel editorial comic illustrating an American kid handing a roll of pastel candy tablets called Smarties to a confused Canadian kid who knows them as Rockets, beside an open box of candy-coated chocolate pieces.](/images/smarties-comic.jpg)
 
 ## Same word, wrong snack
 
