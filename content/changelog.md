@@ -1,9 +1,15 @@
 ---
 title: Changelog
 description: Site updates, layout improvements, and new features on TinyBacklot.
+layout: changelog
 ---
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
+
+## v0.4.0 — 2026-12-22
+- **Reader Story Box (D1)**: Added a Cloudflare Pages Function (`POST/GET /api/pitches`) backed by D1 so readers can send story ideas privately or opt in to appear on the reviewed reader board above.
+- **Article Deck & Table Styling**: Visually separated the article subtitle (`.deck`) from paragraph one with a smaller sans-serif scale and left accent rule, and added responsive editorial styling for Markdown tables across desktop and mobile.
+- **New Stories**: Published [itch.io: From Flappy Jam to the 2026 AI Upload Flood](/posts/itch-io-open-door/), [Warriors of the Wind: What Remains of the 1985 Cut](/posts/warriors-of-the-wind/), [Smarties vs Rockets: A 1940 Trademark Clue](/posts/smarties-vs-rockets/) (with a custom three-panel retro comic), and [IKEA Lamp Commercial: They Had to Rebuild the Lamp](/posts/ikea-lamp-commercial/).
 
 ## v0.3.0 — 2026-12-19
 - **Social Meta & Schema Fixes**: Added `og:image`, `og:image:alt`, and `twitter:image` tags for all articles using `.Params.image`, removed duplicate `BlogPosting` markup on posts, and switched the HTML [Sitemap](/sitemap/) page from a blank article schema to `CollectionPage`.

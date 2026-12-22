@@ -1,0 +1,207 @@
+{{ define "main" }}
+<div class="article-shell">
+<article class="piece changelog-page">
+  <span class="pill">Reader Desk</span>
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="deck">{{ . }}</p>{{ end }}
+
+  <section class="pitch-box" aria-labelledby="pitch-heading">
+    <div class="pitch-head">
+      <h2 id="pitch-heading">Pitch a story</h2>
+      <p class="pitch-intro">Spotted a weird localization, a forgotten regional console, or a commercial that changed completely across borders? Leave a quick note below. We read every submission and review public notes before posting them.</p>
+    </div>
+
+    <form id="pitch-form" class="pitch-form" novalidate>
+      <label class="pitch-label" for="pitch-message">What story should we dig into?</label>
+      <textarea id="pitch-message" name="message" rows="3" minlength="10" maxlength="500" placeholder="Example: Why did a certain 90s game get a different cover or title in Europe?" required></textarea>
+      <div class="pitch-meta-row">
+        <span id="pitch-count" class="pitch-count">0 / 500</span>
+      </div>
+
+      <div class="pitch-grid">
+        <div>
+          <label class="pitch-label" for="pitch-nickname">Name <span class="pitch-opt">(optional)</span></label>
+          <input id="pitch-nickname" name="nickname" type="text" maxlength="40" placeholder="Anonymous" autocomplete="off">
+        </div>
+        <fieldset class="pitch-vis">
+          <legend class="pitch-label">Visibility</legend>
+          <label class="pitch-radio">
+            <input type="radio" name="visibility" value="private" checked>
+            <span>Editors only</span>
+          </label>
+          <label class="pitch-radio">
+            <input type="radio" name="visibility" value="public">
+            <span>Okay to display after review</span>
+          </label>
+        </fieldset>
+      </div>
+
+      <!-- Honeypot field for bots -->
+      <div class="pitch-hp" aria-hidden="true">
+        <label for="pitch-website">Website</label>
+        <input id="pitch-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="pitch-actions">
+        <button id="pitch-submit" type="submit" class="pitch-btn">Send note</button>
+        <p id="pitch-status" class="pitch-status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <div class="pitch-board-wrap">
+      <div class="pitch-board-head">
+        <h3>From the reader board</h3>
+        <span class="pitch-board-note">Reviewed public notes</span>
+      </div>
+      <div id="pitch-board" class="pitch-board" aria-live="polite">
+        <p class="pitch-empty">Loading reader notes…</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="changelog-log">
+    {{ .Content }}
+  </div>
+</article>
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById('pitch-form');
+  if (!form) return;
+  var msgEl = document.getElementById('pitch-message');
+  var nickEl = document.getElementById('pitch-nickname');
+  var hpEl = document.getElementById('pitch-website');
+  var countEl = document.getElementById('pitch-count');
+  var statusEl = document.getElementById('pitch-status');
+  var submitBtn = document.getElementById('pitch-submit');
+  var boardEl = document.getElementById('pitch-board');
+
+  function updateCount() {
+    countEl.textContent = msgEl.value.length + ' / 500';
+  }
+  msgEl.addEventListener('input', updateCount);
+  updateCount();
+
+  function setStatus(text, kind) {
+    statusEl.textContent = text;
+    statusEl.className = 'pitch-status' + (kind ? ' is-' + kind : '');
+  }
+
+  function formatDate(raw) {
+    if (!raw) return '';
+    var d = new Date(raw.indexOf('T') === -1 ? raw.replace(' ', 'T') + 'Z' : raw);
+    if (isNaN(d.getTime())) return raw.slice(0, 10);
+    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
+  function renderBoard(items) {
+    boardEl.textContent = '';
+    if (!items || !items.length) {
+      var empty = document.createElement('p');
+      empty.className = 'pitch-empty';
+      empty.textContent = 'No public notes yet—yours could be the first.';
+      boardEl.appendChild(empty);
+      return;
+    }
+    var list = document.createElement('ul');
+    list.className = 'pitch-list';
+    items.forEach(function (item) {
+      var li = document.createElement('li');
+      li.className = 'pitch-item';
+
+      var body = document.createElement('p');
+      body.className = 'pitch-item-text';
+      body.textContent = item.message || '';
+      li.appendChild(body);
+
+      var foot = document.createElement('div');
+      foot.className = 'pitch-item-foot';
+
+      var by = document.createElement('span');
+      by.textContent = (item.nickname || 'Anonymous') + (item.created_at ? ' · ' + formatDate(item.created_at) : '');
+      foot.appendChild(by);
+
+      if (item.status === 'adopted') {
+        var badge = document.createElement('span');
+        badge.className = 'pitch-badge is-adopted';
+        badge.textContent = 'Adopted';
+        foot.appendChild(badge);
+      }
+
+      li.appendChild(foot);
+      list.appendChild(li);
+    });
+    boardEl.appendChild(list);
+  }
+
+  fetch('/api/pitches', { headers: { Accept: 'application/json' } })
+    .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+    .then(function (res) {
+      if (res.ok && res.data && res.data.ok) {
+        renderBoard(res.data.items);
+      } else {
+        boardEl.textContent = '';
+        var p = document.createElement('p');
+        p.className = 'pitch-empty';
+        p.textContent = 'Reader board is warming up—try refreshing in a moment.';
+        boardEl.appendChild(p);
+      }
+    })
+    .catch(function () {
+      boardEl.textContent = '';
+      var p = document.createElement('p');
+      p.className = 'pitch-empty';
+      p.textContent = 'Reader board will load once deployed on Cloudflare Pages.';
+      boardEl.appendChild(p);
+    });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var message = msgEl.value.trim();
+    if (message.length < 10) {
+      setStatus('Please write at least 10 characters.', 'error');
+      msgEl.focus();
+      return;
+    }
+    var visInput = form.querySelector('input[name="visibility"]:checked');
+    var visibility = visInput && visInput.value === 'public' ? 'public' : 'private';
+
+    submitBtn.disabled = true;
+    setStatus('Sending…', '');
+
+    fetch('/api/pitches', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        message: message,
+        nickname: nickEl.value.trim(),
+        visibility: visibility,
+        website: hpEl.value
+      })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (res) {
+        if (res.ok && res.data && res.data.ok) {
+          form.reset();
+          updateCount();
+          setStatus(
+            visibility === 'public'
+              ? 'Saved! We’ll review it before putting it on the board.'
+              : 'Saved privately for the editors. Thank you!',
+            'ok'
+          );
+        } else {
+          setStatus((res.data && res.data.error) || 'Could not save your note.', 'error');
+        }
+      })
+      .catch(function () {
+        setStatus('Could not reach the server. Please try again later.', 'error');
+      })
+      .finally(function () {
+        submitBtn.disabled = false;
+      });
+  });
+})();
+</script>
+{{ end }}
