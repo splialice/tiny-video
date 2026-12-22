@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Comparison of platform revenue cuts: standard 30 percent versus itch.io open revenue sharing slider from 0 to 100 percent with 10 percent default">
+  <rect width="900" height="340" rx="12" fill="#faf9f5" stroke="#cdcfc6" stroke-width="2"/>
+  <text x="44" y="48" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#515650" letter-spacing="1.2">PLATFORM REVENUE SHARE</text>
+  <text x="44" y="80" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#171918">Standard 30% cut vs. itch.io’s Open Revenue Sharing</text>
+
+  <!-- Standard storefront row -->
+  <text x="44" y="138" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#171918">Typical storefront</text>
+  <rect x="240" y="116" width="520" height="34" rx="6" fill="#edeee7" stroke="#cdcfc6"/>
+  <rect x="240" y="116" width="156" height="34" rx="6" fill="#515650"/>
+  <text x="318" y="138" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#faf9f5" text-anchor="middle">30% platform</text>
+  <text x="578" y="138" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#171918" text-anchor="middle">70% creator</text>
+
+  <!-- itch.io default row -->
+  <text x="44" y="206" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#171918">itch.io default</text>
+  <rect x="240" y="184" width="520" height="34" rx="6" fill="#edeee7" stroke="#cdcfc6"/>
+  <rect x="240" y="184" width="52" height="34" rx="6" fill="#ad3217"/>
+  <text x="266" y="206" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#faf9f5" text-anchor="middle">10%</text>
+  <text x="526" y="206" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#171918" text-anchor="middle">90% creator</text>
+
+  <!-- itch.io slider row -->
+  <text x="44" y="268" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#171918">Creator slider</text>
+  <line x1="250" y1="262" x2="750" y2="262" stroke="#cdcfc6" stroke-width="6" stroke-linecap="round"/>
+  <line x1="250" y1="262" x2="302" y2="262" stroke="#ad3217" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="250" cy="262" r="10" fill="#246b68" stroke="#faf9f5" stroke-width="2"/>
+  <circle cx="302" cy="262" r="10" fill="#ad3217" stroke="#faf9f5" stroke-width="2"/>
+  <circle cx="750" cy="262" r="7" fill="#515650"/>
+  <text x="250" y="294" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#246b68" text-anchor="middle">0%</text>
+  <text x="302" y="294" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ad3217" text-anchor="middle">10% default</text>
+  <text x="740" y="294" font-family="Arial, sans-serif" font-size="13" fill="#515650" text-anchor="end">100%</text>
+
+  <text x="44" y="320" font-family="Arial, sans-serif" font-size="12" fill="#515650">Third-party payment processing fees (PayPal / Stripe) still apply separately to transactions.</text>
+</svg>

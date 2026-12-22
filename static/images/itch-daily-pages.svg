@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" role="img" aria-label="Editorial diagram showing itch.io daily new game pages doubling from about 3,000 in August 2026 to over 6,000 in October 2026, and the No AI filter reducing the visible games catalog from over 1.77 million to under 425,000">
+  <rect width="900" height="350" rx="12" fill="#faf9f5" stroke="#cdcfc6" stroke-width="2"/>
+  <text x="44" y="46" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#515650" letter-spacing="1.2">LATE 2026 UPLOAD SURGE &amp; FILTER</text>
+  <text x="44" y="76" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#171918">When an open door meets automated volume</text>
+
+  <!-- Left panel: Daily pages -->
+  <rect x="44" y="106" width="385" height="186" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+  <text x="68" y="138" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#515650">NEW GAME PAGES PER DAY</text>
+  <rect x="96" y="200" width="110" height="60" rx="4" fill="#246b68"/>
+  <text x="151" y="190" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#171918" text-anchor="middle">~3,000+</text>
+  <text x="151" y="278" font-family="Arial, sans-serif" font-size="13" fill="#515650" text-anchor="middle">Aug 2026</text>
+
+  <rect x="262" y="150" width="110" height="110" rx="4" fill="#ad3217"/>
+  <text x="317" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ad3217" text-anchor="middle">6,000+</text>
+  <text x="317" y="278" font-family="Arial, sans-serif" font-size="13" fill="#515650" text-anchor="middle">Oct 2026</text>
+
+  <!-- Right panel: No AI filter effect -->
+  <rect x="470" y="106" width="386" height="186" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+  <text x="494" y="138" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#515650">VISIBLE CATALOG (NO AI FILTER)</text>
+
+  <text x="494" y="176" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#171918">All listed games</text>
+  <rect x="494" y="186" width="330" height="26" rx="4" fill="#515650"/>
+  <text x="816" y="204" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#faf9f5" text-anchor="end">1.77M+</text>
+
+  <text x="494" y="236" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#171918">With “No AI” filter on</text>
+  <rect x="494" y="246" width="80" height="26" rx="4" fill="#246b68"/>
+  <text x="584" y="264" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#246b68">&lt;425,000</text>
+
+  <text x="44" y="322" font-family="Arial, sans-serif" font-size="12" fill="#515650">Sources: Late-2026 reporting citing itch.io’s daily upload figures and catalog counts (Kotaku, IGN, BigGo). Exact counts fluctuate daily.</text>
+</svg>
