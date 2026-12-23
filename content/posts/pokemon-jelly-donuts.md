@@ -1,7 +1,7 @@
 ---
 title: "Pokémon Jelly Donuts: Why Brock Called Them That"
 date: 2026-12-19T11:25:00+08:00
-lastmod: 2026-12-19T11:25:00+08:00
+lastmod: 2026-12-23T10:36:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
@@ -35,4 +35,4 @@ Unlike 4Kids’ later digital paint-overs—like [turning steel saw blades into 
 
 Three decades later, the line refuses to die. The official Pokémon YouTube channel even leaned into the nostalgia by uploading [the standalone clip itself](https://www.youtube.com/watch?v=oc18zds-IyM), letting a whole new generation watch Brock praise his seaweed-wrapped "donuts" in HD.
 
-Modern English anime dubs rarely rewrite food anymore; a rice ball is just a rice ball. Yet if you read Haigney’s comment again, it is hard to stay mad at 1998. Nobody remembers every accurate translation of an afternoon snack—but everybody remembers the day Brock looked straight at an onigiri and called it a jelly-filled donut.
+Modern English anime dubs rarely rewrite food anymore; a rice ball is just a rice ball. Yet if you read Haigney’s comment again, it is hard to stay mad at 1998. Nobody remembers every accurate translation of an afternoon snack—but everybody remembers the day Brock looked straight at an onigiri and called it a jelly-filled donut (around the same era that turned two *Sailor Moon S* girlfriends into [“cousins” in English](/posts/sailor-moon-cousins/), though rewriting a snack and rewriting a relationship carried very different weight).

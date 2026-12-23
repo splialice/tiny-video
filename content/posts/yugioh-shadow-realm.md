@@ -1,11 +1,11 @@
 ---
 title: "How the 4Kids Dub Invented Yu-Gi-Oh!’s Shadow Realm"
 date: 2026-12-16T10:00:00+08:00
-lastmod: 2026-12-19T17:36:00+08:00
+lastmod: 2026-12-23T10:36:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
-description: "When a Saturday-morning cartoon couldn’t say “die,” 4Kids Entertainment accidentally wrote one of anime’s most famous pieces of lore."
+description: "Where did Yu-Gi-Oh!'s Shadow Realm actually come from? It wasn't in the Japanese manga—4Kids invented it to get buzzing saw blades onto Saturday-morning TV."
 image: "/images/yugioh-cover.jpg"
 alt: "Two shadowy duelists standing on stone platforms above a glowing purple dimensional vortex."
 credit: "Editorial illustration for TinyBacklot."
@@ -59,4 +59,4 @@ If 4Kids had simply cut out every violent duel, *Yu-Gi-Oh!* would have collapsed
 
 Because European networks bought *Yu-Gi-Oh!* through 4Kids’ international distribution, German, French, and Italian kids inherited the exact same Shadow Realm edits too. Before YouTube and fan translations became mainstream, an entire generation of Western viewers had no idea anything had been changed.
 
-A rushed compliance patch meant to keep a shonen anime on Saturday-morning TV ended up defining *Yu-Gi-Oh!* in Western pop culture—right alongside [4Kids’ infamous *Pokémon* “jelly-filled donuts” line](/posts/pokemon-jelly-donuts/)—to the point where people online still warn each other, half-joking: *“Watch it, or I’ll send you to the Shadow Realm.”*
+A rushed compliance patch meant to keep a shonen anime on Saturday-morning TV ended up defining *Yu-Gi-Oh!* in Western pop culture—right alongside [4Kids’ infamous *Pokémon* “jelly-filled donuts” line](/posts/pokemon-jelly-donuts/) and the same era’s [“cousins” rewrite in *Sailor Moon S*](/posts/sailor-moon-cousins/)—to the point where people online still warn each other, half-joking: *“Watch it, or I’ll send you to the Shadow Realm.”*
