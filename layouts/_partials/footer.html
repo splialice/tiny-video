@@ -1,4 +1,8 @@
 <footer class="bar"><strong>© {{ now.Year }} TinyBacklot</strong><nav aria-label="Footer"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/changelog/">Changelog</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/sitemap/">Sitemap</a><a href="/index.xml">RSS</a></nav></footer>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+  <span>Top</span>
+</button>
 <script>
 const root=document.documentElement,mode=document.querySelector('#mode');
 mode.hidden=false;
@@ -54,4 +58,11 @@ document.querySelectorAll('.copy-link-btn').forEach(btn=>{
   setTimeout(()=>{btn.classList.remove('copied');if(status) status.textContent='';},1800);
  };
 });
+const topBtn=document.getElementById('back-to-top');
+if(topBtn){
+ const syncTop=()=>topBtn.classList.toggle('is-visible',window.scrollY>300);
+ syncTop();
+ window.addEventListener('scroll',syncTop,{passive:true});
+ topBtn.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+}
 </script>

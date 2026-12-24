@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Timeline of Hungry Jack's vs Burger King in Australia from 1962 to 2003">
+  <rect width="920" height="300" rx="12" fill="#faf9f5" stroke="#cdcfc6" stroke-width="2"/>
+  <text x="44" y="46" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#515650" letter-spacing="1.2">AUSTRALIA BRAND TIMELINE · 1962–2003</text>
+  <text x="44" y="76" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#171918">How a backup pancake-mix name outlasted the parent brand</text>
+
+  <!-- Main horizontal track -->
+  <line x1="72" y1="158" x2="848" y2="158" stroke="#cdcfc6" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 1962 -->
+  <circle cx="96" cy="158" r="10" fill="#515650" stroke="#faf9f5" stroke-width="3"/>
+  <text x="96" y="132" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#515650" text-anchor="middle">1962</text>
+  <text x="96" y="192" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#171918" text-anchor="middle">Adelaide shop</text>
+  <text x="96" y="210" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">Don Dervan uses</text>
+  <text x="96" y="226" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">“Burger King” first</text>
+
+  <!-- 1971 -->
+  <circle cx="282" cy="158" r="11" fill="#246b68" stroke="#faf9f5" stroke-width="3"/>
+  <text x="282" y="132" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#246b68" text-anchor="middle">1971</text>
+  <text x="282" y="192" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#171918" text-anchor="middle">First Hungry Jack’s</text>
+  <text x="282" y="210" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">April 18 in Perth;</text>
+  <text x="282" y="226" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">Pillsbury backup name</text>
+
+  <!-- 1996-97 -->
+  <circle cx="468" cy="158" r="10" fill="#ad3217" stroke="#faf9f5" stroke-width="3"/>
+  <text x="468" y="132" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ad3217" text-anchor="middle">1996–97</text>
+  <text x="468" y="192" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#171918" text-anchor="middle">Two signs collide</text>
+  <text x="468" y="210" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">Burger King enters via</text>
+  <text x="468" y="226" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">Shell service stations</text>
+
+  <!-- 2001 -->
+  <circle cx="654" cy="158" r="11" fill="#ad3217" stroke="#faf9f5" stroke-width="3"/>
+  <text x="654" y="132" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ad3217" text-anchor="middle">2001</text>
+  <text x="654" y="192" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#171918" text-anchor="middle">Court of Appeal</text>
+  <text x="654" y="210" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">Good-faith breach ruled;</text>
+  <text x="654" y="226" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">termination blocked</text>
+
+  <!-- 2003 -->
+  <circle cx="826" cy="158" r="11" fill="#246b68" stroke="#faf9f5" stroke-width="3"/>
+  <text x="826" y="132" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#246b68" text-anchor="middle">2003</text>
+  <text x="826" y="192" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#171918" text-anchor="middle">One sign remains</text>
+  <text x="826" y="210" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">Corporate stores folded</text>
+  <text x="826" y="226" font-family="Arial, sans-serif" font-size="11.5" fill="#515650" text-anchor="middle">back into Hungry Jack’s</text>
+
+  <text x="44" y="274" font-family="Arial, sans-serif" font-size="11.5" fill="#515650">Sources: Australian Food Timeline, NSW Court of Appeal ([2001] NSWCA 187), and corporate franchise records.</text>
+</svg>

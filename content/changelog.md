@@ -6,6 +6,10 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.1 — 2026-12-24
+- **Back-to-Top Button**: Added a visible floating `Top` button across desktop and mobile that appears after scrolling down 300px.
+- **New Stories**: Published [Hungry Jack’s vs Burger King: Why Australia Kept One](/posts/hungry-jacks-vs-burger-king/) (with a 1962–2003 timeline diagram and menu comparison) and expanded [Sailor Moon Cousins: What Survived the 2000 Dub](/posts/sailor-moon-cousins/).
+
 ## v0.4.0 — 2026-12-22
 - **Reader Story Box (D1)**: Added a Cloudflare Pages Function (`POST/GET /api/pitches`) backed by D1 so readers can send story ideas privately or opt in to appear on the reviewed reader board above.
 - **Article Deck & Table Styling**: Visually separated the article subtitle (`.deck`) from paragraph one with a smaller sans-serif scale and left accent rule, and added responsive editorial styling for Markdown tables across desktop and mobile.

@@ -1,7 +1,7 @@
 ---
 title: "Smarties vs Rockets: A 1940 Trademark Clue"
 date: 2026-12-21T09:38:00+08:00
-lastmod: 2026-12-21T17:40:00+08:00
+lastmod: 2026-12-24T11:06:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
@@ -66,6 +66,6 @@ Meanwhile, the Canadian **Rockets** roll keeps the exact same nostalgic shape as
 
 ## Not a reformulation—a border collision
 
-With [McDonald’s fries in the US, UK, and Japan](/posts/why-mcdonalds-fries-taste-different-abroad/), one brand tweaked its frying oil and flavorings market by market. **Smarties vs Rockets** is the opposite trick: the exact same word landed on two unrelated factories, nine years apart. The recipe never changed at the border—only the wrapper legally allowed to wear the name.
+With [McDonald’s fries in the US, UK, and Japan](/posts/why-mcdonalds-fries-taste-different-abroad/), one brand tweaked its frying oil and flavorings market by market. **Smarties vs Rockets** is the opposite trick: the exact same word landed on two unrelated factories, nine years apart. The recipe never changed at the border—only the wrapper legally allowed to wear the name. (For a similar trademark detour in Australia, see [Hungry Jack’s vs Burger King](/posts/hungry-jacks-vs-burger-king/).)
 
 *Photos: US vs. Canada Smarties (Glutamodo, Public Domain), US Smarties roll (Evan-Amos, Public Domain), and UK Smarties chocolate pieces (CC0), all via Wikimedia Commons. The US wrapper shown above is American packaging, not a Rockets wrapper.*
