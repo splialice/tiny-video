@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Calendar diagram showing how Christmas NiGHTS into Dreams changes based on the Sega Saturn internal clock">
+  <rect width="920" height="330" rx="12" fill="#faf9f5" stroke="#cdcfc6" stroke-width="2"/>
+  <text x="44" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#515650" letter-spacing="1.2">SEGA SATURN INTERNAL CLOCK · HIDDEN MODES</text>
+  <text x="44" y="74" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#171918">One free disc, five different days on the calendar</text>
+
+  <!-- 5 calendar cards -->
+  <g transform="translate(44, 102)">
+    <rect width="156" height="172" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+    <rect width="156" height="34" rx="10" fill="#ad3217"/>
+    <rect y="20" width="156" height="14" fill="#ad3217"/>
+    <text x="78" y="23" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">NOV 25–DEC 25</text>
+    <text x="78" y="68" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#171918" text-anchor="middle">Christmas</text>
+    <text x="78" y="96" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">Snowy Spring Valley</text>
+    <text x="78" y="116" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">Wrapped gift boxes</text>
+    <text x="78" y="136" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">“Jingle Bells” BGM</text>
+  </g>
+
+  <g transform="translate(213, 102)">
+    <rect width="156" height="172" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+    <rect width="156" height="34" rx="10" fill="#246b68"/>
+    <rect y="20" width="156" height="14" fill="#246b68"/>
+    <text x="78" y="23" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">DEC 24–25</text>
+    <text x="78" y="68" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#171918" text-anchor="middle">Santa Run</text>
+    <text x="78" y="96" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">Special holiday</text>
+    <text x="78" y="116" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">cutscenes &amp; Santa</text>
+    <text x="78" y="136" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">in the night sky</text>
+  </g>
+
+  <g transform="translate(382, 102)">
+    <rect width="156" height="172" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+    <rect width="156" height="34" rx="10" fill="#171918"/>
+    <rect y="20" width="156" height="14" fill="#171918"/>
+    <text x="78" y="23" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">JAN 1</text>
+    <text x="78" y="68" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#171918" text-anchor="middle">New Year’s</text>
+    <text x="78" y="96" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">Unique title screen</text>
+    <text x="78" y="116" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">with a “Happy New</text>
+    <text x="78" y="136" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">Year!” greeting</text>
+  </g>
+
+  <g transform="translate(551, 102)">
+    <rect width="156" height="172" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+    <rect width="156" height="34" rx="10" fill="#ad3217"/>
+    <rect y="20" width="156" height="14" fill="#ad3217"/>
+    <text x="78" y="23" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">FEB 14</text>
+    <text x="78" y="68" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#171918" text-anchor="middle">Valentine’s</text>
+    <text x="78" y="96" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">Floating hearts</text>
+    <text x="78" y="116" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">appear across the</text>
+    <text x="78" y="136" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">snowy stage</text>
+  </g>
+
+  <g transform="translate(720, 102)">
+    <rect width="156" height="172" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+    <rect width="156" height="34" rx="10" fill="#515650"/>
+    <rect y="20" width="156" height="14" fill="#515650"/>
+    <text x="78" y="23" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">APR 1</text>
+    <text x="78" y="68" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#171918" text-anchor="middle">April Fools’</text>
+    <text x="78" y="96" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">Rival Reala takes</text>
+    <text x="78" y="116" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">over as the</text>
+    <text x="78" y="136" font-family="Arial, sans-serif" font-size="12" fill="#515650" text-anchor="middle">playable flyer</text>
+  </g>
+
+  <text x="44" y="304" font-family="Arial, sans-serif" font-size="11.5" fill="#515650">With a dead CR2032 coin battery, the Saturn resets to Jan 1, 1994 on boot—bypassing December until you reset the BIOS clock.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Comparison diagram between standard NiGHTS mode and the unlockable Sonic the Hedgehog into Dreams mode in Christmas NiGHTS">
+  <rect width="920" height="300" rx="12" fill="#faf9f5" stroke="#cdcfc6" stroke-width="2"/>
+  <text x="44" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#515650" letter-spacing="1.2">HIDDEN PRESENT · SPRING VALLEY COMPARISON</text>
+  <text x="44" y="74" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#171918">Same stage, two completely different games</text>
+
+  <!-- Left card: NiGHTS -->
+  <rect x="44" y="102" width="402" height="156" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+  <rect x="44" y="102" width="402" height="36" rx="10" fill="#246b68"/>
+  <rect x="44" y="124" width="402" height="14" fill="#246b68"/>
+  <text x="68" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.8">STANDARD · NIGHTS</text>
+  <text x="68" y="168" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#171918">Movement: Aerial loops &amp; flight</text>
+  <text x="68" y="196" font-family="Arial, sans-serif" font-size="13.5" fill="#515650">Pressure: Countdown flight timer + Alarm Eggs</text>
+  <text x="68" y="224" font-family="Arial, sans-serif" font-size="13.5" fill="#515650">Goal: Collect chips, fly through holiday wreaths</text>
+
+  <!-- Right card: Sonic -->
+  <rect x="474" y="102" width="402" height="156" rx="10" fill="#edeee7" stroke="#cdcfc6"/>
+  <rect x="474" y="102" width="402" height="36" rx="10" fill="#ad3217"/>
+  <rect x="474" y="124" width="402" height="14" fill="#ad3217"/>
+  <text x="498" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.8">UNLOCKABLE · SONIC THE HEDGEHOG</text>
+  <text x="498" y="168" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#171918">Movement: Sprinting &amp; jumping on foot</text>
+  <text x="498" y="196" font-family="Arial, sans-serif" font-size="13.5" fill="#515650">Pressure: No flight timer at all</text>
+  <text x="498" y="224" font-family="Arial, sans-serif" font-size="13.5" fill="#515650">Boss: Puffy reskinned as Dr. Eggman</text>
+
+  <text x="44" y="280" font-family="Arial, sans-serif" font-size="11.5" fill="#515650">Unlocked through the post-stage Presents memory-matching minigame (avoid flipping the Reala tile).</text>
+</svg>

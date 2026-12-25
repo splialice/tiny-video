@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.2 — 2026-12-25
+- **New Holiday Feature**: Published [Christmas NiGHTS: The Free Disc That Read the Calendar](/posts/christmas-nights-into-dreams/) with custom warm holiday cover art, real 1996 Sega Saturn screenshots, RTC calendar & Sonic comparison diagrams, and a white Japanese Saturn hardware reference photo.
+
 ## v0.4.1 — 2026-12-24
 - **Back-to-Top Button**: Added a visible floating `Top` button across desktop and mobile that appears after scrolling down 300px.
 - **New Stories**: Published [Hungry Jack’s vs Burger King: Why Australia Kept One](/posts/hungry-jacks-vs-burger-king/) (with a 1962–2003 timeline diagram and menu comparison) and expanded [Sailor Moon Cousins: What Survived the 2000 Dub](/posts/sailor-moon-cousins/).
