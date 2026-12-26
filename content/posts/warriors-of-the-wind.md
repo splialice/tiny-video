@@ -1,7 +1,7 @@
 ---
 title: "Warriors of the Wind: What Remains of the 1985 Cut"
 date: 2026-12-21T15:15:00+08:00
-lastmod: 2026-12-21T15:15:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
@@ -17,7 +17,7 @@ In Japan, *Nausicaä of the Valley of the Wind* opened in theaters on March 11, 
 
 ![A frame featuring Nausicaä from the 1984 Japanese theatrical release.](/images/warriors-nausicaa.jpg)
 
-When the film reached the United States in 1985 through New World Pictures—first in theaters and later on VHS—it arrived under the title *Warriors of the Wind*. As documented in screening notes from the [University of Wisconsin Cinematheque](https://cinema.wisc.edu/2016/09/06/when-nausicaa-became-warriors-wind/), the edit ran about 95 minutes, roughly twenty minutes shorter than the Japanese release, and the heroine whose name stood in the original title was introduced as Princess Zandra.
+When New World Pictures brought the film to the United States in 1985—reaching theaters and later VHS shelves—it arrived under the title *Warriors of the Wind*. As documented in screening notes from the [University of Wisconsin Cinematheque](https://cinema.wisc.edu/2016/09/06/when-nausicaa-became-warriors-wind/), the edit ran about 95 minutes, roughly twenty minutes shorter than the Japanese release, and the heroine whose name stood in the original title was introduced as Princess Zandra.
 
 ## What the dubbing crew actually remembers
 
@@ -42,6 +42,6 @@ Somewhere between those releases sits an old 95-minute tape with Princess Zandra
 | 2005-02-22 (US DVD) | *Nausicaä of the Valley of the Wind* | Nausicaä | Full cut | Buena Vista DVD with English script by Cindy and Don Hewitt |
 | 2017-10-31 (US BD/DVD) | *Nausicaä of the Valley of the Wind* | Nausicaä | 117 min | GKIDS release (English, French, and Japanese audio) |
 
-*For another 1980s North American release where a title and cast changed on the way across the Pacific, see [Dragon Power on NES](/posts/dragon-power-sandwiches/).*
+For two more North American releases reshaped on the way across the Pacific, see [Dragon Power on NES](/posts/dragon-power-sandwiches/) and [what survived the 2000 English dub of Sailor Moon S](/posts/sailor-moon-cousins/).
 
 *Still images © 1984 Hayao Miyazaki/Studio Ghibli, H, sourced from Studio Ghibli’s official gallery for commentary on the film. They depict the original 1984 Japanese release rather than frames from the 1985 US edit.*

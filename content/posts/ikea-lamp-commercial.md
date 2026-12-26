@@ -1,7 +1,7 @@
 ---
 title: "IKEA Lamp Commercial: They Had to Rebuild the Lamp"
 date: 2026-12-21T09:35:00+08:00
-lastmod: 2026-12-21T10:07:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Video"]
@@ -17,13 +17,13 @@ They had stills from the 2002 shoot. They had Jonas Fornander, the Swedish actor
 
 ## From “many of you feel bad” to “Lamp 2”
 
-The original 2002 IKEA commercial, directed by **Spike Jonze** and preserved in [The One Show’s archive](https://www.oneclub.org/awards/theoneshow/-award/32894/lamp-2/), plays a quiet trick on you. A woman carries an old red desk lamp outside into the rain and leaves it by the curb. Low angles and mournful piano music invite you to feel sorry for a household appliance—right until Fornander walks into frame and scolds you: “many of you feel bad for this lamp. That is because you’re crazy.”
+The original 2002 IKEA commercial, directed by **Spike Jonze** and revisited alongside its sequel in [LBB’s release coverage](https://lbbonline.com/news/ikea-canada-has-released-a-sequel-to-spike-jonzes-lamp-ad), plays a quiet trick on you. A woman carries an old red desk lamp outside into the rain and leaves it by the curb. Low angles and mournful piano music invite you to feel sorry for a household appliance—right until Fornander walks into frame and scolds you: “many of you feel bad for this lamp. That is because you’re crazy.”
 
 ![Portrait of director Spike Jonze from 2004, cropped.](/images/ikea-spike-jonze.jpg)
 
 In September 2018, **IKEA Canada** and agency **Rethink** rolled out the sequel, *Lamp 2*, directed by **Mark Zibert** (not Jonze). Sixteen years separates the two shoots, though the sequel isn’t suggesting the lamp actually sat on that sidewalk for sixteen years. It just steps back onto the same rainy curb, sends a little girl past it, and turns the old punchline upside down.
 
-Early industry write-ups—including [shots’ September 11, 2018 report](https://shots.net/news/view/96398-ikea-s-lamp-sequel-is-ecologically-enlightened) and [LBB’s release coverage](https://lbbonline.com/news/ikea-canada-has-released-a-sequel-to-spike-jonzes-lamp-ad)—immediately picked up on how closely the Canadian crew mirrored the original frame.
+Early industry write-ups—including [shots’ September 11, 2018 report](https://shots.net/news/view/96398-ikea-s-lamp-sequel-is-ecologically-enlightened)—immediately picked up on how closely the Canadian crew mirrored the original frame.
 
 ## Three people, three very different problems
 
@@ -49,6 +49,6 @@ It is easy to watch a gentler ending come out of Canada and blame polite stereot
 
 That doesn’t mean you can carry a curb-rescued lamp back into an IKEA for store credit, of course—still, sixteen years is plenty of time for a furniture giant to turn “buy a new one” into “keep the one you have.”
 
-Both the market and the decade moved, which is worth remembering anytime you compare [how commercials change by country](/posts/why-commercials-change-by-country/). Sometimes a sequel flips the ending because the audience changed; sometimes the brand finally wanted a different punchline.
+Both the market and the decade moved, which is worth remembering anytime you compare [how commercials change by country](/posts/why-commercials-change-by-country/) or watch [why Thai commercials swing from tearjerkers to slapstick](/posts/why-are-thai-commercials-so-sad/). Sometimes a sequel flips the ending because the audience changed; sometimes the brand finally wanted a different punchline.
 
 Photos above show a reference IKEA desk lamp (Nemo bis, CC BY-SA 3.0), Spike Jonze (the1secondfilm.com / Animalparty crop, CC BY 3.0), and an IKEA LED bulb (Matt Kieffer, CC BY-SA 2.0)—not props from either commercial. The official sequel entry lives on [The One Show](https://www.oneclub.org/awards/theoneshow/-award/32894/lamp-2/).

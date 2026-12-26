@@ -1,7 +1,7 @@
 ---
 title: "Japan-Only PS5: What ¥55,000 Actually Buys"
 date: 2026-12-20T11:48:00+08:00
-lastmod: 2026-12-20T11:48:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
@@ -27,7 +27,7 @@ So a cheaper Japanese-language model does *not* mean every retail PS5 sold in Ja
 
 ## Two SKUs, same rules: 2025 White and 2026 Midnight Black
 
-Sony introduced the Japanese-language Digital Edition twice in two colors, keeping the core hardware and ¥55,000 tax-included price identical:
+Sony introduced the Japanese-language Digital Edition twice in two colors, keeping the same ¥55,000 tax-included price and 825 GB storage rating:
 
 * **2025 White (`CFI-2200B01`):** Announced on [November 12, 2025](https://blog.ja.playstation.com/2025/11/12/20251112-ps5/) (pre-orders starting November 13, release **November 21, 2025**), with an **825 GB SSD** (part reserved for the system) and no disc drive in the box. Model number confirmed in [PlayStation Japan’s hardware lineup guide](https://blog.ja.playstation.com/2025/12/15/20251215-ps5/).
 * **2026 Midnight Black (`CFI-2200B02S`):** Announced on [October 13, 2026](https://blog.ja.playstation.com/2026/10/13/20261013-ps5-dej-black-announcement-s/) (pre-orders October 20, release **November 19, 2026**), again **¥55,000** with **825 GB**. A matching Midnight Black disc drive (`CFI-ZDD1J01`) was listed separately at **¥11,980** on the same date—note that ¥66,980 is simply the sum of the two standalone prices, not an official bundle.
@@ -38,6 +38,6 @@ Sony introduced the Japanese-language Digital Edition twice in two colors, keepi
 
 ## Check the model code before the price tag
 
-The new black finish doesn’t unlock overseas accounts or English menus. Base performance matches standard models, and Sony’s domestic-use note points to regional safety standards rather than saying every foreign disc is unreadable.
+The new black finish doesn’t unlock overseas accounts or English menus, and Sony’s domestic-use note points to regional safety standards rather than saying every foreign disc is unreadable.
 
-In other words, checking software rules matters just as much as checking the box—a bit like [counting tabs on the Xbox 360 Blades dashboard](/posts/xbox-360-blades-dashboard/) to date a console’s firmware, or spotting the regional badges on [Sega’s Mega Drive and Genesis](/posts/sega-genesis-vs-mega-drive/). Before buying a discounted Japanese PS5, verify the **exact SKU**, your **account country**, and the **language list of the games you plan to play**.
+In other words, checking software rules matters just as much as checking the box—a bit like [counting tabs on the Xbox 360 Blades dashboard](/posts/xbox-360-blades-dashboard/) to date a console’s firmware, or spotting the regional badges on [Sega’s Mega Drive and Genesis](/posts/sega-genesis-vs-mega-drive/) and [Nintendo’s Super Famicom variants](/posts/super-famicom-world-tour/). Before buying a discounted Japanese PS5, verify the **exact SKU**, your **account country**, and the **language list of the games you plan to play**.

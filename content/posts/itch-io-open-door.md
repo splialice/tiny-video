@@ -1,7 +1,7 @@
 ---
 title: "itch.io: From Flappy Jam to the 2026 AI Upload Flood"
 date: 2026-12-22T11:15:00+08:00
-lastmod: 2026-12-22T11:15:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
@@ -21,7 +21,7 @@ Less than a year after itch.io opened, *Flappy Bird* vanished from mobile app st
 
 ![Retro editorial illustration of a glowing laptop on a wooden desk with folded terracotta and teal paper birds fluttering out of the screen.](/images/itch-jam-desk.jpg)
 
-By the time the clock ran out, **681 entries** sat on the jam page, playable directly in the browser. That single stretch turned a side project into a habit: whenever a community wanted to run a weekend game jam or drop a rough prototype for friends to try, the link usually ended in `.itch.io`.
+By the time the clock ran out, **681 entries** sat on the jam page—many playable right in a browser tab alongside quick desktop downloads. That single stretch turned a side project into a habit: whenever a community wanted to run a weekend game jam or drop a rough prototype for friends to try, the link usually ended in `.itch.io`.
 
 Because itch.io let hosts run jams freely and kept playable demos one click away, a steady stream of first-time developers, student teams, and curious players cycled through the site every year.
 
@@ -47,7 +47,7 @@ Overnight, millions of accounts and bookmarks belonged to everyday players who h
 
 That brings the story to the quieter problem waiting at the end of 2026. As generative AI tools lowered the effort required to spin up assets, templates, and quick builds, the sites with the lowest friction felt the wave first.
 
-Between August and October 2026, itch.io’s daily count of new game pages doubled—rising from roughly **3,000+ a day to more than 6,000**, according to late-2026 reporting from *Kotaku* and *IGN*. Downloads and purchases stayed flat alongside that climb. The extra pages were sitting on storage and bandwidth without bringing players with them.
+Between August and October 2026, itch.io’s daily count of new game pages doubled—rising from roughly **3,000+ a day to more than 6,000**, according to [itch.io’s official indexing update thread](https://itch.io/t/7172464/october-updates-on-indexing) and late-2026 reporting from *Kotaku* and *IGN*. Downloads and purchases stayed flat alongside that climb. The extra pages were sitting on storage and bandwidth without bringing players with them.
 
 ![Diagram showing itch.io daily new game pages doubling from over 3,000 in August 2026 to over 6,000 in October 2026, alongside the No AI filter shrinking the visible catalog from over 1.77 million to under 425,000 projects.](/images/itch-daily-pages.svg)
 
@@ -57,7 +57,7 @@ In early November 2026, itch.io announced it had deleted **“a couple of teraby
 - **Expanding mandatory generative AI disclosures** beyond game assets to tabletop games, books, comics, and soundtracks.
 - **Adding a “No AI” filter** to browse and search pages, alongside delisting low-effort entries so they remain reachable by direct link while staying out of discovery feeds.
 
-That filter came with an awkward side effect. Because older handmade projects created before the disclosure questionnaire existed aren’t always tagged, flipping **“No AI”** on shrinks the visible games catalog sharply—from **more than 1.77 million listed projects down to fewer than 425,000**, as noted in *BigGo*’s catalog coverage.
+That filter came with an awkward side effect. Because older handmade projects created before the disclosure questionnaire existed aren’t always tagged, flipping **“No AI”** on shrank the visible games catalog sharply in late-2026 snapshots—from **more than 1.77 million listed projects down to fewer than 425,000**, as noted in *BigGo*’s catalog coverage.
 
 ## Steam felt the same queue from the other side
 

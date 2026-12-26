@@ -1,17 +1,17 @@
 ---
-title: "Xbox 360 Blades: Why Some Screens Have Four Tabs"
+title: "Xbox 360 Blades Dashboard: Four Tabs or Five?"
 date: 2026-12-17T16:05:00+08:00
-lastmod: 2026-12-19T17:42:00+08:00
+lastmod: 2026-12-26T20:30:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
-description: "Marketplace got its own blade in 2007. Count the tabs to tell two Xbox 360 dashboards apart before the 2008 New Xbox Experience."
+description: "The 2005 launch screen had four blades; a Spring 2007 update gave Marketplace its own tab. Here is how to date an Xbox 360 screenshot before NXE arrived."
 image: "/images/xbox360-blades-cover.svg"
 alt: "Illustration of the 2005 launch Xbox 360 Blades dashboard with four curved tabs: Xbox Live, Games, Media, and System."
 credit: "Editorial illustrations for TinyBacklot. Dashboard timeline verified against official Microsoft announcements (2005–2011)."
 ---
 
-Count the tabs. If **Marketplace** has one of its own, you are looking at a later version of the **Xbox 360 Blades** dashboard.
+Count the tabs on the **Xbox 360 Blades dashboard**. Four puts you in the 2005 launch layout; a fifth marked **Marketplace** puts you on the other side of the Spring 2007 update.
 
 When the Xbox 360 launched in North America on [November 22, 2005](https://news.microsoft.com/source/2005/11/14/microsoft-announces-xbox-360-day-one-launch-lineup-strongest-launch-in-the-history-of-video-game-consoles/), its original curved home screen had **four** main blades, not five. Remembering that split makes it surprisingly easy to date old screenshots by sight alone.
 

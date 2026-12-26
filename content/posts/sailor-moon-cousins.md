@@ -1,7 +1,7 @@
 ---
 title: "Sailor Moon Cousins: What Survived the 2000 Dub"
 date: 2026-12-23T10:35:00+08:00
-lastmod: 2026-12-23T10:55:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
@@ -46,10 +46,10 @@ As fandom archives such as *Sailor Moon Uncensored* cataloged over the years, th
 | Moment | 1994 Japanese original | 2000 Cloverway English dub |
 | --- | --- | --- |
 | **The arcade encounter** (*S* Ep. 3 / JP Ep. 92) | Usagi and Minako skip studying, slip into an arcade, and stare at Haruka and Michiru. [Toei’s episode guide](https://lineup.toei-anim.co.jp/ja/tv/sailor_moon_s/episode/3/) calls them a beautiful couple (*美しいカップル*). | Names change to Amara and Michelle. The dialogue nudges their glamour toward stylish relatives traveling together, while the camera still lingers on every glance like a date. |
-| **The official “cousins” line** (JP Ep. 94 / US Ep. 96) | The pair’s closeness stays framed around their shared bond and mission. | Cloverway explicitly cements them as cousins—telling viewers they grew up together and had been “nearly inseparable since birth.” |
+| **The official “cousins” line** (JP Ep. 94 / US Ep. 96) | The pair’s closeness stays framed around their shared bond and mission. | Cloverway explicitly cements them as cousins—telling viewers they grew up together and had been close and nearly inseparable since birth. |
 | **The origin flashback** (JP Ep. 106 / US *Related by Destiny*) | Shows how two strangers, Haruka and Michiru, first met and awakened as Sailor Guardians alongside an old school friend ([Toei S Ep. 17 guide](https://lineup.toei-anim.co.jp/ja/tv/sailor_moon_s/episode/17/)). | Forced to walk back the earlier “since birth” claim, the dub frames the first meeting of two strangers as cousins simply catching up after a long time apart. |
 
-That single chain of episodes explains why the edit stuck in viewers’ minds long after other cuts faded. Calling two strangers “inseparable since birth” in Episode 96—only to watch them meet for the first time ten episodes later—left the patch showing right through the wallpaper.
+That single chain of episodes explains why the edit stuck in viewers’ minds long after other cuts faded. Telling viewers two characters had been inseparable since birth in Episode 96—only to watch them meet as strangers ten episodes later—left the patch showing right through the wallpaper.
 
 ![VIZ Media promotional artwork announcing the uncut English dub of Sailor Moon S in November 2016.](/images/sailor-moon-viz.jpg)
 
@@ -62,5 +62,7 @@ For more than a decade after the 2000 broadcast, the Cloverway dub was the versi
 In November 2016, [VIZ Media finally released its uncut English dub of *Sailor Moon S*](https://www.viz.com/blog/posts/moonlight-party-returns)—just as it had already restored Zoisite’s original gender in the first season. Haruka and Michiru got their original names back, the origin flashback made sense again, and the script stopped trying to argue with the animation.
 
 What stayed behind from 2000 is the oddest lesson in localization: a rushed rewrite can swap out a word, invent a family tree, and ask actors to read it straight—yet every lingering glance, shared silence, and frame on screen waits patiently for the words to catch up.
+
+For two other English anime localizations where cautious rewrites left unexpected footprints behind, see [what 4Kids changed in Yu-Gi-Oh!’s Shadow Realm](/posts/yugioh-shadow-realm/) and [what remains of the 1985 Warriors of the Wind cut](/posts/warriors-of-the-wind/).
 
 Still images courtesy of Toei Animation (Sailor Moon S Episode 3 and Episode 17 guides) and VIZ Media (November 2016 release art).

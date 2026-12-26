@@ -1,7 +1,7 @@
 ---
 title: "Why Thai Ads Make You Cry and Japanese Ads Get Weird"
 date: 2026-12-17T10:40:00+08:00
-lastmod: 2026-12-26T09:40:00+08:00
+lastmod: 2026-12-26T20:30:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Video"]
@@ -11,7 +11,7 @@ alt: "Three-panel editorial storyboard comparing a rainy Bangkok mini-movie ad, 
 credit: "Editorial illustrations for TinyBacklot."
 ---
 
-Scroll through enough international commercials on YouTube and a weird pattern jumps out fast: global brands sell the exact same burgers, sodas, and chocolate bars everywhere, yet their ads barely look like they belong to the same planet.
+Scroll through enough international commercials on YouTube and a weird pattern jumps out fast: global brands sell familiar burgers, sodas, and chocolate bars around the world, yet their ads barely look like they belong to the same planet.
 
 Hand a 60-second brief to an agency in Bangkok, and you might end up ugly-crying over a stray dog before you even realize you are watching a life insurance commercial. Hand it to Tokyo, and you get 15 seconds of neon chaos and a dancing mascot. Hand it to New York, and a voiceover tells you—loudly—why the snack is crunchier than the other guy’s.
 

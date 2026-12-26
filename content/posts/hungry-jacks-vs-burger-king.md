@@ -1,7 +1,7 @@
 ---
 title: "Hungry Jack’s vs Burger King: Why Australia Kept One"
 date: 2026-12-24T10:50:00+08:00
-lastmod: 2026-12-24T10:50:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
@@ -21,7 +21,7 @@ In 1970, Canadian-born entrepreneur **Jack Cowin** secured the master franchise 
 
 With the real name legally spoken for, Burger King’s parent company at the time—the **Pillsbury Company**—did the corporate equivalent of rummaging through a filing cabinet and handed Cowin a shortlist of unused trademarks it already owned in the United States. Sitting right there on the list was **Hungry Jack**, an American pancake mix.
 
-Cowin liked the sound of it, tacked on an apostrophe and an *s* to quietly tuck his own first name inside, and opened the very first **Hungry Jack’s** restaurant on **April 18, 1971**, in Innaloo, Perth.
+According to [Hungry Jack’s official history](https://www.hungryjacks.com.au/about-hj-s), Cowin liked the sound of it, tacked on an apostrophe and an *s* to quietly tuck his own first name inside, and opened the very first **Hungry Jack’s** restaurant on **April 18, 1971**, in Innaloo, Perth.
 
 ![Editorial timeline diagram showing Hungry Jack's vs Burger King in Australia from 1962 to 2003.](/images/hungry-jacks-timeline.svg)
 
@@ -37,9 +37,9 @@ At the same time, the relationship between the US headquarters and Jack Cowin’
 
 Jack Cowin took the dispute to the Supreme Court of New South Wales and won at trial in 1999. Burger King appealed, leading to the landmark decision ***Burger King Corp v Hungry Jack’s Pty Ltd* [2001] NSWCA 187**.
 
-On June 21, 2001, the NSW Court of Appeal unanimously upheld the core finding against Burger King. The court held that commercial contracts carry an **implied term of good faith and reasonableness**. In plain English: you can’t hand someone a store-opening quota, quietly lock the approval door, and then blame them for missing the target.
+On June 21, 2001, in its [published Court of Appeal judgment](https://www.trusts.it/admincp/UploadedPDF/200902261300200.jAustralia_BurgerKingCorpvHungryJack20010621.pdf), the NSW Court of Appeal unanimously upheld the core breach finding against Burger King. The court held that Burger King had to exercise its approval and operational powers under the development agreement in **good faith and reasonableness**. In plain English: you can’t hand someone a store-opening quota, quietly lock the approval door, and then blame them for missing the target.
 
-Damages for lost store openings and delays ran into tens of millions of Australian dollars (with core damages cited around A$46.8–46.9 million, and broader totals including interest and valuations reported in the A$65–71 million range). An attempted appeal to the High Court of Australia was dismissed by consent in 2002.
+Damages for delayed and lost store openings ran into tens of millions of Australian dollars before final adjustments on appeal, and an attempted appeal to the High Court of Australia was dismissed by consent in 2002.
 
 In **2003**, Burger King abandoned direct corporate operations in Australia. The corporate and Shell-associated Burger King outlets were folded back into Hungry Jack’s and rebranded. The backup name from a pancake mix box didn’t just survive—it ended up owning the entire country.
 

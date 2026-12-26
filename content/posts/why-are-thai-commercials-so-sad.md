@@ -1,7 +1,7 @@
 ---
 title: "Why Are Thai Commercials So Sad (and Funny)?"
 date: 2026-12-26T09:30:00+08:00
-lastmod: 2026-12-26T09:44:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Video"]
@@ -31,7 +31,7 @@ In a rare [January 24, 2011 interview with *adobo Magazine*](https://www.adoboma
 
 He traced his ideas not to boardrooms or trend decks, but to “the food vendor, taxi driver, craftsman, advertising people, monk, business person, product owner, guard, maid, my colleagues.” And when talking about why his *Smooth E* spots broke away from polished beauty pitches, he put the whole philosophy in one line: viewers wanted “something that understands what they want and is entertaining, not just boring, hard-sell advertising.”
 
-As for the thousands of trophies he won for doing it? He never even went to the ceremonies: “Awards are heavy and not very useful. It is just an overly expensive doorstopper.”
+As for the shelves of trophies he won for doing it? He told *adobo* he skipped award ceremonies altogether: “Awards are heavy and not very useful. It is just an overly expensive doorstopper.”
 
 ## Three minutes before the logo shows up
 

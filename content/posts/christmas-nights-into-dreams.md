@@ -1,7 +1,7 @@
 ---
 title: "Christmas NiGHTS: The Free Disc That Read the Calendar"
 date: 2026-12-25T10:35:00+08:00
-lastmod: 2026-12-25T10:45:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
@@ -21,7 +21,7 @@ Because Christmas NiGHTS wasn’t sold as a full retail box, the way you discove
 
 | Region | First release | How players got it |
 | --- | --- | --- |
-| **Japan** | November 22, 1996 | Promotional retail giveaway with select Saturn games and White Saturn holiday console bundles |
+| **Japan** | November 22, 1996 | Promotional retail giveaway with select Saturn games and White Saturn holiday bundles ([archived Japanese package listing](https://collection.rcgs.jp/page/PACKAGE0002182)) |
 | **United States** | December 1996 (Jan 1997 cover) | Bundled as a cover-mount bonus disc with *Next Generation* magazine (Issue #25) and select Imagine Publishing titles |
 | **Europe** | Late 1996 / Dec 1997 | Initially a retail promotion, then cover-mounted on the UK’s official *SEGA Saturn Magazine* (Issue #26, December 1997) |
 
@@ -31,7 +31,7 @@ For thousands of American kids, it arrived taped to the front of a magazine—an
 
 ## How a “quick freebie” spiraled out of control
 
-In late-1996 interviews with *Sega Saturn Magazine* and *Saturn Fan* (later translated on *Shmuplations*), Naka laughed about how the tiny side project grew past its original plan. What started in August as a breezy thank-you gift kept picking up new ideas every week the staff stayed on it.
+In late-1996 interviews with *Sega Saturn Magazine* and *Saturn Fan* (later [translated on *Shmuplations*](https://shmuplations.com/christmasnights/)), Naka laughed about how the tiny side project grew past its original plan. What started in August as a breezy thank-you gift kept picking up new ideas every week the staff stayed on it.
 
 First came the holiday coat of paint: cover Spring Valley in snow, wrap the item boxes like Christmas presents, soften the ring chimes into sleigh bells, and swap the soundtrack to an instrumental *Jingle Bells*.
 
@@ -54,7 +54,7 @@ Once the clock system was working, the team kept tucking extras into the corners
 
 There was a wonderfully 1990s catch hiding inside the motherboard. The Saturn kept track of the date using a small CR2032 coin-cell battery tucked behind a little plastic door on the back of the console.
 
-In the summer, impatient kids figured out they could cheat the disc by dipping into the Saturn’s system menu and rolling the clock forward to December 25 just to watch Santa fly past in July. Yet once that CR2032 battery finally died years later, the trick flipped in reverse: every time you unplugged the console, the clock wiped itself straight back to **January 1, 1994**. Boot the disc in the middle of December with a dead battery and you landed in plain winter—no snow-wrapped gifts, no *Jingle Bells*—until you opened the BIOS menu and set the date by hand again.
+In the summer, impatient kids figured out they could cheat the disc by dipping into the Saturn’s system menu and changing the system date to December 25 just to watch Santa fly past in July. Yet once that CR2032 battery finally died years later, the trick flipped in reverse: every time you unplugged the console, the clock wiped itself straight back to **January 1, 1994**. Boot the disc in the middle of December with a dead battery and you landed in plain winter—no snow-wrapped gifts, no *Jingle Bells*—until you opened the BIOS menu and set the date by hand again.
 
 ![A white Japanese Model 2 Sega Saturn console set with controller, photographed by Evan-Amos.](/images/christmas-nights-jp-white.jpg)
 

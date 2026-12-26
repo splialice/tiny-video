@@ -1,7 +1,7 @@
 ---
 title: "Sega Genesis vs Mega Drive: The Cyclone Story"
 date: 2026-12-20T11:45:00+08:00
-lastmod: 2026-12-20T11:45:00+08:00
+lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
@@ -43,4 +43,4 @@ And a legal conflict only explains why Sega couldn’t use *Mega Drive*. It does
 
 Nilsen recalled roughly half a dozen candidates being tested—including **Cyclone**—and said consumers understood *Genesis* as a fresh beginning. Other accounts also credit Sega’s David Rosen with favoring the name. Without original 1988–89 naming-meeting minutes or USPTO records attached side by side, it is fairer to keep both pieces visible: legal clearance ruled one name out, and marketing tests helped push another one forward.
 
-It was a preview of the exact same era when Nintendo reshaped the [Super Famicom into the American SNES and Korea’s Hyundai Super Comboy](/posts/super-famicom-world-tour/)—same silicon era, completely different storefront identity. And if you want to see a much newer regional SKU split from a different console maker, check out Sony’s [¥55,000 Japanese-only PS5](/posts/japan-only-ps5/).
+It was a preview of the exact same era when Nintendo reshaped the [Super Famicom into the American SNES and Korea’s Hyundai Super Comboy](/posts/super-famicom-world-tour/)—same silicon era, completely different storefront identity. For a closer look at what an actual border trademark filing can establish, see [Smarties vs Rockets in the US and Canada](/posts/smarties-vs-rockets/)—and for a much newer regional console split, check out Sony’s [¥55,000 Japanese-only PS5](/posts/japan-only-ps5/).

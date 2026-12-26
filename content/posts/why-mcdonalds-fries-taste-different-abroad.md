@@ -1,17 +1,17 @@
 ---
-title: "McDonald’s Fries in the US, UK and Japan Compared"
+title: "McDonald’s Fries Ingredients: US, UK and Japan"
 date: 2026-12-19T11:00:00+08:00
-lastmod: 2026-12-19T17:42:00+08:00
+lastmod: 2026-12-26T20:30:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
-description: "Where does beef enter the recipe? Compare US supplier flavoring, UK dedicated plant-oil fryers, and the beef tallow listed by McDonald’s Japan."
+description: "Which oil goes into the fryer? Compare the UK’s sunflower and rapeseed blend, US supplier beef flavoring, and the beef tallow listed in Japan."
 image: "/images/mcdonalds-fries-cover.jpg"
 alt: "Close-up photo of a red box of golden McDonald's French fries."
 credit: "Cover photo via Wikimedia Commons (CC BY-SA 4.0). Recipe comparisons compiled from official McDonald's US, UK, and Japan FAQ/product pages."
 ---
 
-In the United States, start with the supplier’s fryer. In Japan, ask what goes into the restaurant fryer. In the UK, ask whether the vat touches anything else.
+In the United States, start with the supplier’s fryer. In Japan, ask what goes into the restaurant fryer. In the UK, check the two-oil blend in a dedicated vat—while remembering that one British FAQ can’t give you a single ingredient count for all of Europe.
 
 Those three questions turn up three very different answers about the exact same red sleeve of golden fries.
 
