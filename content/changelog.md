@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.3 — 2026-12-26
+- **New Video Feature**: Published [Why Are Thai Commercials So Sad (and Funny)?](/posts/why-are-thai-commercials-so-sad/), featuring direct links to *Que Sera Sera*, *Silence of Love*, *Unsung Hero*, and Phenomena’s *Chaindrite: Termite-Ator*, quotes from Thanonchai “Tor” Sornsriwichai’s 2011 *adobo Magazine* interview, and a mobile-friendly pacing comparison diagram.
+
 ## v0.4.2 — 2026-12-25
 - **New Holiday Feature**: Published [Christmas NiGHTS: The Free Disc That Read the Calendar](/posts/christmas-nights-into-dreams/) with custom warm holiday cover art, real 1996 Sega Saturn screenshots, RTC calendar & Sonic comparison diagrams, and a white Japanese Saturn hardware reference photo.
 

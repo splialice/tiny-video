@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="Diagram comparing a typical 30-second hard-sell TV ad with the 3-minute Thai mini-movie ad structure">
+  <rect width="880" height="280" rx="12" fill="#faf9f5" stroke="#cdcfc6" stroke-width="2"/>
+  <text x="36" y="44" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#515650" letter-spacing="1.2">WHEN DOES THE LOGO SHOW UP?</text>
+  <text x="36" y="78" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#171918">30-second pitch vs. 3-minute Thai story</text>
+
+  <!-- Row 1: Standard 30s ad -->
+  <text x="36" y="136" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#171918">30-sec ad</text>
+  <rect x="170" y="106" width="185" height="46" rx="8" fill="#515650"/>
+  <text x="262" y="135" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#faf9f5" text-anchor="middle">Hook</text>
+  <rect x="362" y="106" width="336" height="46" rx="8" fill="#ad3217"/>
+  <text x="530" y="135" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#faf9f5" text-anchor="middle">Product Pitch</text>
+  <rect x="705" y="106" width="139" height="46" rx="8" fill="#171918"/>
+  <text x="774" y="135" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#faf9f5" text-anchor="middle">Logo</text>
+
+  <!-- Row 2: 3-min Thai mini-movie -->
+  <text x="36" y="206" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#171918">3-min Thai</text>
+  <rect x="170" y="176" width="215" height="46" rx="8" fill="#246b68"/>
+  <text x="277" y="205" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#faf9f5" text-anchor="middle">Everyday Life</text>
+  <rect x="392" y="176" width="368" height="46" rx="8" fill="#246b68" opacity="0.82"/>
+  <text x="576" y="205" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#faf9f5" text-anchor="middle">Twist or Heartbreak</text>
+  <rect x="767" y="176" width="77" height="46" rx="8" fill="#ad3217"/>
+  <text x="805" y="205" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#faf9f5" text-anchor="middle">Logo</text>
+
+  <text x="36" y="254" font-family="Arial, sans-serif" font-size="15" fill="#515650">The brand stays invisible until you’re already laughing or crying.</text>
+</svg>
