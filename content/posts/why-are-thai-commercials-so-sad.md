@@ -1,14 +1,14 @@
 ---
 title: "Why Are Thai Commercials So Sad (and Funny)?"
 date: 2026-12-26T09:30:00+08:00
-lastmod: 2026-12-26T09:38:00+08:00
+lastmod: 2026-12-26T09:44:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Video"]
 description: "Inside Thailand’s three-minute tearjerkers and absurd termite comedies—and why the world’s most awarded ad director treats trophies like expensive doorstoppers."
-image: "/images/thai-ads-cover.jpg"
-alt: "Nighttime street scene in Bangkok glowing with warm storefront lights."
-credit: "Bangkok street photo via Wikimedia Commons. Diagram for TinyBacklot. Quotes from adobo Magazine (Jan 24, 2011)."
+image: "/images/thai-ads-unsung-hero.jpg"
+alt: "Still frame from Thai Life Insurance's 2014 commercial Unsung Hero showing the main character standing calmly under pouring water on a Bangkok street."
+credit: "Video frames from Thai Life Insurance / Phenomena official YouTube uploads (for commentary). Diagram for TinyBacklot. Quotes from adobo Magazine (Jan 24, 2011)."
 ---
 
 Open a Thai commercial on YouTube without reading the title and you usually land on one of two planets.
@@ -44,6 +44,10 @@ That philosophy powered the **Thai Life Insurance** mini-films created with **Og
 | **April 2014** | *Unsung Hero* | An ordinary man waters a drooping plant, pushes a vendor’s cart, feeds a stray dog, and helps a young girl return to school ([watch on YouTube](https://www.youtube.com/watch?v=uaWA2GbcnJU)). |
 
 By 2014, releasing these spots onto YouTube alongside TV turned local life-insurance ads into global events. Within days, *Unsung Hero* spread across Facebook, Reddit, and Western newsrooms, with *Business Insider* and *Fast Company* trying to explain why an ad in a language most Americans couldn’t read was making whole offices cry. Its official upload has since passed **132 million views**.
+
+![Still frame from the 2011 Thai Life Insurance commercial Silence of Love, showing a deaf-mute father urgently signing for help at the hospital.](/images/thai-ads-silence-of-love.jpg)
+
+![Still frame from Thai Life Insurance's Que Sera Sera commercial showing a young choir singing together.](/images/thai-ads-que-sera.jpg)
 
 ![Diagram comparing a typical 30-second product-pitch commercial with a 3-minute Thai mini-movie ad that hides the logo until the final seconds.](/images/thai-ads-formula.svg)
 
