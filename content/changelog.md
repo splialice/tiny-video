@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.4 — 2026-12-27
+- **New Anime Feature**: Published [Ghost Stories Dub: Two Scripts on One Disc](/posts/ghost-stories-dub/) with an original dual-track cover illustration, Episode 1 hat-scene comparison diagram, side-by-side recollections from Monica Rial and Steven Foster, and CC BY-SA 2.0 cast photography.
+
 ## v0.4.3 — 2026-12-26
 - **SERP Title & Source Audit Polish**: Tightened search titles and opening leads on [Yu-Gi-Oh! Shadow Realm](/posts/yugioh-shadow-realm/), [Xbox 360 Blades Dashboard](/posts/xbox-360-blades-dashboard/), and [McDonald’s Fries Ingredients](/posts/why-mcdonalds-fries-taste-different-abroad/), and added primary archival citations and cross-links across recent features.
 - **New Video Feature**: Published [Why Are Thai Commercials So Sad (and Funny)?](/posts/why-are-thai-commercials-so-sad/), featuring direct links to *Que Sera Sera*, *Silence of Love*, *Unsung Hero*, and Phenomena’s *Chaindrite: Termite-Ator*, quotes from Thanonchai “Tor” Sornsriwichai’s 2011 *adobo Magazine* interview, and a mobile-friendly pacing comparison diagram.
