@@ -1,7 +1,7 @@
 ---
 title: "Ghost Stories Dub: Two Scripts on One Disc"
 date: 2026-12-27T11:00:00+08:00
-lastmod: 2026-12-27T11:45:00+08:00
+lastmod: 2026-12-27T12:12:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
@@ -21,7 +21,9 @@ That gap is what made **ADV Films’ 2005 English dub** one of the strangest loc
 
 If you have heard anything about *Ghost Stories* (*Gakkō no Kaidan*), you have probably heard the neat origin story: the anime flopped so badly in Japan that the studio practically gave the international rights away and told ADV Films to do whatever it took to sell the show.
 
-Picture Sunday night at 7:30 p.m. in Japan in late 2000. Dinner is still warm on the table, school starts again in the morning, and **Fuji TV** puts on a twenty-episode spooky adventure produced by **Studio Pierrot** and **Aniplex**, adapted from Tōru Tsunemitsu’s children’s folklore books. Across its October 2000 to March 2001 run—right before *One Piece* moved into that slot—a [Japanese anime broadcast archive](https://anime2.hamaken.site/ja/anime/17) logs ratings averaging **12.2%**, ranging between **10.6%** and **14.0%**.
+Picture a Sunday night in Japan in late 2000. Dinner is still warm on the table, school starts again in the morning, and at 7:30 p.m. **Fuji TV** puts on *Ghost Stories* (*Gakkō no Kaidan*).
+
+Produced by **Studio Pierrot** and **Aniplex** from Tōru Tsunemitsu’s folklore books, the twenty-episode series ran from October 2000 to March 2001—just before *One Piece* moved into that Sunday slot. According to a [Japanese anime broadcast archive](https://anime2.hamaken.site/ja/anime/17), its ratings averaged **12.2%**, sitting between **10.6%** and **14.0%**.
 
 Those public listings aren’t the original ratings-agency sheet, and a solid television share alone doesn’t prove every piece of merchandise flew off the shelf. Still, it is a far cry from an empty living room nobody cared to watch. Five years later, that comfortable Sunday-evening kids’ show simply arrived in a very different North American anime market.
 
@@ -55,6 +57,10 @@ In ADV’s English track, that very same helpful schoolyard moment turns into on
 That single beat explains why clips still travel so far. The drawings never wink at the camera. Momoko’s eyes stay earnest, Leo stands there like a kid in a normal after-school mystery, and the English script drops an early-2000s American punchline straight across the frame.
 
 ## Across the main cast
+
+![Ghost Stories key visual featuring Hajime, Satsuki holding her mother's diary, Momoko, Leo with his camera, and young Keiichirō cradling the black cat Amanojaku.](/images/ghost-stories-cast.jpg)
+
+*From left to right: Hajime, Satsuki (holding her mother’s ghost diary), Momoko, Leo, and Keiichirō cradling Amanojaku. Series key art (© Studio Pierrot / Aniplex), shown for editorial commentary.*
 
 Zoom out across the rest of the hallway and the same rewrite pattern repeats character by character:
 
