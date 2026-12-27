@@ -1,14 +1,14 @@
 ---
 title: "Ghost Stories Dub: Two Scripts on One Disc"
 date: 2026-12-27T11:00:00+08:00
-lastmod: 2026-12-27T12:12:00+08:00
+lastmod: 2026-12-27T15:18:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
 description: "Switch the audio track on the bilingual Ghost Stories disc and a sincere 2000 Fuji TV ghost show turns into ADV Films’ unruly 2005 comedy rewrite."
 image: "/images/ghost-stories-cover.jpg"
-alt: "Original editorial illustration of a dual-track disc menu comparing the calm Japanese mystery waveform and the lively 2005 English comedy waveform."
-credit: "Original editorial cover and Episode 1 comparison diagram for TinyBacklot. Monica Rial photo by Gage Skidmore via Wikimedia Commons (CC BY-SA 2.0, resized JPEG)."
+alt: "Retro editorial illustration of an empty wooden Japanese school hallway at dusk with a silver disc and a split slate-blue and terracotta ribbon on the floorboards."
+credit: "Original editorial cover illustration and Episode 1 comparison diagram for TinyBacklot. Key art © Studio Pierrot / Aniplex (commentary). Monica Rial photo by Gage Skidmore via Wikimedia Commons (CC BY-SA 2.0, resized JPEG)."
 ---
 
 Put the *Ghost Stories* Blu-ray into a player and the main menu offers a simple choice. Pick Japanese audio with English subtitles, and you sit down to a quiet, earnest children’s mystery about a grieving sister, her five-year-old brother, and the folklore ghosts haunting their old school.
@@ -94,4 +94,4 @@ Years of viral clips make it easy to forget that a sincere folklore anime sits u
 
 For two other English anime dubs where changing the words collided with the animation left on screen, see [what survived the 2000 dub of Sailor Moon S](/posts/sailor-moon-cousins/) and [what 4Kids actually changed in Yu-Gi-Oh!’s Shadow Realm](/posts/yugioh-shadow-realm/).
 
-*Editorial note on visuals: The cover graphic is an original TinyBacklot illustration representing a dual-track disc menu rather than a real Blu-ray screenshot or packaging photo. The inline portrait of Monica Rial is a resized Wikimedia Commons photograph licensed under CC BY-SA 2.0.*
+*Editorial note on visuals: The cover artwork is an original editorial illustration created for TinyBacklot rather than an anime frame or Blu-ray packaging photo. The series key visual is shown for commentary (© Studio Pierrot / Aniplex), and the inline portrait of Monica Rial is a resized Wikimedia Commons photograph licensed under CC BY-SA 2.0.*
