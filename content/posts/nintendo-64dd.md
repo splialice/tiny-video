@@ -1,7 +1,7 @@
 ---
 title: "Nintendo 64DD: The Zelda Disk That Wasn’t"
 date: 2026-12-28T09:50:00+08:00
-lastmod: 2026-12-28T10:20:00+08:00
+lastmod: 2026-12-28T10:28:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
@@ -41,7 +41,9 @@ Picture beating a huge game you already memorized—and then sliding a gray disk
 
 By the time the **64DD** actually launched in Japan on **December 11, 1999**, the main reason to buy it was already gone.
 
-*Ocarina of Time* had shipped on a regular cartridge a full year earlier, in November 1998. Nobody needed a second deck under the console just to play Hyrule.
+*Ocarina of Time* had shipped on a regular cartridge a full year earlier, in November 1998. As noted in [Source Gaming’s retrospective on *Zelda* 64DD](https://sourcegaming.info/2017/02/28/the-history-of-zelda-64dd/), Nintendo moved it off the disk format in March 1997 because the drive’s slow read speed struggled with Link’s roughly 500 animation patterns.
+
+Part of what outgrew the *Ura Zelda* expansion split off into its own side-story project—eventually becoming *Majora’s Mask*, which still relied on the **Expansion Pak** RAM upgrade originally meant for the 64DD. Nobody needed a second deck under the console anymore just to visit Hyrule.
 
 Worse, the 64DD arrived tied to **Randnet**, a dial-up online club. To browse messages, grab updates, or share drawings, you had to run a curly phone cord from the console straight to the wall. Updating a game literally meant tying up the family phone line until the dial-up tones stopped screeching.
 
