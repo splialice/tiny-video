@@ -6,6 +6,10 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.6 — 2026-12-28
+- **Japan Console Line, Ch. 1**: Published [Famicom to NES: Why Nintendo Built a Fake VCR](/posts/famicom-to-nes/) with question-led navigation, original Flow cover art and three-panel comic, and Evan-Amos hardware reference photos.
+- **About Page Refresh**: Updated [About TinyBacklot](/about/) to reflect the site’s focus on readable, story-first production “whys.”
+
 ## v0.4.5 — 2026-12-28
 - **New Games Feature**: Published [Nintendo 64DD: The Zelda Disk That Wasn’t](/posts/nintendo-64dd/) with an original amber-lit cover illustration, a three-panel editorial comic tracing the 1996–2002 delay, a clean horizontal timeline diagram, and Evan-Amos hardware reference photos.
 
