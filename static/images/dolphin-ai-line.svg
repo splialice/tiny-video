@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-label="Diagram comparing Dolphin Emulator's core console emulation boundary against the minor save-state fix in Pull Request 15094.">
+  <rect width="840" height="340" rx="16" fill="#FAF9F5" stroke="#DEDBD2" stroke-width="2"/>
+  <text x="420" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F2421">Where Dolphin Drew the Line in Release 2612</text>
+
+  <!-- Left box: Off-limits core emulation -->
+  <rect x="44" y="76" width="356" height="222" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="44" y="76" width="356" height="42" rx="14" fill="#334155"/>
+  <rect x="44" y="98" width="356" height="20" fill="#334155"/>
+  <text x="222" y="103" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.6" fill="#F8FAFC">CORE CONSOLE EMULATION · OFF-LIMITS</text>
+
+  <text x="70" y="156" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1E293B">GameCube / Wii hardware behavior</text>
+  <text x="70" y="190" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14.5" fill="#475569">• No AI-agent changes allowed</text>
+  <text x="70" y="218" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14.5" fill="#475569">• Human-written &amp; legally sensitive</text>
+  <text x="70" y="256" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#334155">Status: Untouched by PR #15094</text>
+
+  <!-- Right box: Minor UI/save-state fix -->
+  <rect x="440" y="76" width="356" height="222" rx="14" fill="#FFFFFF" stroke="#C2593A" stroke-width="2"/>
+  <rect x="440" y="76" width="356" height="42" rx="14" fill="#C2593A"/>
+  <rect x="440" y="98" width="356" height="20" fill="#C2593A"/>
+  <text x="618" y="103" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.6" fill="#FFFFFF">PR #15094 · SAVE-STATE BUG FIX</text>
+
+  <text x="466" y="156" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1E293B">“Load State Last N” menu helper</text>
+  <text x="466" y="190" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14.5" fill="#475569">• AI agent referenced on GitHub</text>
+  <text x="466" y="218" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14.5" fill="#475569">• Human contributor owned &amp; tested it</text>
+  <text x="466" y="256" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#9A3F25">Status: Merged into Dec 25 Release 2612</text>
+</svg>

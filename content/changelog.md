@@ -6,6 +6,10 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.7 — 2026-12-28
+- **Feed-Radar Feature (`Games`)**: Published [Dolphin 2612: One Small AI Fix, Big Backlash](/posts/dolphin-emulator-ai-pr-2612/) citing primary [GitHub PR #15094](https://github.com/dolphin-emu/dolphin/pull/15094), [Dolphin’s official Bluesky account](https://bsky.app/profile/dolphin-emu.org), and *Time Extension*, paired with an original Flow cover illustration and boundary diagram.
+- **RSS 2.0 Upgrade**: Added a custom [RSS template](/index.xml) that filters strictly to article posts, restores the real magazine description, and attaches `<category>`, `<enclosure>`, and `<media:content>` cover images automatically.
+
 ## v0.4.6 — 2026-12-28
 - **Japan Console Line, Ch. 1**: Published [Famicom to NES: Why Nintendo Built a Fake VCR](/posts/famicom-to-nes/) with question-led navigation, original Flow cover art and three-panel comic, and Evan-Amos hardware reference photos.
 - **About Page Refresh**: Updated [About TinyBacklot](/about/) to reflect the site’s focus on readable, story-first production “whys.”
