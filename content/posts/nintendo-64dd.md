@@ -1,7 +1,7 @@
 ---
 title: "Nintendo 64DD: The Zelda Disk That Wasn’t"
 date: 2026-12-28T09:50:00+08:00
-lastmod: 2026-12-28T10:15:00+08:00
+lastmod: 2026-12-28T10:20:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
@@ -11,11 +11,9 @@ alt: "Warm retro editorial illustration of a Nintendo 64 console lifted slightly
 credit: "Original editorial cover illustration, three-panel comic, and timeline diagram for TinyBacklot. Hardware reference photographs by Evan-Amos via Wikimedia Commons: attached and bare 64DD units (CC BY-SA 3.0), disk bottom (Public Domain)."
 ---
 
-Today, when a game gets a big expansion or a fresh batch of dungeons, it downloads quietly while you go pour a glass of water.
+Today, when a game gets a big expansion or a fresh batch of dungeons, it downloads quietly while you pour a glass of water. In 1996, a Nintendo 64 cartridge couldn’t grow a single room after leaving the factory.
 
-In 1996, a Nintendo 64 cartridge couldn’t do that. Once it left the factory, it was sealed shut forever.
-
-So Nintendo built an entire extra box underneath the console. The **Nintendo 64DD** was its attempt to invent downloadable expansions before home Wi-Fi existed.
+So Nintendo built a second box underneath the console. The **Nintendo 64DD** was its attempt to ship downloadable expansions before home Wi-Fi existed.
 
 ![A Nintendo 64 console mounted on top of the black Nintendo 64DD magnetic disk drive peripheral.](/images/n64dd-attached.jpg)
 
@@ -23,11 +21,7 @@ So Nintendo built an entire extra box underneath the console. The **Nintendo 64D
 
 ## A sketchbook clipped under a book
 
-Think of the difference between a **printed book** and a **sketchbook**.
-
-A normal N64 cartridge was a printed book: fast and reliable, yet locked forever.
-
-The **64DD disk** was supposed to be a blank sketchbook clipped underneath it—a writable magnetic disk where the console could permanently save what *you* added: custom levels, painted characters, new buildings, and extra rooms.
+Think of a **printed book** paired with a **sketchbook**. The cartridge held the finished game; the **64DD disk** clipped underneath it as a writable magnetic notebook—saving custom levels, painted characters, new buildings, and extra rooms directly onto the disk.
 
 ![Bare Nintendo 64DD magnetic disk drive photographed with its top connector port exposed.](/images/n64dd-bare.jpg)
 
@@ -57,7 +51,15 @@ Worse, the 64DD arrived tied to **Randnet**, a dial-up online club. To browse me
 
 *From left to right: the 1996 magazine teaser, playing the cartridge while the dial-up drive waits on the floor, and the remix idea arriving years later on a GameCube mini-disc.*
 
-The whole run ended quietly. Only **ten official software titles** ever shipped for the 64DD, as cataloged by preservation hubs like [64DD.org](https://64dd.org/). The *Ura Zelda* expansion disk never appeared on store shelves for it.
+The whole run stayed tiny—and surprisingly hard to buy. Rather than stocking regular toy stores, Nintendo distributed the drive in Japan through a **12-month Randnet mail-order subscription** (according to [64DD.org](https://64dd.org/) and contemporary *IGN* reporting): **¥2,500 a month** if you already owned an N64, or **¥3,300 a month** with a bundled Clear Black console.
+
+Only **ten official software titles** ever shipped for it, yet a few showed exactly what the writable disk was meant to do:
+
+- ***F-Zero X Expansion Kit*** clipped directly onto the cartridge game to add a full custom track and vehicle editor.
+- ***Doshin the Giant*** and ***SimCity 64*** let you reshape islands and cities that stayed permanently saved on disk.
+- The ***Mario Artist*** suite turned the living room TV into a paint, animation, and 3D character studio.
+
+The *Ura Zelda* expansion disk never appeared on shelves for it.
 
 Years later, those remixed dungeons finally showed up on a completely different console: ***The Legend of Zelda: Ocarina of Time Master Quest*** on the Nintendo GameCube (2002–2003). The second box under the N64 wasn’t needed anymore—just one small mini-disc dropped under a lid on top.
 
