@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="880" height="270" role="img" aria-label="Timeline showing why the Nintendo 64DD arrived too late: 1996 Zelda teaser, 1998 Ocarina of Time cartridge release, 1999 64DD and Randnet launch, and 2002 GameCube Master Quest.">
+  <rect width="880" height="270" rx="16" fill="#FAF9F5" stroke="#DEDBD2" stroke-width="2"/>
+  <text x="440" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F2421">Why the 64DD Missed Its Own Party</text>
+
+  <!-- Main horizontal rail -->
+  <line x1="90" y1="108" x2="790" y2="108" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Node 1: Oct 1996 -->
+  <circle cx="120" cy="108" r="14" fill="#334155"/>
+  <circle cx="120" cy="108" r="5" fill="#FAF9F5"/>
+  <text x="120" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#334155">OCT 1996</text>
+  <rect x="34" y="138" width="172" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="120" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">The Promise</text>
+  <text x="120" y="191" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Nintendo Power teases</text>
+  <text x="120" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">a “top secret” Zelda</text>
+  <text x="120" y="229" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">for the disk drive.</text>
+
+  <!-- Node 2: Nov 1998 -->
+  <circle cx="333" cy="108" r="14" fill="#C2593A"/>
+  <circle cx="333" cy="108" r="5" fill="#FAF9F5"/>
+  <text x="333" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#C2593A">NOV 1998</text>
+  <rect x="247" y="138" width="172" height="104" rx="10" fill="#FFFFFF" stroke="#E2B4A4" stroke-width="1.8"/>
+  <text x="333" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#9A3F25">Already Out</text>
+  <text x="333" y="191" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Ocarina of Time ships</text>
+  <text x="333" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">alone on cartridge—</text>
+  <text x="333" y="229" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">no drive required.</text>
+
+  <!-- Node 3: Dec 1999 -->
+  <circle cx="546" cy="108" r="14" fill="#64748B"/>
+  <circle cx="546" cy="108" r="5" fill="#FAF9F5"/>
+  <text x="546" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#475569">DEC 1999</text>
+  <rect x="460" y="138" width="172" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="546" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">Too Late</text>
+  <text x="546" y="191" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">64DD + Randnet dial-up</text>
+  <text x="546" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">hits Japan only.</text>
+  <text x="546" y="229" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Just 10 titles total.</text>
+
+  <!-- Node 4: 2002 -->
+  <circle cx="759" cy="108" r="14" fill="#334155"/>
+  <circle cx="759" cy="108" r="5" fill="#FAF9F5"/>
+  <text x="759" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#334155">2002–2003</text>
+  <rect x="673" y="138" width="172" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="759" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">Next Console</text>
+  <text x="759" y="191" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Remixed dungeons</text>
+  <text x="759" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">finally arrive on</text>
+  <text x="759" y="229" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">GameCube mini-disc.</text>
+</svg>

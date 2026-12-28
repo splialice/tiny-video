@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.5 — 2026-12-28
+- **New Games Feature**: Published [Nintendo 64DD: The Zelda Disk That Wasn’t](/posts/nintendo-64dd/) with an original amber-lit cover illustration, a three-panel editorial comic tracing the 1996–2002 delay, a clean horizontal timeline diagram, and Evan-Amos hardware reference photos.
+
 ## v0.4.4 — 2026-12-27
 - **New Anime Feature**: Published [Ghost Stories Dub: Two Scripts on One Disc](/posts/ghost-stories-dub/) with an original dual-track cover illustration, Episode 1 hat-scene comparison diagram, side-by-side recollections from Monica Rial and Steven Foster, and CC BY-SA 2.0 cast photography.
 
