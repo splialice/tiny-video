@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.8 — 2026-12-29
+- **Feed-Radar Feature (`Products`)**: Published [Japan’s Reverse ID Check for Pokémon Cards (2026)](/posts/japan-pokemon-cards-reverse-id/) with an original Flow Christmas Eve cover illustration, four-step anti-scalper escalation diagram, FY2026 *Kanpo* sales and PSA counterfeit figures, and live cross-links to *Japan-Only PS5* and *Pokémon Jelly Donuts*.
+
 ## v0.4.7 — 2026-12-28
 - **Feed-Radar Feature (`Games`)**: Published [Dolphin 2612: One Small AI Fix, Big Backlash](/posts/dolphin-emulator-ai-pr-2612/) citing primary [GitHub PR #15094](https://github.com/dolphin-emu/dolphin/pull/15094), [Dolphin’s official Bluesky account](https://bsky.app/profile/dolphin-emu.org), and *Time Extension*, paired with an original Flow cover illustration and boundary diagram.
 - **RSS 2.0 Upgrade**: Added a custom [RSS template](/index.xml) that filters strictly to article posts, restores the real magazine description, and attaches `<category>`, `<enclosure>`, and `<media:content>` cover images automatically.
