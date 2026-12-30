@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="840" height="270" role="img" aria-label="Timeline of The Legend of Xanadu II English fan translation from its 1995 Japanese release to the December 2026 patches.">
+  <rect width="840" height="270" rx="16" fill="#FAF9F5" stroke="#DEDBD2" stroke-width="2"/>
+  <text x="420" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F2421">31 Years From Japanese Disc to English Patch</text>
+
+  <!-- Main horizontal line -->
+  <line x1="88" y1="126" x2="752" y2="126" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Node 1: 1995 -->
+  <circle cx="88" cy="126" r="10" fill="#334155"/>
+  <text x="88" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">1995</text>
+  <text x="88" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#334155">Japan release</text>
+  <text x="88" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">PC Engine CD</text>
+  <text x="88" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">(No US port)</text>
+
+  <!-- Node 2: 2011 -->
+  <circle cx="254" cy="126" r="10" fill="#334155"/>
+  <text x="254" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">2011</text>
+  <text x="254" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#334155">First attempt</text>
+  <text x="254" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Innes starts;</text>
+  <text x="254" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">stalls on import</text>
+
+  <!-- Node 3: 2015 -->
+  <circle cx="420" cy="126" r="10" fill="#334155"/>
+  <text x="420" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">2015</text>
+  <text x="420" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#334155">Re-engineering</text>
+  <text x="420" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Brandwood builds</text>
+  <text x="420" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">custom tools</text>
+
+  <!-- Node 4: Oct 2026 -->
+  <circle cx="586" cy="126" r="10" fill="#C2593A"/>
+  <text x="586" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#9A3F25">Oct 2026</text>
+  <text x="586" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#9A3F25">Game 1 ships</text>
+  <text x="586" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Xanadu I English</text>
+  <text x="586" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">patch v1.0</text>
+
+  <!-- Node 5: Dec 2026 -->
+  <circle cx="752" cy="126" r="12" fill="#C2593A" stroke="#FAF9F5" stroke-width="2.5"/>
+  <text x="752" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#9A3F25">Dec 25–26</text>
+  <text x="752" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#9A3F25">Xanadu II v1.0/1.1</text>
+  <text x="752" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">No AI text or code;</text>
+  <text x="752" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">.cue typo fixed</text>
+
+  <text x="420" y="242" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" fill="#64748B">Sources: Official GitLab repo, Translation Credits wiki, Broken Joysticks &amp; Read Only Memo</text>
+</svg>

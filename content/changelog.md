@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.4.9 — 2026-12-30
+- **Feed-Radar Feature (`Games`)**: Published [The Legend of Xanadu II: 31 Years, Zero AI](/posts/legend-of-xanadu-ii-english-patch/) citing the project’s official [GitLab repository](https://gitlab.com/legend-of-xanadu-translation/legend-of-xanadu2-english), `history.txt`, Translation Credits wiki, *Read Only Memo*, *Noisy Pixel*, and *Broken Joysticks*, paired with a warm 1995-desk cover illustration and 31-year timeline diagram.
+
 ## v0.4.8 — 2026-12-29
 - **Feed-Radar Feature (`Products`)**: Published [Japan’s Reverse ID Check for Pokémon Cards (2026)](/posts/japan-pokemon-cards-reverse-id/) with an original Flow Christmas Eve cover illustration, four-step anti-scalper escalation diagram, FY2026 *Kanpo* sales and PSA counterfeit figures, and live cross-links to *Japan-Only PS5* and *Pokémon Jelly Donuts*.
 
