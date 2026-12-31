@@ -1,14 +1,14 @@
 ---
 title: "Xbox 360 Blades Dashboard: Four Tabs or Five?"
 date: 2026-12-17T16:05:00+08:00
-lastmod: 2026-12-26T20:30:00+08:00
+lastmod: 2026-12-31T10:56:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
-description: "The 2005 launch screen had four blades; a Spring 2007 update gave Marketplace its own tab. Here is how to date an Xbox 360 screenshot before NXE arrived."
-image: "/images/xbox360-blades-cover.svg"
-alt: "Illustration of the 2005 launch Xbox 360 Blades dashboard with four curved tabs: Xbox Live, Games, Media, and System."
-credit: "Editorial illustrations for TinyBacklot. Dashboard timeline verified against official Microsoft announcements (2005–2011)."
+description: "Four curved tabs mean 2005 launch firmware; five mean Spring 2007 or later. Spot the exact difference on any Xbox 360 Blades screenshot before NXE arrived."
+image: "/images/xbox360-blades-cover.jpg"
+alt: "Warm retro editorial illustration of a 2005 living room with a white wireless controller on a wooden coffee table facing a widescreen TV showing four curved colored ribbon tabs and a translucent fifth tab peeking from the right edge."
+credit: "Original editorial cover illustration and UI comparison diagrams for TinyBacklot. Dashboard timeline verified against official Microsoft announcements (2005–2011)."
 ---
 
 Count the tabs on the **Xbox 360 Blades dashboard**. Four puts you in the 2005 launch layout; a fifth marked **Marketplace** puts you on the other side of the Spring 2007 update.
@@ -19,10 +19,10 @@ When the Xbox 360 launched in North America on [November 22, 2005](https://news.
 
 The 2005 launch Blades interface grouped the console into four color-coded vertical tabs:
 
-* **Xbox Live**
-* **Games**
-* **Media**
-* **System**
+* **Xbox Live (Orange)** — friends, messages, and voice chat.
+* **Games (Green)** — the disc launcher, demos, achievements, and Arcade titles.
+* **Media (Blue)** — music, pictures, and video playback.
+* **System (Purple)** — console settings, storage, network setup, and family controls.
 
 Xbox Live Marketplace existed as a service from the beginning, tucked inside the menu rather than occupying its own full-width tab. Flicking left and right snapped each curved blade into place with a sharp *whoosh*, putting the disc launcher, friends, and system settings right on the surface.
 
@@ -45,6 +45,20 @@ NXE traded the side-to-side curved tabs for stacked rows of horizontal 3D tiles 
 * **Video & streaming:** US subscribers gained integrated Netflix streaming alongside the expanded video marketplace.
 
 Three years later, in [December 2011](https://news.xbox.com/en-us/2011/11/22/xbox-360-dashboard-update-coming-december-6th/), Microsoft redesigned the dashboard again with flat, Metro-style tiles.
+
+## How did the Blades era roll out worldwide?
+
+The four-tab Blades screen was the first thing players saw during Microsoft’s three-week global launch across late 2005:
+
+* **North America:** November 22, 2005
+* **Europe:** December 2, 2005
+* **Japan:** December 10, 2005
+
+Because consoles launched across regions within days of each other, early Japanese and European units shared the same four-tab layout—though store items inside Marketplace still varied by region, much like modern consoles such as [Sony’s Japan-only PS5](/posts/japan-only-ps5/).
+
+The Blades era also overlapped with the console’s most infamous hardware crisis. In **July 2007**—just two months after the fifth Marketplace blade arrived—Microsoft extended its warranty to three years for the **Red Ring of Death** overheating failure, a move that pushed early consoles back through repair centers while Blades was still on screen.
+
+And the fifth blade outlived the interface that introduced it: Microsoft retired the Xbox 360 Store and **Marketplace** for good on **July 29, 2024**, nearly nineteen years after launch (previously purchased games remain re-downloadable).
 
 ## Can a photo date the console?
 

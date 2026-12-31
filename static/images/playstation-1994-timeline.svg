@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="840" height="270" role="img" aria-label="Timeline of how the cancelled Nintendo-Sony CD-ROM add-on became the Sony PlayStation between 1990 and 1995.">
+  <rect width="840" height="270" rx="16" fill="#FAF9F5" stroke="#DEDBD2" stroke-width="2"/>
+  <text x="420" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F2421">From Broken Add-On Deal to Standalone Console</text>
+
+  <!-- Main horizontal line -->
+  <line x1="88" y1="126" x2="752" y2="126" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Node 1: 1990 -->
+  <circle cx="88" cy="126" r="10" fill="#334155"/>
+  <text x="88" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">1990</text>
+  <text x="88" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#334155">Super Famicom</text>
+  <text x="88" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Uses Kutaragi’s</text>
+  <text x="88" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Sony sound chip</text>
+
+  <!-- Node 2: June 1991 -->
+  <circle cx="254" cy="126" r="10" fill="#C2593A"/>
+  <text x="254" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#9A3F25">June 1991</text>
+  <text x="254" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#9A3F25">CES split</text>
+  <text x="254" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Nintendo pivots</text>
+  <text x="254" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">to Philips CD-i</text>
+
+  <!-- Node 3: Mid-1992 -->
+  <circle cx="420" cy="126" r="10" fill="#334155"/>
+  <text x="420" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">Mid-1992</text>
+  <text x="420" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#334155">Green light</text>
+  <text x="420" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Ohga backs 3D</text>
+  <text x="420" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Sony console</text>
+
+  <!-- Node 4: Dec 3, 1994 -->
+  <circle cx="586" cy="126" r="12" fill="#C2593A" stroke="#FAF9F5" stroke-width="2.5"/>
+  <text x="586" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#9A3F25">Dec 3, 1994</text>
+  <text x="586" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#9A3F25">Japan launch</text>
+  <text x="586" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">PlayStation</text>
+  <text x="586" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">¥39,800</text>
+
+  <!-- Node 5: Sept 9, 1995 -->
+  <circle cx="752" cy="126" r="10" fill="#334155"/>
+  <text x="752" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1E293B">Sept 9, 1995</text>
+  <text x="752" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#334155">US launch</text>
+  <text x="752" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">$299 (after</text>
+  <text x="752" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" fill="#475569">Sega’s $399)</text>
+
+  <text x="420" y="242" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" fill="#64748B">Sources: Sony Corporate History (Ch. 2-09), Wikipedia &amp; E3 1995 archives</text>
+</svg>

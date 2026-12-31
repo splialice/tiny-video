@@ -6,6 +6,10 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.5.0 — 2026-12-31
+- **Japan Console Line, Ch. 4 (`Games`)**: Published [PlayStation (1994): The Split That Made a Rival](/posts/playstation-1994/) tracing the path from Sony’s SPC700 sound chip and the June 1991 CES split to the December 3, 1994 launch and E3 1995’s `$299` speech, with an original Tokyo drafting-table cover illustration, timeline diagram, Evan-Amos hardware photo, and cross-links across the Japan Console Line.
+- **CTR & Cover Upgrade (`Products`)**: Upgraded [Xbox 360 Blades Dashboard](/posts/xbox-360-blades-dashboard/) from an SVG cover to a warm 2005 living-room editorial illustration (`≤145 KB` progressive JPEG) and tightened its search description.
+
 ## v0.4.9 — 2026-12-30
 - **Feed-Radar Feature (`Games`)**: Published [The Legend of Xanadu II: 31 Years, Zero AI](/posts/legend-of-xanadu-ii-english-patch/) citing the project’s official [GitLab repository](https://gitlab.com/legend-of-xanadu-translation/legend-of-xanadu2-english), `history.txt`, Translation Credits wiki, *Read Only Memo*, *Noisy Pixel*, and *Broken Joysticks*, paired with a warm 1995-desk cover illustration and 31-year timeline diagram.
 
