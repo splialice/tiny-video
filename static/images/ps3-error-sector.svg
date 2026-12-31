@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" role="img" aria-label="Diagram comparing how a stock PS3 rejects a disc missing a single authentication-key byte with Error 80010514 while a PC or modified PS3 can still read the game files.">
+  <rect width="840" height="320" rx="16" fill="#FAF9F5" stroke="#DEDBD2" stroke-width="2"/>
+  <text x="420" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F2421">One Missing Byte Can Lock Out a Whole Disc</text>
+
+  <!-- Left box: Stock PS3 -->
+  <rect x="44" y="74" width="356" height="196" rx="14" fill="#FFFFFF" stroke="#C2593A" stroke-width="2"/>
+  <rect x="44" y="74" width="356" height="40" rx="14" fill="#C2593A"/>
+  <rect x="44" y="96" width="356" height="18" fill="#C2593A"/>
+  <text x="222" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">STOCK PS3 HARDWARE</text>
+  <text x="68" y="148" font-family="Georgia, serif" font-size="16.5" font-weight="700" fill="#1E293B">1. Checks hidden key sector first</text>
+  <text x="68" y="180" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" fill="#475569">• Mirror-clean game surface still intact</text>
+  <text x="68" y="206" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" fill="#475569">• Fails handshake if 1 byte goes bad</text>
+  <text x="68" y="240" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#9A3F25">Result: Halts with Error 80010514</text>
+
+  <!-- Right box: PC / Modified PS3 -->
+  <rect x="440" y="74" width="356" height="196" rx="14" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <rect x="440" y="74" width="356" height="40" rx="14" fill="#334155"/>
+  <rect x="440" y="96" width="356" height="18" fill="#334155"/>
+  <text x="618" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.5" fill="#F8FAFC">PC DRIVE / MODIFIED CONSOLE</text>
+  <text x="464" y="148" font-family="Georgia, serif" font-size="16.5" font-weight="700" fill="#1E293B">2. Reads the main game data</text>
+  <text x="464" y="180" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" fill="#475569">• Data files often remain readable</text>
+  <text x="464" y="206" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" fill="#475569">• Stock security gate is bypassed</text>
+  <text x="464" y="240" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#334155">Clue: Game itself may still be intact</text>
+
+  <text x="420" y="298" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" fill="#64748B">Theory popularized by collector Simon Kostin (Dec 2026). Sony has not officially confirmed a cause.</text>
+</svg>
