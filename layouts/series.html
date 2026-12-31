@@ -1,0 +1,156 @@
+{{ define "main" }}
+<style>
+  .shelf-wrap { max-width: 980px; margin: 0 auto; padding: 0 0 2.5rem; }
+  .shelf-hero { margin: 0.4rem 0 2.2rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border, #dedbd2); }
+  .shelf-kicker { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #c2593a; margin-bottom: 0.45rem; }
+  .shelf-hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.15; margin: 0 0 0.7rem; }
+  .shelf-hero p { max-width: 62ch; margin: 0; font-size: 1.05rem; opacity: 0.86; line-height: 1.6; }
+
+  .shelf-section { margin: 2.6rem 0; }
+  .shelf-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem 1rem; margin-bottom: 1.1rem; padding-bottom: 0.55rem; border-bottom: 2px solid var(--border, #dedbd2); }
+  .shelf-head h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.55rem; margin: 0; }
+  .shelf-badge { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; color: #c2593a; background: rgba(194, 89, 58, 0.09); border: 1px solid rgba(194, 89, 58, 0.28); padding: 0.22rem 0.6rem; border-radius: 999px; white-space: nowrap; }
+
+  /* Japan Console Line: Book-chapter grid */
+  .chapter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 1.1rem; }
+  .chapter-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; border: 1px solid var(--border, #dedbd2); border-left: 4px solid #c2593a; border-radius: 8px; overflow: hidden; background: var(--entry, #fffdf9); transition: transform 0.16s ease, box-shadow 0.16s ease; }
+  .chapter-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); }
+  .chapter-thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #262320; }
+  .chapter-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .chapter-num { position: absolute; top: 8px; left: 8px; font-family: Georgia, serif; font-size: 0.78rem; font-weight: 700; color: #fff; background: rgba(24, 24, 24, 0.84); padding: 0.16rem 0.48rem; border-radius: 4px; letter-spacing: 0.04em; }
+  .chapter-body { padding: 0.75rem 0.85rem 0.9rem; display: flex; flex-direction: column; gap: 0.25rem; flex: 1; }
+  .chapter-year { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #c2593a; }
+  .chapter-title { font-family: Georgia, "Times New Roman", serif; font-size: 0.98rem; line-height: 1.32; font-weight: 700; margin: 0; }
+  .chapter-card.is-soon { border-left-color: #94a3b8; border-style: dashed; border-left-style: solid; opacity: 0.78; cursor: default; }
+  .chapter-card.is-soon:hover { transform: none; box-shadow: none; }
+  .chapter-soon-art { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: repeating-linear-gradient(-45deg, rgba(148,163,184,0.12), rgba(148,163,184,0.12) 8px, transparent 8px, transparent 16px); color: #64748b; font-family: Georgia, serif; font-size: 0.92rem; font-style: italic; }
+
+  /* Other editorial booklets */
+  .booklet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
+  .booklet { border: 1px solid var(--border, #dedbd2); border-radius: 10px; overflow: hidden; background: var(--entry, #fffdf9); display: flex; flex-direction: column; }
+  .booklet-cover { display: grid; grid-template-columns: 112px 1fr; gap: 0.95rem; padding: 0.95rem; align-items: center; border-bottom: 1px solid var(--border, #dedbd2); background: rgba(194, 89, 58, 0.035); }
+  .booklet-cover img { width: 112px; height: 70px; object-fit: cover; border-radius: 6px; display: block; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12); }
+  .booklet-cover h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; margin: 0 0 0.25rem; line-height: 1.25; }
+  .booklet-cover p { margin: 0; font-size: 0.84rem; opacity: 0.78; line-height: 1.4; }
+  .booklet-list { list-style: none; margin: 0; padding: 0.75rem 0.95rem 0.9rem; display: flex; flex-direction: column; gap: 0.45rem; }
+  .booklet-list li a { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: inherit; font-size: 0.92rem; line-height: 1.35; padding: 0.2rem 0; border-bottom: 1px dashed rgba(128,128,128,0.22); }
+  .booklet-list li:last-child a { border-bottom: none; }
+  .booklet-list li a:hover { color: #c2593a; }
+  .mini-thumb { width: 42px; height: 26px; object-fit: cover; border-radius: 3px; flex-shrink: 0; background: #262320; }
+  [data-theme="dark"] .chapter-card,
+  [data-theme="dark"] .booklet { background: var(--entry, #1d1e20); }
+</style>
+
+<div class="shelf-wrap">
+  <header class="shelf-hero">
+    <span class="shelf-kicker">TinyBacklot · Reading Room</span>
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Description }}</p>
+  </header>
+
+  <section class="shelf-section">
+    <div class="shelf-head">
+      <h2>Japan Console Line (1983–2026)</h2>
+      <span class="shelf-badge">7 / 8 chapters live</span>
+    </div>
+    <div class="chapter-grid">
+      <a class="chapter-card" href="/posts/famicom-to-nes/">
+        <div class="chapter-thumb"><img src="/images/nes-cover.jpg" alt="Famicom to NES cover"><span class="chapter-num">CH 01</span></div>
+        <div class="chapter-body"><span class="chapter-year">1983–1985</span><p class="chapter-title">Famicom to NES: Why Nintendo Built a Fake VCR</p></div>
+      </a>
+      <a class="chapter-card" href="/posts/sega-genesis-vs-mega-drive/">
+        <div class="chapter-thumb"><img src="/images/sega-genesis-cover.jpg" alt="Sega Genesis vs Mega Drive cover"><span class="chapter-num">CH 02</span></div>
+        <div class="chapter-body"><span class="chapter-year">1988–1989</span><p class="chapter-title">Sega Genesis vs Mega Drive: The Cyclone Story</p></div>
+      </a>
+      <a class="chapter-card" href="/posts/super-famicom-world-tour/">
+        <div class="chapter-thumb"><img src="/images/snes-world-cover.jpg" alt="Super Famicom World Tour cover"><span class="chapter-num">CH 03</span></div>
+        <div class="chapter-body"><span class="chapter-year">1990</span><p class="chapter-title">Super Famicom vs SNES and Korea’s Super Comboy</p></div>
+      </a>
+      <a class="chapter-card" href="/posts/playstation-1994/">
+        <div class="chapter-thumb"><img src="/images/playstation-1994-cover.jpg" alt="PlayStation 1994 cover"><span class="chapter-num">CH 04</span></div>
+        <div class="chapter-body"><span class="chapter-year">1994–1995</span><p class="chapter-title">PlayStation (1994): The Split That Made a Rival</p></div>
+      </a>
+      <a class="chapter-card" href="/posts/christmas-nights-into-dreams/">
+        <div class="chapter-thumb"><img src="/images/christmas-nights-cover.jpg" alt="Christmas NiGHTS cover"><span class="chapter-num">CH 05</span></div>
+        <div class="chapter-body"><span class="chapter-year">1996</span><p class="chapter-title">Christmas NiGHTS: The Free Disc That Read the Calendar</p></div>
+      </a>
+      <a class="chapter-card" href="/posts/nintendo-64dd/">
+        <div class="chapter-thumb"><img src="/images/n64dd-cover.jpg" alt="Nintendo 64DD cover"><span class="chapter-num">CH 06</span></div>
+        <div class="chapter-body"><span class="chapter-year">1999</span><p class="chapter-title">Nintendo 64DD: The Zelda Disk That Wasn’t</p></div>
+      </a>
+      <div class="chapter-card is-soon" aria-label="Chapter 07 Dreamcast coming soon">
+        <div class="chapter-thumb"><div class="chapter-soon-art">Next chapter</div><span class="chapter-num">CH 07</span></div>
+        <div class="chapter-body"><span class="chapter-year">1998–2001</span><p class="chapter-title">Dreamcast: Built-in Modem &amp; Sega’s Exit (Coming soon)</p></div>
+      </div>
+      <a class="chapter-card" href="/posts/japan-only-ps5/">
+        <div class="chapter-thumb"><img src="/images/ps5-jp-cover.jpg" alt="Japan-Only PS5 cover"><span class="chapter-num">CH 08</span></div>
+        <div class="chapter-body"><span class="chapter-year">2025–2026</span><p class="chapter-title">Japan-Only PS5: What ¥55,000 Actually Buys</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="shelf-section">
+    <div class="shelf-head">
+      <h2>Curated Booklets</h2>
+      <span class="shelf-badge">4 reading arcs</span>
+    </div>
+    <div class="booklet-grid">
+      <div class="booklet">
+        <div class="booklet-cover">
+          <img src="/images/ps3-disc-error-cover.jpg" alt="Preservation, AI, and Physical Media">
+          <div><h3>2026: AI &amp; Preservation</h3><p>Where human craft, aging discs, and AI rules collide.</p></div>
+        </div>
+        <ul class="booklet-list">
+          <li><a href="/posts/ps3-pre-2010-disc-error-80010514/"><img class="mini-thumb" src="/images/ps3-disc-error-cover.jpg" alt=""><span>PS3 Error 80010514: Why Clean Discs Won’t Boot</span></a></li>
+          <li><a href="/posts/legend-of-xanadu-ii-english-patch/"><img class="mini-thumb" src="/images/xanadu-ii-cover.jpg" alt=""><span>The Legend of Xanadu II: 31 Years, Zero AI</span></a></li>
+          <li><a href="/posts/dolphin-emulator-ai-pr-2612/"><img class="mini-thumb" src="/images/dolphin-cover.jpg" alt=""><span>Dolphin 2612: One Small AI Fix, Big Backlash</span></a></li>
+          <li><a href="/posts/itch-io-open-door/"><img class="mini-thumb" src="/images/itch-cover.jpg" alt=""><span>itch.io: From Flappy Jam to the 2026 AI Upload Flood</span></a></li>
+        </ul>
+      </div>
+
+      <div class="booklet">
+        <div class="booklet-cover">
+          <img src="/images/yugioh-cover.jpg" alt="Localization and Censorship">
+          <div><h3>Localization &amp; Censorship</h3><p>The edits, dubs, and rewrites that traveled overseas.</p></div>
+        </div>
+        <ul class="booklet-list">
+          <li><a href="/posts/yugioh-shadow-realm/"><img class="mini-thumb" src="/images/yugioh-cover.jpg" alt=""><span>Yu-Gi-Oh! Shadow Realm: What 4Kids Changed</span></a></li>
+          <li><a href="/posts/pokemon-jelly-donuts/"><img class="mini-thumb" src="/images/pokemon-jelly-donuts-cover.jpg" alt=""><span>Pokémon Jelly Donuts: Why Onigiri Became Pastries</span></a></li>
+          <li><a href="/posts/sailor-moon-cousins/"><img class="mini-thumb" src="/images/sailor-moon-cover.jpg" alt=""><span>Sailor Moon Cousins: What Survived the 2000 Dub</span></a></li>
+          <li><a href="/posts/ghost-stories-dub/"><img class="mini-thumb" src="/images/ghost-stories-cover.jpg" alt=""><span>Ghost Stories Dub: Two Scripts on One Disc</span></a></li>
+          <li><a href="/posts/half-life-german-robots/"><img class="mini-thumb" src="/images/halflife-cover.jpg" alt=""><span>Half-Life German Robots: Replacing Soldiers With Oil</span></a></li>
+          <li><a href="/posts/warriors-of-the-wind/"><img class="mini-thumb" src="/images/warriors-cover.jpg" alt=""><span>Warriors of the Wind: What Remains of the 1985 Cut</span></a></li>
+          <li><a href="/posts/dragon-power-sandwiches/"><img class="mini-thumb" src="/images/dragonpower-cover.svg" alt=""><span>Dragon Power Sandwiches: Early NES Localization</span></a></li>
+          <li><a href="/posts/all-your-base-are-belong-to-us/"><img class="mini-thumb" src="/images/ayb-cover.svg" alt=""><span>All Your Base Are Belong to Us: Where It Came From</span></a></li>
+        </ul>
+      </div>
+
+      <div class="booklet">
+        <div class="booklet-cover">
+          <img src="/images/xbox360-blades-cover.jpg" alt="Hardware, Retail and Products">
+          <div><h3>Hardware, Retail &amp; Food</h3><p>Interfaces, store lotteries, candy names, and recipes.</p></div>
+        </div>
+        <ul class="booklet-list">
+          <li><a href="/posts/xbox-360-blades-dashboard/"><img class="mini-thumb" src="/images/xbox360-blades-cover.jpg" alt=""><span>Xbox 360 Blades Dashboard: Four Tabs or Five?</span></a></li>
+          <li><a href="/posts/japan-pokemon-cards-reverse-id/"><img class="mini-thumb" src="/images/pokemon-card-cover.jpg" alt=""><span>Japan’s Reverse ID Check for Pokémon Cards (2026)</span></a></li>
+          <li><a href="/posts/why-mcdonalds-fries-taste-different-abroad/"><img class="mini-thumb" src="/images/mcdonalds-fries-cover.jpg" alt=""><span>McDonald’s Fries Ingredients: US, UK and Japan</span></a></li>
+          <li><a href="/posts/hungry-jacks-vs-burger-king/"><img class="mini-thumb" src="/images/hungry-jacks-cover.jpg" alt=""><span>Hungry Jack’s vs Burger King: Why Australia Kept One</span></a></li>
+          <li><a href="/posts/smarties-vs-rockets/"><img class="mini-thumb" src="/images/smarties-cover.jpg" alt=""><span>Smarties vs Rockets: A 1940 Trademark Clue</span></a></li>
+        </ul>
+      </div>
+
+      <div class="booklet">
+        <div class="booklet-cover">
+          <img src="/images/thai-ads-unsung-hero.jpg" alt="Commercials Across Borders">
+          <div><h3>Commercials Across Borders</h3><p>How one thirty-second pitch changes tone by country.</p></div>
+        </div>
+        <ul class="booklet-list">
+          <li><a href="/posts/why-commercials-change-by-country/"><img class="mini-thumb" src="/images/ads-world-cover.svg" alt=""><span>Why Commercials Change by Country</span></a></li>
+          <li><a href="/posts/why-are-thai-commercials-so-sad/"><img class="mini-thumb" src="/images/thai-ads-unsung-hero.jpg" alt=""><span>Why Are Thai Commercials So Sad (and Funny)?</span></a></li>
+          <li><a href="/posts/ikea-lamp-commercial/"><img class="mini-thumb" src="/images/ikea-lamp-cover.jpg" alt=""><span>IKEA Lamp Commercial: They Had to Rebuild the Lamp</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+{{ end }}

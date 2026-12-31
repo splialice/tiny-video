@@ -5,6 +5,8 @@ lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
+series_name: "Japan Console Line"
+series_order: 8
 description: "Sony’s ¥55,000 Japanese-language PS5 Digital Edition—including the 2026 Midnight Black SKU—separates system language, account region, and in-game language."
 image: "/images/ps5-jp-cover.jpg"
 alt: "Official PlayStation Japan announcement image of the Midnight Black Japanese-language PS5 Digital Edition."

@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.5.2 — 2026-12-31
+- **Collections & Series Navigation**: Added a curated [Series & Collections](/series/) hub page (grouping *Japan Console Line*, *2026: Preservation, AI, and Physical Media*, *Localization & Censorship*, *Hardware, Retail & Everyday Products*, and *Commercials Across Borders*), one calm `Series` nav link, and a chapter navigation strip across the 7 live *Japan Console Line* chapters.
+
 ## v0.5.1 — 2026-12-31
 - **Feed-Radar Feature (`Games`)**: Published [PS3 Error 80010514: Why Clean Discs Won’t Boot](/posts/ps3-pre-2010-disc-error-80010514/) investigating collector Simon Kostin’s 234-game audit of pre-2010 “Black Label” PS3 Blu-ray failures, citing *Tom’s Hardware* and *iGame Magazine* with an editorial detective-desk cover and authentication-sector diagram.
 

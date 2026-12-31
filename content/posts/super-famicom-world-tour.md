@@ -5,6 +5,8 @@ lastmod: 2026-12-17T10:00:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
+series_name: "Japan Console Line"
+series_order: 3
 description: "Same 16-bit Nintendo hardware inside, wildly different lives outside—from anti-soda-spill plastic in America to Hyundai-branded consoles in Korea and floppy-disk towers in China."
 image: "/images/snes-world-cover.jpg"
 alt: "Side-by-side studio photos of the rounded Japanese Super Famicom and the boxy purple North American SNES."

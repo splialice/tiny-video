@@ -5,6 +5,8 @@ lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
+series_name: "Japan Console Line"
+series_order: 5
 description: "Sonic Team started a quick holiday freebie in August 1996—then got carried away and hid an entire calendar of snow, hearts, pranks, and Sonic inside a single disc."
 image: "/images/christmas-nights-cover.jpg"
 alt: "Warm retro editorial illustration of a ribbon-wrapped silver promo CD resting on a folded magazine beside a terracotta mug of cocoa and a snowy frosted window."

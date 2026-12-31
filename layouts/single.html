@@ -16,7 +16,7 @@
 </details>
 {{- end }}
 {{ .Content }}
-{{ if eq .Section "posts" }}{{ partial "share-and-author.html" . }}{{ end }}
+{{ if eq .Section "posts" }}{{ partial "series-strip.html" . }}{{ partial "share-and-author.html" . }}{{ end }}
 {{ with .NextInSection }}<a class="next" href="{{ .RelPermalink }}">Read next → {{ .Title }}</a>{{ else }}<a class="next" href="/">← All stories</a>{{ end }}
 </article>
 {{- if $hasToc }}

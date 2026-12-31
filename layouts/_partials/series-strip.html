@@ -1,0 +1,29 @@
+{{- with .Params.series_name -}}
+{{- $seriesName := . -}}
+{{- $order := $.Params.series_order | default 0 -}}
+{{- $pages := sort (where site.RegularPages "Params.series_name" $seriesName) "Params.series_order" "asc" -}}
+{{- if gt (len $pages) 1 -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $idx := 0 -}}
+{{- range $i, $p := $pages -}}
+  {{- if eq $p.RelPermalink $.RelPermalink -}}
+    {{- $idx = add $i 1 -}}
+    {{- if gt $i 0 -}}{{- $prev = index $pages (sub $i 1) -}}{{- end -}}
+    {{- if lt (add $i 1) (len $pages) -}}{{- $next = index $pages (add $i 1) -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+<nav class="series-strip" aria-label="{{ $seriesName }} series navigation" style="margin:2.3rem 0 1.4rem;padding:1rem 1.15rem;border:1px solid var(--border, #dedbd2);border-left:5px solid #c2593a;border-radius:8px;background:var(--entry, #fffdf9);box-shadow:0 3px 12px rgba(0,0,0,0.04);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.4rem 1rem;margin-bottom:0.65rem;padding-bottom:0.5rem;border-bottom:1px dashed rgba(128,128,128,0.28);">
+    <span style="font-family:Georgia,serif;font-weight:700;font-size:0.96rem;letter-spacing:0.01em;">
+      <span style="display:inline-block;margin-right:0.45rem;padding:0.12rem 0.45rem;border-radius:4px;background:#c2593a;color:#fff;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.06em;vertical-align:middle;">CH {{ printf "%02d" $order }}</span>{{ $seriesName }}{{ if $order }} · {{ $order }} of 8{{ else }} · {{ $idx }} of {{ len $pages }}{{ end }}
+    </span>
+    <a href="/series/" style="font-size:0.83rem;font-weight:600;text-decoration:none;color:#c2593a;border-bottom:1px solid rgba(194,89,58,0.45);">Reading room →</a>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem 1.2rem;font-size:0.9rem;">
+    <span>{{ with $prev }}<a href="{{ .RelPermalink }}" style="text-decoration:none;">← <strong>Ch. {{ .Params.series_order | default "" }}</strong> {{ .Title }}</a>{{ else }}<span style="opacity:0.6;">First chapter</span>{{ end }}</span>
+    <span>{{ with $next }}<a href="{{ .RelPermalink }}" style="text-decoration:none;"><strong>Ch. {{ .Params.series_order | default "" }}</strong> {{ .Title }} →</a>{{ else }}<span style="opacity:0.6;">Latest chapter</span>{{ end }}</span>
+  </div>
+</nav>
+{{- end -}}
+{{- end -}}

@@ -5,6 +5,8 @@ lastmod: 2026-12-28T11:23:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
+series_name: "Japan Console Line"
+series_order: 1
 description: "After the 1983 US crash, American stores wouldn’t touch a video game console. Here is why Nintendo hid the Famicom inside a gray box, renamed a gun, and packed a robot."
 image: "/images/nes-cover.jpg"
 alt: "Warm retro editorial illustration of a 1985 New York living room where a bright red-and-white Famicom sits beside a shipping box while the disguised gray NES and tiny white robot sit beneath the TV."

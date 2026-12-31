@@ -5,6 +5,8 @@ lastmod: 2026-12-31T11:30:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
+series_name: "Japan Console Line"
+series_order: 4
 description: "Less than 24 hours after Sony announced a CD add-on with Nintendo at CES 1991, Nintendo switched to Philips. Three years later, Sony shipped its own rival."
 image: "/images/playstation-1994-cover.jpg"
 alt: "Warm retro editorial illustration of a 1994 Tokyo drafting table under an amber desk lamp, with a matte-gray top-loading CD console cracked open, rolled blueprints, a blue wireframe pyramid sketch, a mug, and a forgotten beige cartridge resting in cool shadow."

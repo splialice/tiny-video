@@ -5,6 +5,8 @@ lastmod: 2026-12-26T20:35:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Products"]
+series_name: "Japan Console Line"
+series_order: 2
 description: "Why Sega’s 16-bit Mega Drive became the Genesis in North America—separating Al Nilsen’s trademark recollection, the Coney Island Cyclone candidate, and what Europe kept."
 image: "/images/sega-genesis-cover.jpg"
 alt: "Composite photo comparing the Sega Mega Drive and North American Sega Genesis markings."

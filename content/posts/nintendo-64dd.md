@@ -5,6 +5,8 @@ lastmod: 2026-12-28T10:28:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
+series_name: "Japan Console Line"
+series_order: 6
 description: "Before Wi-Fi patches or downloadable expansions existed, Nintendo built a disk drive under the N64 to slip new rooms into old games. Then almost none of it shipped."
 image: "/images/n64dd-cover.jpg"
 alt: "Warm retro editorial illustration of a Nintendo 64 console lifted slightly above its black magnetic disk drive on an amber-lit wooden desk in Japan, beside a mug of tea, coiled cord, and an unlabeled gray disk."
