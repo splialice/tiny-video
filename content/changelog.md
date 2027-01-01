@@ -6,6 +6,10 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.5.4 — 2027-01-01
+- **Japan Console Line Finale (`Games`)**: Published Chapter 07 [Dreamcast (1998–2001): Too Early for the Online Room](/posts/dreamcast-1998-2001/) covering the ¥29,000 Japanese debut, `9/9/99` 24-hour North American sales record, built-in 56k modem, and Sega’s March 31, 2001 hardware exit.
+- **Series Shelf Complete (`8 / 8`)**: Updated [Series & Collections](/series/) to fill the final *Japan Console Line* slot and refreshed the two booklet mini-thumbs (`ayb-cover.jpg`, `ads-world-cover.jpg`).
+
 ## v0.5.3 — 2027-01-01
 - **New Anime Feature**: Published [Cardcaptors (2000): Why Kids' WB Skipped 7 Episodes](/posts/cardcaptors-2000-dub/) examining how Nelvana and Kids' WB reordered *Cardcaptor Sakura* to start at Episode 8 and cut 70 episodes down to 39, paired with a year-2000 editing-desk cover illustration (`141.1 KB`) and cross-links to *Sailor Moon Cousins* and *Yu-Gi-Oh! Shadow Realm*.
 - **Legacy Cover & Link Upgrades**: Replaced SVG hero covers on [All Your Base Are Belong to Us](/posts/all-your-base-are-belong-to-us/) (`136.4 KB` JPG) and [Why Thai Ads Make You Cry and Japanese Ads Get Weird](/posts/why-commercials-change-by-country/) (`139.0 KB` JPG), tightened both search descriptions, and added a direct inline bridge to [Why Are Thai Commercials So Sad (and Funny)?](/posts/why-are-thai-commercials-so-sad/).
