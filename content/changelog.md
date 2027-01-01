@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.5.5 — 2027-01-01
+- **New Anime Feature**: Published [Pokémon Banned Episodes: Three Studies of One Night](/posts/pokemon-banned-episodes-porygon/) separating the three PubMed studies of the December 16, 1997 broadcast (1998 *Acta Paediatrica Japonica*, 1999 *Epilepsia*, and 2002 *Pediatric Neurology*) alongside a calm, non-flashing archive-desk cover illustration.
+
 ## v0.5.4 — 2027-01-01
 - **Japan Console Line Finale (`Games`)**: Published Chapter 07 [Dreamcast (1998–2001): Too Early for the Online Room](/posts/dreamcast-1998-2001/) covering the ¥29,000 Japanese debut, `9/9/99` 24-hour North American sales record, built-in 56k modem, and Sega’s March 31, 2001 hardware exit.
 - **Series Shelf Complete (`8 / 8`)**: Updated [Series & Collections](/series/) to fill the final *Japan Console Line* slot and refreshed the two booklet mini-thumbs (`ayb-cover.jpg`, `ads-world-cover.jpg`).
