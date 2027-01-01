@@ -15,7 +15,7 @@ On a Tuesday night—**December 16, 1997**—Japanese families tuned in to TV To
 
 It aired once. Then the series vanished from the Tuesday schedule for four full months, reappearing in a new Thursday slot on **April 16, 1998**.
 
-If you read about that night online today, every summary hands you a single tidy headline number. Open the actual medical papers written afterward, though, and something much more interesting jumps off the page: researchers weren’t all counting the same night, or even the same kids.
+If you read about that night online today, every summary hands you a single tidy headline number. Open the actual medical papers written afterward, though, and something much more interesting jumps off the page: all three were looking at the same Tuesday night, yet each one counted a completely different group of kids.
 
 ## How did one broadcast turn into three different counts?
 
@@ -41,8 +41,8 @@ None of those papers decided what TV Tokyo pulled from syndication. Broadcasters
 
 ## Why does Porygon still take the blame?
 
-Here is the unfair twist that makes the episode legendary. Twenty minutes into the broadcast, the flashing explosion wasn’t caused by Porygon at all—it came from **Pikachu** hitting incoming antivirus missiles with a Thunderbolt attack. Yet when *Pokémon* returned, the franchise mascot obviously stayed front and center. The digital duck in the episode title did not: neither Porygon nor its later evolutions, Porygon2 and Porygon-Z, have been featured in subsequent anime episodes.
+Twenty minutes into the episode, the flashing explosion didn’t even come from Porygon—it came from **Pikachu** hitting incoming antivirus missiles with a Thunderbolt attack. Still, when *Pokémon* returned in April 1998, the franchise mascot obviously kept its spot on the poster. Porygon took the quiet exit instead: neither it nor its later evolutions, Porygon2 and Porygon-Z, have been featured in subsequent anime episodes.
 
-Whenever **Pokémon banned episodes** come up, this is the one people point to first—usually right alongside lighter localization detours from the same era, like Brock calling triangular rice balls [“jelly-filled donuts” in the English dub](/posts/pokemon-jelly-donuts/). Swapping a snack word in a New York recording booth takes five seconds; fixing a broadcast-safety scare meant rewriting standards across an entire industry.
+That makes *Dennō Senshi Porygon* a very different chapter from the lighthearted localization detours that usually pop up in **Pokémon banned episodes** threads—like Brock calling triangular rice balls [“jelly-filled donuts” in the English dub](/posts/pokemon-jelly-donuts/). Swapping a snack word in a New York recording booth took five seconds; rebuilding broadcast-safety rules after a nationwide scare took four months off the air.
 
-*Dennō Senshi Porygon* itself has never aired again, in any country. Its quiet legacy sits inside ordinary living rooms today: the bright-room viewing reminders at the start of animated shows, and three carefully labeled studies that still explain why one December broadcast shouldn’t be flattened into a single number.
+The episode itself has never aired again, in any country. Its quiet legacy sits inside ordinary living rooms today: the bright-room viewing reminders at the start of animated shows, and three carefully labeled studies that still explain why one December broadcast shouldn’t be flattened into a single number.
