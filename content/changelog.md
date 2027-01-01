@@ -6,6 +6,10 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.5.3 — 2027-01-01
+- **New Anime Feature**: Published [Cardcaptors (2000): Why Kids' WB Skipped 7 Episodes](/posts/cardcaptors-2000-dub/) examining how Nelvana and Kids' WB reordered *Cardcaptor Sakura* to start at Episode 8 and cut 70 episodes down to 39, paired with a year-2000 editing-desk cover illustration (`141.1 KB`) and cross-links to *Sailor Moon Cousins* and *Yu-Gi-Oh! Shadow Realm*.
+- **Legacy Cover & Link Upgrades**: Replaced SVG hero covers on [All Your Base Are Belong to Us](/posts/all-your-base-are-belong-to-us/) (`136.4 KB` JPG) and [Why Thai Ads Make You Cry and Japanese Ads Get Weird](/posts/why-commercials-change-by-country/) (`139.0 KB` JPG), tightened both search descriptions, and added a direct inline bridge to [Why Are Thai Commercials So Sad (and Funny)?](/posts/why-are-thai-commercials-so-sad/).
+
 ## v0.5.2 — 2026-12-31
 - **Collections & Series Navigation**: Added a curated [Series & Collections](/series/) hub page (grouping *Japan Console Line*, *2026: Preservation, AI, and Physical Media*, *Localization & Censorship*, *Hardware, Retail & Everyday Products*, and *Commercials Across Borders*), one calm `Series` nav link, and a chapter navigation strip across the 7 live *Japan Console Line* chapters.
 

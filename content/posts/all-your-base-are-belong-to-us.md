@@ -1,13 +1,13 @@
 ---
 title: "All Your Base Are Belong to Us: Where It Came From"
 date: 2026-12-18T09:30:00+08:00
-lastmod: 2026-12-19T17:42:00+08:00
+lastmod: 2027-01-01T09:50:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
-description: "Follow CATS from Zero Wing’s 1992 European Mega Drive intro to a 2001 Newgrounds Flash upload, with the Japanese threat and English wording side by side."
-image: "/images/ayb-cover.svg"
-alt: "Illustrated 16-bit spaceship bridge scene featuring cyborg villain CATS and the dialogue line ALL YOUR BASE ARE BELONG TO US."
+description: "Zero Wing’s 1992 European Mega Drive intro, the original Japanese lines, and the 2001 Newgrounds Flash remix that turned CATS into an internet meme."
+image: "/images/ayb-cover.jpg"
+alt: "Retro gouache editorial illustration of an early-1990s spaceship bridge with a glowing green-and-amber CRT console and a silhouetted cyborg commander."
 credit: "Editorial illustrations for TinyBacklot. Timeline verified against Toaplan history, Shmuplations, and Newgrounds archive."
 ---
 

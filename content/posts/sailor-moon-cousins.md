@@ -1,7 +1,7 @@
 ---
 title: "Sailor Moon Cousins: What Survived the 2000 Dub"
 date: 2026-12-23T10:35:00+08:00
-lastmod: 2026-12-26T20:35:00+08:00
+lastmod: 2027-01-01T09:55:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
@@ -57,7 +57,7 @@ That single chain of episodes explains why the edit stuck in viewers’ minds lo
 
 For more than a decade after the 2000 broadcast, the Cloverway dub was the version most North American viewers remembered from afternoon TV. Once broadband video and side-by-side fan comparisons arrived, the contradiction didn’t quietly fade away—it flipped.
 
-“They’re cousins!” stopped working as a shield against parent complaints and became English anime fandom’s permanent shorthand for clumsy censorship. Whenever another localized show smoothed over a same-sex relationship with vague wording, commenters reached straight for the *Sailor Moon* line. Trying to keep the pair quiet for afternoon television accidentally turned Amara and Michelle into one of the most talked-about couples of the era.
+“They’re cousins!” stopped working as a shield against parent complaints and became English anime fandom’s permanent shorthand for clumsy censorship. Whenever another localized show smoothed over a same-sex relationship with vague wording, commenters reached straight for the *Sailor Moon* line. Trying to keep the pair quiet for afternoon television accidentally turned Amara and Michelle into one of the most talked-about couples of the era. That same year, Kids’ WB tried an equally bold rewrite on another shojo hit—cutting *Cardcaptor Sakura* from 70 episodes down to 39 to rebrand it as [*Cardcaptors*](/posts/cardcaptors-2000-dub/).
 
 In November 2016, [VIZ Media finally released its uncut English dub of *Sailor Moon S*](https://www.viz.com/blog/posts/moonlight-party-returns)—just as it had already restored Zoisite’s original gender in the first season. Haruka and Michiru got their original names back, the origin flashback made sense again, and the script stopped trying to argue with the animation.
 

@@ -1,13 +1,13 @@
 ---
 title: "Why Thai Ads Make You Cry and Japanese Ads Get Weird"
 date: 2026-12-17T10:40:00+08:00
-lastmod: 2026-12-26T20:30:00+08:00
+lastmod: 2027-01-01T09:50:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Video"]
-description: "Hand the exact same 60-second ad slot to Bangkok, Tokyo, and New York, and you get three completely different short films—a tearjerker, a fever dream, and a sales pitch."
-image: "/images/ads-world-cover.svg"
-alt: "Three-panel editorial storyboard comparing a rainy Bangkok mini-movie ad, a surreal Tokyo pop-art ad, and a bold New York sales-pitch ad."
+description: "Why Thai commercials swing from tearjerkers to slapstick, Japanese ads chase surreal mood, and US spots sell fast—shaped by local TV history."
+image: "/images/ads-world-cover.jpg"
+alt: "Three-panel retro gouache triptych showing a rainy Bangkok noodle stall, a surreal Tokyo lantern studio with a mascot, and a classic American living room TV."
 credit: "Editorial illustrations for TinyBacklot."
 ---
 
@@ -25,7 +25,7 @@ If you have ever been ambushed by a Thai commercial online, you know the formula
 
 That signature style was born out of necessity. Before the **1997 Asian Financial Crisis**, Thai television commercials largely copied Western gloss—luxury cars, glamorous apartments, aspirational lifestyles. When the crash hit and household budgets collapsed, glossy wealth suddenly felt out of touch. Thai agencies pivoted hard toward empathy, casting everyday people and leaning into cultural values of compassion, family devotion, and quiet resilience.
 
-Instead of pushing a sales pitch, Thai directors treat commercials like miniature films. The rule of thumb is simple: viewers tune out hard sells, so make them feel something real first, and let the product sit gently at the end as the punchline or moral.
+Instead of pushing a sales pitch, Thai directors treat commercials like miniature films. The rule of thumb is simple: viewers tune out hard sells, so make them feel something real first, and let the product sit gently at the end as the punchline or moral. For a closer look at why Thai spots swing between heartbreak and deadpan comedy, see [why Thai ads are so sad—and so funny](/posts/why-are-thai-commercials-so-sad/).
 
 Even global fast-food chains bend to that local warmth. Outside McDonald’s restaurants in Thailand, Ronald McDonald doesn’t wave like he does in the West—his hands are pressed together in the traditional *wai* greeting.
 
