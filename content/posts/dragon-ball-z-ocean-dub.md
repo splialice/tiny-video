@@ -1,7 +1,7 @@
 ---
 title: "Dragon Ball Z Ocean Dub: Vegeta Meets His Echo"
 date: 2027-01-02T08:50:00+08:00
-lastmod: 2027-01-02T09:04:00+08:00
+lastmod: 2027-01-02T09:14:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Anime"]
@@ -57,7 +57,7 @@ Beginning at **episode 108 (123 uncut)**, **Westwood Media** worked with Ocean S
 
 ## Two decades of timelines in one table
 
-It is easy to scramble these dates online, especially because streaming services add older dubs years after they first aired. A platform upload date tells you when a catalog flipped a switch, not when the episode premiered on TV.
+Streaming catalogs blur these eras together, so here is the TV sequence cleanly laid out:
 
 | Date | Milestone | Broadcast / edition detail |
 | --- | --- | --- |
@@ -77,6 +77,6 @@ Look back at that fight in Episode 46. On paper, the gag is simple: Goku fights 
 
 In English, casting Drummond turns that gag inward. The clone sounds like the version of Vegeta that Funimation moved past in 1999. No exposition spells it out, and nobody breaks character to wink at the audience.
 
-*Dragon Ball* had already stumbled through odd North American handoffs before. In 1988, Bandai renamed the 1986 Famicom game *Dragon Power* for NES and still left Goku's name right inside the manual's [sandwich item list](/posts/dragon-power-sandwiches/). And Ocean Studios was splitting regional memories elsewhere at the exact same moment. Around 2000, the same Vancouver studio dubbed all 70 episodes of [*Cardcaptors* for Nelvana](/posts/cardcaptors-2000-dub/), leaving US Kids' WB viewers with a 39-episode cut while Canadian and overseas audiences saw the rest.
+*Dragon Ball* had already stumbled through odd North American handoffs before. In 1988, Bandai renamed the 1986 Famicom game *Dragon Power* for NES and still called the hero Goku throughout the manual—even in the [sandwich item entry](/posts/dragon-power-sandwiches/). And Ocean Studios was splitting regional memories elsewhere at the exact same moment. Around 2000, the same Vancouver studio dubbed all 70 episodes of [*Cardcaptors* for Nelvana](/posts/cardcaptors-2000-dub/), leaving US Kids' WB viewers with a 39-episode cut while Canadian and overseas broadcasts aired nearly the full run.
 
 Episode 46 doesn't hide a censorship edit or a leftover manual page. It puts one face and two eras of English anime TV in the same frame, and for a few minutes lets the echo throw punches back.
