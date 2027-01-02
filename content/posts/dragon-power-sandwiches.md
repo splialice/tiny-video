@@ -1,14 +1,14 @@
 ---
 title: "Dragon Power on NES: Why the Sandwich Stands Out"
 date: 2026-12-14T10:00:00+08:00
-lastmod: 2026-12-19T17:42:00+08:00
+lastmod: 2027-01-02T08:55:00+08:00
 draft: false
 author: "TinyBacklot"
 categories: ["Games"]
 description: "A sandwich gets Goku moving in the US NES game Dragon Power. The official manual explains the speed boost, while a second sandwich turns up in dialogue."
-image: "/images/dragonpower-cover.svg"
-alt: "8-bit style editorial illustration of a triangle sandwich on a sunny island beach pedestal."
-credit: "Editorial illustrations for TinyBacklot. Verified against the Dragon Power US NES manual and GameFAQs script transcript."
+image: "/images/dragonpower-cover.jpg"
+alt: "Editorial gouache still-life of a triangle sandwich on a wooden coastal tray beside a carved wooden turtle, a blank gray 1980s game cartridge, an open cream booklet with abstract shapes, and a sculpted white cloud paperweight."
+credit: "Editorial cover illustration for TinyBacklot. Fact-checked against the Dragon Power US NES manual and GameFAQs script transcript."
 ---
 
 The American **Dragon Power** manual gives a sandwich a point value. Pick one up and **Goku** gets **500 points** and a brief burst of speed.
@@ -41,3 +41,5 @@ According to the [GameFAQs *Dragon Power* text transcript](https://gamefaqs.game
 The cloud wasn’t traded *for* the sandwich—it came first as a reward for rescuing the turtle.
 
 In the broader lore of *Dragon Ball*, the joke behind Master Roshi’s original request is notoriously cheeky, and it is easy to see why a late-1980s North American console release steered straight into lunch food instead—an early cousin of the food-swap approach that later gave us [Brock’s “jelly-filled donuts” in *Pokémon*](/posts/pokemon-jelly-donuts/), and part of the same 1980s wave of renamed imports as [*Warriors of the Wind*](/posts/warriors-of-the-wind/). Without an official Nintendo censorship memo or pixel-level ROM diff showing a literal 180° sprite flip, though, the documented facts stay simpler—and honestly just as charming: the box says *Dragon Power*, the dialogue asks for a sandwich, and the manual inside still calls him Goku.
+
+Eight years later, *Dragon Ball*’s English TV identity took an even stranger turn when [the 1996 Ocean dub of *Dragon Ball Z*](/posts/dragon-ball-z-ocean-dub/) gave Vegeta a voice that Funimation later brought back in *Dragon Ball Super* as his own clone.

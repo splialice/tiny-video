@@ -6,6 +6,10 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.5.6 — 2027-01-02
+- **New Anime Feature**: Published [Dragon Ball Z Ocean Dub: Vegeta Meets His Echo](/posts/dragon-ball-z-ocean-dub/) tracing the 1996–1998 Funimation/Saban/Ocean 53-episode run, the September 13, 1999 Texas cast handover, Westwood Media's overseas Ocean continuation, and Brian Drummond's return as Cloned Vegeta in *Dragon Ball Super* Episodes 44–46 (US Toonami Dec 16, 2017 – Jan 13, 2018). Paired with an original split-lighting recording-studio cover illustration and CC BY-SA 2.0 actor photos (separate convention events).
+- **Final SVG Hero Cover Retired**: Upgraded [Dragon Power on NES](/posts/dragon-power-sandwiches/) from its legacy SVG hero cover to a coastal gouache editorial illustration (`dragonpower-cover.jpg`), updated the matching [Series & Collections](/series/) thumbnail, and bridged straight to the Ocean dub story.
+
 ## v0.5.5 — 2027-01-01
 - **New Anime Feature**: Published [Pokémon Banned Episodes: Three Studies of One Night](/posts/pokemon-banned-episodes-porygon/) separating the three PubMed studies of the December 16, 1997 broadcast (1998 *Acta Paediatrica Japonica*, 1999 *Epilepsia*, and 2002 *Pediatric Neurology*) alongside a calm, non-flashing archive-desk cover illustration.
 
