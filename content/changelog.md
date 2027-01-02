@@ -6,6 +6,9 @@ layout: changelog
 
 A running log of structural updates, visual refinements, and publishing tools shipped for **TinyBacklot**.
 
+## v0.5.7 — 2027-01-02
+- **New Products Feature**: Published [Mexican Coke vs American Coke: Read All Three Labels](/posts/mexican-coke-vs-american-coke/) comparing the US-sold *Coca-Cola Mexico* export bottle (`85 mg` sodium, cane sugar), standard US *Coca-Cola Original Taste* (`45 mg` scaled / 12 fl oz, HFCS), and Mexico's domestic *Coca-Cola Original* (`10 mg` / 100 mL, sugar + HFCS), tracing WTO DS308, the November 2013 Arca Continental clarification, acid-catalyzed sucrose inversion, Coca-Cola's 2025 US cane sugar glass-bottle rollout, and Mexico's January 1, 2026 IEPS tax hike (`MX$1.6451` to `MX$3.0818` per liter). Paired with an original gouache editorial cover (`131.2 KB`) and two Commons-verified photos, and added to [Series & Collections](/series/).
+
 ## v0.5.6 — 2027-01-02
 - **New Anime Feature**: Published [Dragon Ball Z Ocean Dub: Vegeta Meets His Echo](/posts/dragon-ball-z-ocean-dub/) tracing the 1996–1998 Funimation/Saban/Ocean 53-episode run, the September 13, 1999 Texas cast handover, Westwood Media's overseas Ocean continuation, and Brian Drummond's return as Cloned Vegeta in *Dragon Ball Super* Episodes 44–46 (US Toonami Dec 16, 2017 – Jan 13, 2018). Paired with an original split-lighting recording-studio cover illustration and CC BY-SA 2.0 actor photos (separate convention events).
 - **Final SVG Hero Cover Retired**: Upgraded [Dragon Power on NES](/posts/dragon-power-sandwiches/) from its legacy SVG hero cover to a coastal gouache editorial illustration (`dragonpower-cover.jpg`), updated the matching [Series & Collections](/series/) thumbnail, and bridged straight to the Ocean dub story.
